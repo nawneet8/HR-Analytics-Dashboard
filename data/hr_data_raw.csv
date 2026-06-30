@@ -1,0 +1,1276 @@
+Employee_ID,Employee_Name,Age,Gender,Department,Job_Role,Education,Experience,Salary,Performance_Rating,Job_Satisfaction,Work_Life_Balance,Overtime,Attrition,Marital_Status,Hire_Date,Training_Hours,Promotion
+EMP1180,Kevin Jackson,53,FEMALE,Finance,Finance Manager,Bachelors,32.0,141060.0,4,5.0,5,Yes,No,married,2017-11-10,80,No
+EMP0343,Joshua Ramirez,52,FEMALE,Finance,Accountant,phd,19.0,50754.0,3,1.0,4,No,No,single,2018/01/02,79,0
+EMP0650,Stephanie Johnson,39,Male,HR,HR Specialist,masters,6.0,69867.0,3,3.0,3,YES,No,married,6/8/2022,33,1
+EMP0773,Mark Thomas,56,male,Finance,Finance Manager,PhD,37.0,151574.0,3,3.0,2,YES,No,Single,2017/08/07,66,No
+EMP0804,David Lewis,44,Non-binary,IT,QA Engineer,bachelors,10.0,42950.0,4,3.0,3,YES,No,married,12/13/2019,96,Yes
+EMP0359,Emily Moore,26,Other,Hr,HR Manager,High School,3.0,98217.0,3,5.0,4,Yes,No,married,11/5/2020,64,no
+EMP0045,Joseph Johnson,42,Non-binary,HR,HR Specialist,Master's,21.0,80632.0,5,4.0,5,YES,No,Divorced,2024/08/07,58,yes
+EMP0232,Emily Jones,42,Other,Sales,Sales Representative,Masters,18.0,47731.0,4,3.0,3,no,Yes,married,2024/10/18,80,no
+EMP0619,Sarah Flores,23,female,Operations,Operations Coordinator,Bachelors,4.0,40270.0,4,3.0,3,yes,Yes,divorced,05-12-2023,110,Yes
+EMP0044,Sandra Clark,33,female,It,IT Manager,Bachelor's,11.0,130763.0,4,1.0,3,yes,yes,divorced,2016-06-13,41,no
+EMP0589,Sandra White,47,MALE,Sales,Sales Manager,PhD,1.0,103413.0,3,3.0,5,YES,No,single,8/20/2020,45,0
+EMP0064,Donald Young,26,female,Operations,Operations Analyst,Masters,3.0,62108.0,3,4.0,3,Yes,No,Divorced,4/19/2017,108,Yes
+EMP1016,Emily Allen,41,male,HR,HR Manager,Bachelor's,7.0,115772.0,4,1.0,3,No,No,married,29-09-2024,59,Yes
+EMP0271,Jane Thomas,21,FEMALE,Marketing,Marketing Manager,Bachelors,1.0,93681.0,2,3.0,2,YES,No,Divorced,2024-05-25,89,1
+EMP1141,Betty Smith,58,MALE,Operations,Operations Manager,phd,9.0,98402.0,3,4.0,5,Yes,No,divorced,7/18/2022,67,no
+EMP0077,Mark Walker,55,Female,HR,HR Generalist,bachelors,26.0,60508.0,3,4.0,4,NO,No,divorced,2020/06/09,38,Yes
+EMP0082,Jane Flores,24,other,Sales,Sales Manager,Master's,6.0,99493.0,4,5.0,3,NO,No,Divorced,4/13/2023,62,No
+EMP0644,Thomas Taylor,26,Female,Sales,Sales Executive,Masters,1.0,30486.0,3,3.0,1,YES,no,Divorced,23-05-2026,84,No
+EMP0671,Kevin Lewis,31,FEMALE,HR,HR Generalist,Bachelor's,10.0,46234.0,4,5.0,5,YES,No,Divorced,2024-06-01,63,no
+EMP0487,Betty Lee,51,MALE,Finance,Financial Analyst,PhD,5.0,60387.0,3,5.0,5,YES,No,Single,6/13/2016,35,Yes
+EMP0156,Lisa Jackson,21,Male,IT,QA Engineer,Master's,0.0,38610.0,3,3.0,3,yes,Yes,married,11/17/2021,70,yes
+EMP0719,Mark Torres,58,female,IT,QA Engineer,High School,30.0,62356.0,3,3.0,3,NO,No,Married,2020/12/02,82,0
+EMP0868,Jane Hill,34,FEMALE,Sales,Sales Manager,Bachelor's,16.0,120589.0,4,4.0,4,yes,No,single,2024-10-10,31,No
+EMP0772,Nancy Martinez,42,Non-binary,Finance,Finance Manager,Masters,-3.0,115008.0,2,4.0,5,yes,No,Divorced,1/15/2020,34,Yes
+EMP1182,Daniel White,24,Male,Finance,Finance Manager,Bachelors,0.0,97621.0,3,4.0,3,no,No,divorced,2024-09-27,43,yes
+EMP0782,Emily Garcia,35,MALE,Sales,Sales Representative,masters,7.0,45498.0,4,3.0,4,no,No,Married,10/24/2023,89,0
+EMP1031,Sarah Perez,25,FEMALE,Finance,Finance Manager,High School,0.0,85331.0,3,5.0,4,yes,No,divorced,1/5/2017,74,0
+EMP0859,Joseph Wright,38,MALE,Operations,Operations Manager,Masters,20.0,126468.0,5,4.0,2,no,Yes,divorced,5/27/2017,49,1
+EMP0733,Betty Ramirez,47,male,Marketing,Marketing Manager,Master's,2.0,93840.0,3,2.0,5,NO,No,Married,02-08-2025,60,no
+EMP0295,Robert Walker,21,Other,IT,IT Manager,Master's,0.0,91989.0,5,3.0,2,yes,no,divorced,19-11-2021,53,0
+EMP0222,Jane Martin,39,male,Finance,Finance Manager,phd,0.0,96898.0,2,3.0,5,yes,No,Married,7/20/2021,78,No
+EMP1193,Robert Jackson,54,FEMALE,Operations,Operations Manager,masters,36.0,150689.0,3,5.0,5,NO,no,Divorced,2019-09-14,41,Yes
+EMP0185,Emily Jones,59,female,HR,HR Manager,phd,30.0,138894.0,3,1.0,3,NO,No,divorced,2017-07-27,107,0
+EMP0102,Jessica Sanchez,39,Male,Sales,Sales Executive,Bachelors,3.0,41516.0,3,4.0,3,NO,no,Single,9/23/2018,109,1
+EMP0276,Helen Thomas,24,Male,Finance,Accountant,PhD,0.0,37924.0,3,4.0,4,NO,Yes,Divorced,11/28/2018,62,1
+EMP0024,Debra Martin,45,Female,hr,HR Generalist,Masters,5.0,43724.0,3,4.0,4,No,No,divorced,05-11-2019,26,1
+EMP0486,Kenneth Scott,53,male,IT,IT Manager,Bachelors,21.0,125141.0,5,3.0,4,No,No,Divorced,2/29/2016,106,no
+EMP0079,Michael Martin,44,Other,IT,QA Engineer,Master's,1.0,32641.0,3,4.0,3,yes,Yes,Married,2017/06/25,120,1
+EMP1044,Kevin Lopez,54,Non-binary,IT,IT Manager,masters,0.0,104102.0,4,2.0,4,Yes,Yes,divorced,9/8/2023,20,1
+EMP1214,Amanda Scott,60,Other,Marketing,Marketing Coordinator,High School,42.0,73942.0,3,4.0,3,Yes,Yes,married,2019-12-26,93,0
+EMP0129,Kenneth Williams,59,Non-binary,Operations,Operations Analyst,masters,14.0,73859.0,3,4.0,1,no,No,married,2/12/2020,50,0
+EMP0998,Joseph Torres,44,FEMALE,Operations,Operations Manager,PhD,16.0,108804.0,1,4.0,3,No,No,married,2022-10-01,48,yes
+EMP0622,John Ramirez,20,Male,Sales,Sales Representative,phd,1.0,35339.0,4,3.0,5,yes,Yes,single,2020-01-20,12,no
+EMP0669,Paul Jones,38,FEMALE,IT,IT Manager,High School,5.0,98311.0,3,5.0,4,YES,No,Married,2016-03-27,68,1
+EMP0052,Jane Garcia,49,female,HR,HR Generalist,bachelors,13.0,49544.0,5,2.0,1,NO,No,married,11/9/2019,99,0
+EMP0480,Nancy Moore,26,Male,HR,HR Specialist,Bachelors,6.0,68258.0,2,3.0,4,no,No,Single,2016/08/09,29,1
+EMP0964,Jane Lee,49,male,HR,HR Manager,Master's,20.0,131410.0,2,3.0,4,yes,Yes,divorced,13-05-2020,58,yes
+EMP0583,Donald White,54,Other,HR,HR Manager,Master's,10.0,102234.0,1,4.0,2,NO,No,Married,10/17/2022,66,No
+EMP0731,Jessica Miller,32,Male,HR,HR Specialist,Bachelor's,6.0,69240.0,2,4.0,5,NO,No,Divorced,2020-10-25,38,1
+EMP0266,Charles Harris,50,Other,Finance,Finance Manager,PhD,13.0,115352.0,2,5.0,4,yes,No,divorced,10/12/2023,61,Yes
+EMP0240,Debra Scott,46,male,it,IT Manager,Master's,28.0,134589.0,4,3.0,3,Yes,Yes,Married,19-06-2017,45,1
+EMP0347,Steven Smith,34,male,Operations,Operations Manager,Bachelor's,0.0,93103.0,3,2.0,3,YES,No,married,2017-11-25,71,0
+EMP0307,Anthony Scott,31,Other,Finance,Finance Manager,phd,13.0,114907.0,3,2.0,4,NO,No,Divorced,11/3/2025,106,Yes
+EMP0727,Amanda Gonzalez,39,Female,Finance,Finance Manager,phd,4.0,98493.0,3,2.0,4,Yes,no,divorced,21-10-2018,97,0
+EMP0364,Donald Flores,28,MALE,IT,Developer,High School,7.0,65512.0,2,4.0,2,yes,No,Divorced,10/15/2022,60,1
+EMP1073,Emily Martinez,30,Other,IT,IT Manager,phd,11.0,110548.0,3,4.0,4,Yes,Yes,Married,5/25/2023,19,1
+EMP1007,Michael Martinez,26,MALE,IT,IT Manager,Masters,5.0,103777.0,3,4.0,3,No,no,Married,1/12/2017,17,No
+EMP0209,Kenneth Davis,37,female,Finance,Accountant,Bachelor's,5.0,37333.0,5,5.0,4,NO,No,single,23-02-2017,83,1
+EMP0426,Rebecca Torres,36,Other,Finance,Finance Manager,Bachelors,3.0,96933.0,5,1.0,4,No,No,Divorced,2018-03-03,111,No
+EMP0844,James Nguyen,36,Other,Sales,Sales Manager,phd,6.0,101591.0,3,2.0,5,NO,No,single,2017-08-29,78,1
+EMP0977,Andrew Jones,31,female,Finance,Finance Manager,Masters,8.0,107605.0,1,5.0,3,Yes,no,married,11-11-2021,115,no
+EMP0221,Sarah Miller,47,Non-binary,IT,IT Manager,phd,14.0,114483.0,2,3.0,1,yes,No,divorced,11-12-2016,46,1
+EMP0906,Daniel Ramirez,29,Female,HR,HR Generalist,Bachelors,10.0,45712.0,2,5.0,4,yes,No,Married,2020-04-15,42,0
+EMP1236,Anthony Walker,60,male,Finance,Accountant,phd,34.0,67012.0,3,1.0,3,YES,yes,married,17-01-2026,120,no
+EMP0840,Helen Martinez,40,other,Operations,Operations Analyst,PhD,2.0,65422.0,2,2.0,3,yes,No,Single,1/12/2025,111,no
+EMP0033,Andrew Martin,54,MALE,Sales,Sales Representative,Masters,24.0,66528.0,3,,4,No,Yes,single,06-08-2023,42,1
+EMP0241,Donna Garcia,49,female,IT,Developer,High School,17.0,81981.0,4,3.0,2,NO,No,Divorced,2017-05-16,117,0
+EMP0244,Joshua Johnson,41,MALE,Operations,Operations Analyst,Bachelors,21.0,84824.0,3,4.0,4,yes,No,single,12-01-2019,24,Yes
+EMP1042,Robert Sanchez,42,male,Operations,Operations Analyst,bachelors,24.0,89111.0,3,1.0,2,yes,Yes,married,25-07-2020,31,0
+EMP0760,Betty White,47,Male,HR,HR Specialist,Bachelors,0.0,57937.0,4,3.0,1,No,no,Divorced,18-01-2020,68,1
+EMP0941,Anthony Miller,43,Other,Finance,Finance Manager,High School,0.0,91604.0,5,3.0,3,no,No,divorced,2018-09-21,11,1
+EMP0169,Michael Sanchez,22,Other,HR,HR Manager,Bachelor's,4.0,94277.0,3,2.0,1,No,No,divorced,2022/06/17,74,0
+EMP0835,Joseph Taylor,28,Non-binary,Marketing,Marketing Manager,bachelors,0.0,-45000.0,3,4.0,3,Yes,Yes,single,13-02-2022,72,1
+EMP0199,Jane Walker,49,Female,Sales,Sales Representative,Master's,31.0,64442.0,4,4.0,4,Yes,No,Divorced,2019/07/01,111,0
+EMP0368,Michael Thompson,49,FEMALE,Marketing,Marketing Coordinator,Masters,0.0,40675.0,3,3.0,2,yes,No,divorced,17-01-2022,37,0
+EMP1003,James Thompson,55,FEMALE,Sales,Sales Executive,bachelors,24.0,49230.0,3,3.0,3,No,no,divorced,1/31/2025,36,0
+EMP1048,Joseph Flores,47,Other,HR,HR Manager,masters,9.0,101621.0,2,5.0,3,Yes,No,married,12-03-2020,24,0
+EMP0707,Stephanie Torres,35,Other,Sales,Sales Manager,PhD,15.0,108849.0,2,3.0,3,no,No,single,07-05-2019,73,No
+EMP1211,Paul Flores,24,female,IT,QA Engineer,masters,4.0,42529.0,2,4.0,3,No,No,Divorced,2024-02-18,76,No
+EMP0860,Debra Rodriguez,54,Female,Marketing,Marketing Specialist,masters,30.0,95663.0,3,3.0,2,yes,Yes,Single,02-09-2018,55,No
+EMP0708,Matthew Jones,42,other,HR,HR Generalist,Bachelor's,10.0,55416.0,4,4.0,5,no,No,married,2021-06-24,27,No
+EMP0375,Karen Smith,54,Other,HR,HR Generalist,Bachelors,8.0,49402.0,3,4.0,4,yes,No,Divorced,24-11-2016,37,Yes
+EMP0562,Joseph Martinez,41,Male,HR ,HR Specialist,PhD,1.0,58412.0,4,4.0,4,NO,No,single,6/16/2016,71,0
+EMP0550,Andrew Jones,36,FEMALE,Marketing,Marketing Manager,Masters,13.0,117496.0,2,1.0,4,NO,No,Single,12-03-2023,68,0
+EMP0778,Laura Wright,38,Other,IT,Developer,Master's,19.0,84015.0,3,4.0,3,no,No,Divorced,2016/09/21,58,0
+EMP0059,William Smith,23,MALE,Marketing,Marketing Manager,bachelors,1.0,101260.0,4,4.0,4,Yes,Yes,divorced,8/21/2025,45,No
+EMP1241,Steven Scott,41,Non-binary,IT,Developer,Bachelor's,3.0,56795.0,4,1.0,3,NO,No,Married,2018-08-17,108,yes
+EMP1136,Joshua Miller,58,MALE,Operations,Operations Manager,masters,9.0,106006.0,2,5.0,3,NO,no,Single,2021-06-19,14,0
+EMP0680,Emily Harris,46,MALE,Operations,Operations Coordinator,Bachelor's,13.0,53534.0,2,2.0,5,yes,No,divorced,19-06-2023,108,1
+EMP0591,Michael Martinez,38,Male,Operations,Operations Manager,Masters,2.0,95857.0,4,1.0,5,yes,Yes,divorced,2022/03/17,106,0
+EMP0514,John Rodriguez,59,other,Sales,Sales Representative,phd,41.0,81242.0,2,3.0,3,yes,No,Married,25-09-2017,10,no
+EMP0576,Ashley Flores,39,FEMALE,Operations,Operations Manager,phd,19.0,115157.0,4,2.0,3,yes,Yes,Married,2017-04-03,24,no
+EMP0050,Laura Torres,44,MALE,Sales,Sales Executive,masters,7.0,40212.0,5,4.0,3,No,No,Divorced,2019/10/26,73,1
+EMP0329,Donna Sanchez,47,male,Finance,Finance Manager,PhD,25.0,141642.0,2,3.0,3,no,no,Divorced,2021-08-18,51,no
+EMP0963,Lisa Miller,37,MALE,Finance,Finance Manager,phd,4.0,106032.0,5,3.0,4,no,no,Married,2017-07-21,92,1
+EMP0193,Kevin Rodriguez,24,female,Sales,Sales Manager,High School,2.0,92417.0,4,4.0,2,no,No,Divorced,4/8/2019,34,no
+EMP0087,Sandra Martinez,42,Non-binary,Finance,Accountant,Master's,14.0,52168.0,4,5.0,4,NO,No,Divorced,09-11-2024,107,0
+EMP0555,Thomas Wilson,46,male,Sales,Sales Representative,phd,20.0,55239.0,2,2.0,2,No,No,Married,2025/03/29,90,no
+EMP0744,Karen Moore,21,Non-binary,Sales,Sales Executive,High School,0.0,43239.0,3,5.0,3,No,no,Divorced,2023/02/04,93,0
+EMP1183,Mark Perez,24,Other,Operations,Operations Manager,PhD,0.0,99393.0,3,4.0,3,No,No,married,2020/04/21,99,1
+EMP0842,Emily Davis,36,female,Marketing,Marketing Coordinator,High School,1.0,37610.0,5,,3,YES,Yes,single,2025-08-20,51,1
+EMP0814,Jessica King,59,other,HR,HR Manager,Bachelors,27.0,131192.0,3,3.0,2,yes,No,Married,2017/01/11,94,1
+EMP0978,Charles Lopez,54,male,HR,HR Manager,PhD,28.0,139482.0,5,3.0,3,Yes,No,Divorced,09-01-2017,101,No
+EMP1235,Michelle Taylor,39,female,Finance,Financial Analyst,masters,17.0,90792.0,3,5.0,4,Yes,No,Married,2019-08-23,87,0
+EMP1142,Steven Davis,44,Female,Hr,HR Specialist,Bachelor's,14.0,79544.0,5,4.0,1,no,No,single,2016/03/25,109,No
+EMP0423,Rebecca Hill,43,other,HR,HR Generalist,masters,7.0,49972.0,3,4.0,3,Yes,Yes,Divorced,1/24/2026,113,No
+EMP0778,Laura Wright,38,Other,IT,Developer,Master's,19.0,84015.0,3,,3,no,No,Divorced,2016/09/21,58,0
+EMP0454,Joshua Smith,60,Other,Marketing,Marketing Manager,masters,28.0,140287.0,3,4.0,3,no,No,Divorced,30-03-2019,30,Yes
+EMP0124,Ashley Allen,59,MALE,Finance,Accountant,High School,37.0,77596.0,3,3.0,3,yes,No,divorced,2019/09/21,116,No
+EMP0936,Dorothy Perez,59,Female,HR,HR Generalist,Bachelors,,,5,4.0,4,YES,yes,married,2/12/2021,57,1
+EMP0899,Matthew Clark,54,MALE,Marketing,Marketing Coordinator,Bachelor's,29.0,60310.0,4,2.0,2,yes,No,divorced,2025-03-06,116,1
+EMP1196,Kevin Anderson,41,female,IT,IT Manager,PhD,8.0,,3,4.0,3,NO,No,married,2019/06/09,54,1
+EMP0706,Sarah Robinson,59,MALE,Sales,Sales Manager,masters,15.0,117692.0,3,4.0,3,Yes,yes,single,12-03-2023,31,Yes
+EMP0309,Emily Jackson,52,male,Finance,Financial Analyst,Bachelors,16.0,78883.0,2,4.0,5,Yes,No,married,12-09-2025,84,1
+EMP0197,Betty Thompson,39,Non-binary,Operations,Operations Manager,phd,3.0,92066.0,2,4.0,3,yes,No,Single,2017/02/07,11,no
+EMP0334,Andrew Moore,56,male,HR,HR Specialist,Master's,31.0,95840.0,3,2.0,3,NO,No,divorced,4/9/2017,79,0
+EMP0421,Laura Clark,60,Other,IT,Developer,Masters,12.0,80575.0,4,2.0,4,yes,No,Married,19-07-2016,84,yes
+EMP1036,Thomas Thomas,36,male,Marketing,Marketing Manager,PhD,13.0,105234.0,4,5.0,3,Yes,No,married,6/2/2021,101,1
+EMP0255,Steven Jones,25,Male,Sales,Sales Executive,Master's,1.0,47162.0,3,1.0,3,Yes,Yes,Married,2024-03-17,45,No
+EMP0524,Donna Lopez,30,Male,Operations,Operations Analyst,phd,9.0,70331.0,3,5.0,3,no,No,Single,8/10/2017,11,1
+EMP0911,Michelle Jones,56,MALE,HR,HR Specialist,Master's,7.0,75660.0,2,5.0,5,No,No,Single,6/8/2016,41,0
+EMP0606,Paul Allen,40,Male,IT,Systems Analyst,bachelors,14.0,77429.0,4,3.0,3,No,No,married,2020-12-24,17,0
+EMP0290,John Garcia,28,Female,Finance,Finance Manager,Master's,8.0,109106.0,3,4.0,3,YES,Yes,Divorced,24-03-2023,31,0
+EMP0297,William Allen,38,Other,Marketing,Marketing Specialist,Bachelors,6.0,72209.0,3,2.0,3,yes,Yes,Single,07-09-2021,81,1
+EMP0988,Donna Johnson,25,FEMALE,Marketing,Marketing Coordinator,Masters,2.0,30000.0,3,5.0,5,NO,Yes,married,2020/12/07,11,No
+EMP0742,Steven Allen,20,MALE,Finance,Accountant,bachelors,1.0,35151.0,3,3.0,3,No,Yes,Married,2022-08-22,107,0
+EMP0713,David Scott,44,female,Sales,Sales Representative,PhD,25.0,57991.0,3,4.0,1,no,No,divorced,08-10-2020,23,no
+EMP1224,Helen Jackson,44,FEMALE,HR,HR Generalist,phd,17.0,53527.0,4,2.0,4,YES,Yes,Single,12/5/2023,81,1
+EMP0030,Emily Perez,20,female,IT,QA Engineer,Masters,1.0,42506.0,4,5.0,4,no,No,Divorced,2016-04-23,18,1
+EMP0635,Anthony Johnson,55,other,IT,Systems Analyst,High School,1.0,69690.0,2,1.0,3,NO,No,Single,01-05-2016,96,no
+EMP0356,Lisa Allen,53,female,Marketing,Marketing Specialist,PhD,23.0,88791.0,5,1.0,4,Yes,No,married,2016/05/13,49,1
+EMP0032,Charles Williams,27,MALE,IT,Systems Analyst,Master's,3.0,65958.0,4,4.0,1,NO,No,divorced,2025-07-05,98,1
+EMP0807,Debra Moore,27,Female,Finance,Finance Manager,phd,4.0,102087.0,5,5.0,5,yes,No,Single,12/31/2024,56,0
+EMP0673,Steven Smith,60,Female,Marketing,Marketing Specialist,Bachelor's,22.0,83128.0,3,3.0,4,NO,No,Married,10-01-2017,38,no
+EMP0852,Stephanie Johnson,21,Female,HR,HR Specialist,Bachelor's,2.0,56168.0,2,3.0,2,yes,No,Single,27-10-2019,47,0
+EMP0071,Michael Rodriguez,39,other,Finance,Accountant,Bachelors,7.0,45213.0,4,4.0,5,Yes,No,divorced,8/13/2017,72,yes
+EMP1132,Thomas Robinson,55,Non-binary,Operations,Operations Coordinator,Masters,28.0,61610.0,3,3.0,4,Yes,No,divorced,09-06-2019,102,1
+EMP0479,Rebecca Garcia,52,female,sales,Sales Representative,High School,18.0,49848.0,3,3.0,5,Yes,No,married,22-01-2020,93,0
+EMP1089,Sarah Garcia,22,Male,Marketing,Marketing Manager,Bachelor's,2.0,94613.0,3,4.0,3,NO,Yes,married,2/28/2018,103,no
+EMP0599,Michelle Lewis,42,Other,Operations,Operations Analyst,PhD,3.0,59038.0,4,3.0,4,YES,Yes,Married,2023-11-25,49,no
+EMP0723,Helen Hill,28,Male,Finance,Accountant,Masters,4.0,32133.0,5,1.0,3,No,Yes,Married,2021/10/05,65,Yes
+EMP0582,Anthony Lewis,49,male,Finance,Financial Analyst,masters,0.0,54364.0,4,5.0,5,YES,No,single,2017/06/21,53,1
+EMP0924,Emily Williams,24,female, Sales ,Sales Manager,Bachelor's,5.0,104572.0,4,1.0,3,NO,No,divorced,2/4/2021,106,yes
+EMP0528,Ashley Flores,50,Female,IT,IT Manager,High School,2.0,95602.0,3,4.0,5,yes,No,Divorced,2022/01/30,95,Yes
+EMP1147,Paul Wilson,55,Female,HR,HR Generalist,Masters,31.0,62075.0,3,5.0,3,Yes,Yes,married,2017-08-18,69,0
+EMP0114,Rebecca Jackson,48,Other,HR,HR Manager,Bachelors,7.0,105946.0,4,4.0,4,No,No,single,2021/03/06,44,1
+EMP0999,Joshua Thompson,45,Female,Sales,Sales Representative,High School,13.0,44865.0,2,3.0,3,No,No,Divorced,12-08-2018,44,0
+EMP0436,Daniel Moore,45,other,Sales,Sales Representative,bachelors,24.0,67107.0,4,4.0,2,No,Yes,married,2022-04-11,62,no
+EMP0003,Nancy Perez,43,Female,  IT  ,IT Manager,bachelors,11.0,111611.0,3,1.0,5,Yes,No,single,2016/11/18,24,0
+EMP0498,Stephanie King,28,other,Marketing,Marketing Coordinator,PhD,5.0,42462.0,4,3.0,5,yes,Yes,single,2020/03/03,106,Yes
+EMP0108,Sarah Allen,57,Non-binary,IT,Systems Analyst,Bachelors,1.0,56662.0,3,4.0,3,YES,No,Divorced,2026/04/17,53,1
+EMP0989,David Thomas,28,Non-binary,Sales,Sales Manager,Bachelors,1.0,102676.0,5,4.0,4,Yes,No,divorced,17-06-2021,106,1
+EMP1019,Ashley Smith,39,Female,Sales,Sales Manager,bachelors,1.0,105980.0,4,3.0,3,No,No,Single,8/30/2016,58,yes
+EMP0668,James Wright,50,Non-binary,Sales,Sales Executive,phd,13.0,44630.0,1,3.0,5,NO,No,Married,22-09-2019,107,0
+EMP1175,Laura King,60,Other,Operations,Operations Analyst,phd,28.0,86645.0,3,3.0,3,YES,No,married,12/20/2019,66,1
+EMP1149,Jane Gonzalez,47,FEMALE,Marketing,Marketing Coordinator,High School,0.0,44516.0,4,5.0,5,NO,No,married,12/19/2025,65,yes
+EMP0747,Thomas Lee,24,female,HR,HR Manager,phd,3.0,95515.0,4,2.0,3,No,No,single,18-02-2020,95,0
+EMP0452,Michael Torres,48,Other,Operations,Operations Analyst,Bachelors,19.0,83552.0,3,3.0,4,NO,No,married,2025/08/20,10,0
+EMP0935,Donna Torres,35,MALE,Operations,Operations Manager,masters,9.0,110051.0,3,3.0,5,NO,No,Single,10/12/2017,40,0
+EMP0430,Donald Brown,51,other,Sales,Sales Manager,masters,31.0,142178.0,3,4.0,3,YES,No,divorced,2019/09/20,66,No
+EMP0262,Ashley Garcia,41,MALE,Operations,Operations Coordinator,Masters,10.0,37994.0,3,4.0,3,YES,No,Single,6/28/2024,21,yes
+EMP0817,Andrew Miller,23,Non-binary,HR,HR Generalist,Bachelors,4.0,33638.0,1,3.0,3,YES,No,Married,2016/10/08,63,1
+EMP0554,Kevin Taylor,39,Non-binary,IT,QA Engineer,Master's,19.0,49019.0,3,4.0,3,Yes,No,single,4/11/2025,89,No
+EMP1134,Charles Lewis,54,Female,Marketing,Marketing Coordinator,Bachelor's,26.0,48922.0,3,3.0,2,NO,No,Divorced,2018/05/03,112,1
+EMP0175,Betty Hill,54,male,Marketing,Marketing Specialist,bachelors,17.0,76238.0,4,2.0,2,no,No,Divorced,2018/12/07,120,0
+EMP0863,Charles Wright,22,male,Marketing,Marketing Manager,masters,2.0,103701.0,3,3.0,3,No,No,Divorced,2024/09/30,54,no
+EMP0520,Andrew Torres,60,Female,IT,Developer,High School,14.0,75865.0,3,1.0,3,yes,Yes,Single,2024-02-19,113,no
+EMP0298,Emily Thomas,20,Female,Marketing,Marketing Coordinator,Bachelors,0.0,39025.0,4,3.0,2,Yes,No,Single,2021-07-30,73,No
+EMP0378,Michael Scott,20,other,IT,QA Engineer,bachelors,2.0,55035.0,2,1.0,4,No,no,divorced,2018-06-11,101,no
+EMP0740,Debra Thompson,34,FEMALE,Marketing,Marketing Manager,phd,5.0,105541.0,3,5.0,2,Yes,No,married,2024-11-13,88,yes
+EMP0424,Michelle Scott,20,Female, Sales ,Sales Representative,bachelors,0.0,42050.0,3,3.0,1,yes,No,divorced,2018-05-06,63,No
+EMP0055,Michael Brown,23,other,Sales,Sales Manager,Bachelors,1.0,96849.0,5,4.0,3,Yes,No,single,5/14/2021,42,0
+EMP0278,Debra Lopez,45,female,  IT  ,IT Manager,Masters,3.0,102396.0,4,2.0,4,No,No,divorced,31-12-2016,108,0
+EMP0893,James King,45,FEMALE,HR,HR Manager,Bachelor's,12.0,110695.0,4,3.0,5,NO,No,married,20-03-2020,25,no
+EMP0057,Sarah Thomas,48,Female,Finance,Accountant,High School,12.0,44874.0,1,4.0,3,YES,No,Divorced,8/24/2025,99,1
+EMP0579,Kenneth Sanchez,35,Male, Sales ,Sales Executive,phd,1.0,39199.0,4,5.0,3,no,No,married,2024/03/13,119,Yes
+EMP0110,Sarah Nguyen,56,Non-binary,Sales,Sales Representative,phd,61.0,41926.0,5,3.0,3,No,No,Divorced,4/8/2022,15,0
+EMP0211,Rebecca Rodriguez,49,male,HR,HR Specialist,Masters,20.0,88664.0,3,3.0,3,yes,No,divorced,2019/04/13,29,1
+EMP0905,Kevin Martin,23,FEMALE,Marketing,Marketing Manager,bachelors,3.0,91948.0,2,4.0,2,yes,no,divorced,6/18/2022,41,1
+EMP0313,Dorothy Robinson,56,Non-binary,IT,Systems Analyst,Bachelor's,19.0,81839.0,3,2.0,2,NO,No,single,2024/11/09,112,No
+EMP0210,Michael Lewis,54,female,Sales,Sales Executive,Master's,28.0,64166.0,3,2.0,4,No,No,divorced,12/7/2019,58,yes
+EMP1081,Emily Martinez,35,Female,Operations,Operations Coordinator,masters,7.0,36496.0,3,5.0,4,yes,No,Single,12/23/2019,51,Yes
+EMP1203,Karen Perez,52,other,Sales,Sales Manager,Masters,21.0,130453.0,3,5.0,4,YES,No,single,2024-08-18,109,0
+EMP0219,Michelle Rodriguez,29,Other,IT,Systems Analyst,Master's,9.0,66365.0,3,4.0,5,Yes,No,Married,16-04-2020,66,yes
+EMP0735,Thomas Anderson,48,FEMALE,Marketing,Marketing Coordinator,phd,30.0,63152.0,3,4.0,3,NO,Yes,Divorced,2019/02/23,16,1
+EMP0362,Anthony Johnson,54,MALE,IT,QA Engineer,High School,13.0,49430.0,3,3.0,2,YES,No,Married,2024/10/01,22,0
+EMP0763,Sarah Thomas,56,Female,it,IT Manager,Bachelors,11.0,114774.0,3,2.0,3,NO,Yes,Divorced,4/9/2021,79,0
+EMP0494,Emily Jones,51,FEMALE,Sales,Sales Representative,Masters,32.0,66298.0,3,3.0,2,Yes,No,married,2026/02/01,49,0
+EMP0304,Andrew Lopez,39,Non-binary,Operations,Operations Coordinator,masters,16.0,47045.0,3,3.0,4,YES,No,married,09-04-2026,97,1
+EMP0495,Rebecca White,30,Female,HR ,HR Generalist,PhD,12.0,40564.0,3,4.0,3,yes,no,Married,2019-02-04,19,yes
+EMP0428,Daniel Taylor,20,Female,Sales,Sales Representative,masters,2.0,39675.0,4,4.0,3,Yes,Yes,single,2024-02-15,67,yes
+EMP1186,Laura Perez,28,FEMALE,Marketing,Marketing Coordinator,Masters,9.0,49429.0,3,4.0,3,NO,No,married,2017/09/29,12,no
+EMP0529,Michael Ramirez,31,Female,Marketing,Marketing Coordinator,phd,9.0,53402.0,3,4.0,2,no,no,married,2023/05/24,118,yes
+EMP0535,Kenneth Miller,56,Other,IT,Systems Analyst,Masters,19.0,77757.0,1,3.0,1,NO,No,Divorced,20-11-2020,30,0
+EMP0887,Ashley Young,46,FEMALE,IT,IT Manager,phd,23.0,129188.0,3,4.0,4,yes,No,Single,16-02-2025,102,1
+EMP0755,Lisa Ramirez,25,other,Sales,Sales Manager,phd,7.0,106077.0,2,3.0,1,No,No,married,2025/03/02,69,0
+EMP0890,Amanda Johnson,25,FEMALE,HR,HR Generalist,phd,4.0,47994.0,3,4.0,1,NO,No,single,2019-04-23,91,No
+EMP0919,William Walker,40,Male,Sales,Sales Executive,Bachelor's,3.0,38674.0,3,4.0,3,No,No,divorced,2021/04/16,17,1
+EMP0969,Emily Allen,28,Other,Marketing,Marketing Specialist,bachelors,2.0,64995.0,2,4.0,3,YES,No,Married,2/10/2020,84,0
+EMP0829,Joshua Lewis,31,other,HR,HR Generalist,masters,6.0,41231.0,2,1.0,4,yes,Yes,Divorced,20-06-2019,25,Yes
+EMP0171,Debra Young,56,Male,Sales,Sales Manager,Masters,36.0,148171.0,4,5.0,3,yes,No,Divorced,21-03-2020,86,0
+EMP0299,Emily Clark,53,Male,Finance,Finance Manager,Master's,24.0,139349.0,3,2.0,3,YES,No,married,22-04-2022,22,0
+EMP1220,Debra Martin,21,Female,Marketing,Marketing Specialist,phd,3.0,67291.0,4,4.0,3,Yes,No,Single,2017-07-14,28,No
+EMP0395,Kevin Martin,33,Male,Operations,Operations Manager,Bachelor's,10.0,115969.0,4,4.0,5,yes,No,single,2026-06-07,57,no
+EMP0652,Debra Lopez,43,Male,Operations,Operations Manager,PhD,20.0,125385.0,2,1.0,4,No,Yes,Divorced,23-04-2018,23,1
+EMP0584,Donald Young,27,female,HR,HR Specialist,Bachelor's,7.0,66892.0,5,4.0,4,yes,No,Married,2017-12-16,51,No
+EMP0383,Kevin Scott,56,Non-binary,IT,Systems Analyst,bachelors,36.0,102732.0,4,4.0,4,YES,no,divorced,9/3/2021,38,yes
+EMP0333,Thomas King,26,MALE,Sales,Sales Representative,Bachelors,2.0,43544.0,2,3.0,3,YES,Yes,single,09-11-2017,17,No
+EMP0462,Helen Perez,41,Non-binary,sales,Sales Manager,Master's,14.0,119228.0,2,3.0,4,Yes,No,divorced,2020/12/31,45,no
+EMP0478,Paul Rodriguez,31,male,HR,HR Manager,Bachelors,0.0,95716.0,5,3.0,5,no,No,divorced,03-06-2016,78,0
+EMP0523,Jessica Harris,32,female,Marketing,Marketing Manager,Bachelors,12.0,109245.0,4,4.0,4,No,No,single,2018-02-12,13,0
+EMP0234,Dorothy Smith,52,MALE,Operations,Operations Manager,High School,31.0,134299.0,3,2.0,1,YES,No,Single,2017/08/06,108,No
+EMP0873,Sandra Taylor,57,Other,HR,HR Specialist,PhD,4.0,65529.0,4,4.0,2,YES,No,divorced,06-06-2016,18,0
+EMP0200,Nancy King,60,Other, Sales ,Sales Representative,Bachelors,7.0,43238.0,4,4.0,2,yes,yes,divorced,2017-04-16,85,0
+EMP1170,Donald Martin,23,Non-binary,Finance,Financial Analyst,Master's,0.0,59182.0,4,1.0,5,YES,Yes,divorced,2017/12/21,32,0
+EMP0248,Amanda Williams,52,Female,IT,Systems Analyst,Bachelor's,20.0,94725.0,2,1.0,4,YES,No,married,05-04-2018,101,0
+EMP1088,Karen Nguyen,49,Other,Operations,Operations Analyst,Master's,24.0,76768.0,3,2.0,1,YES,Yes,Married,2026-04-18,104,yes
+EMP0595,Michelle Allen,24,Female,Operations,Operations Coordinator,bachelors,2.0,34855.0,3,5.0,5,NO,No,divorced,5/25/2017,96,1
+EMP0011,Karen White,20,Non-binary,Finance,Finance Manager,masters,2.0,100910.0,4,4.0,1,no,Yes,Divorced,2018-09-07,112,no
+EMP0148,Betty Williams,45,Female,HR,HR Specialist,phd,25.0,93361.0,5,4.0,4,No,No,married,9/9/2024,79,Yes
+EMP0539,Nancy Robinson,46,female,Operations,Operations Manager,phd,19.0,126512.0,1,3.0,3,YES,no,Married,2/1/2020,25,yes
+EMP1034,Rebecca Jones,36,male,IT,Developer,phd,1.0,68220.0,3,2.0,3,yes,Yes,Divorced,13-06-2020,30,1
+EMP0819,Anthony Taylor,33,Female,Finance,Financial Analyst,High School,10.0,71432.0,3,4.0,4,No,No,Divorced,8/5/2016,60,1
+EMP0345,Dorothy Scott,22,Male,HR,HR Generalist,Bachelor's,3.0,38720.0,3,1.0,4,Yes,No,married,2020-11-18,62,No
+EMP0507,William Ramirez,35,MALE,HR,HR Manager,PhD,,98189.0,2,4.0,3,No,No,married,2019-10-05,50,1
+EMP0164,Laura Torres,53,Male,Finance,Accountant,bachelors,2.0,30000.0,3,3.0,4,NO,Yes,Single,12-05-2024,117,No
+EMP0781,Lisa Garcia,26,Non-binary,IT,QA Engineer,bachelors,3.0,42546.0,3,1.0,3,NO,No,Married,2023/07/05,89,yes
+EMP0534,Michael Robinson,34,MALE,Finance,Finance Manager,bachelors,14.0,114530.0,4,4.0,2,Yes,No,Divorced,3/27/2020,93,0
+EMP0681,Kevin Robinson,50,Non-binary,Sales,Sales Executive,PhD,3.0,42842.0,3,3.0,3,Yes,yes,divorced,4/13/2026,39,1
+EMP0732,Paul Jackson,44,female,Marketing,Marketing Specialist,High School,22.0,89153.0,3,4.0,3,YES,Yes,Married,2019-02-25,107,1
+EMP0361,Emily Miller,36,Non-binary,IT,Systems Analyst,Bachelors,11.0,77232.0,3,3.0,3,NO,No,Divorced,2020/01/18,118,1
+EMP0448,Betty Ramirez,40,MALE,Operations,Operations Analyst,phd,9.0,72547.0,3,4.0,4,no,No,Married,29-04-2021,100,no
+EMP0406,Anthony Thompson,45,female,HR,HR Manager,Bachelor's,12.0,108914.0,3,2.0,5,NO,No,Single,2022/03/23,76,no
+EMP0245,Matthew Hill,29,male,  IT  ,QA Engineer,Masters,7.0,49347.0,5,3.0,2,yes,No,Married,14-02-2017,46,no
+EMP0429,Joseph Perez,31,FEMALE,Operations,Operations Analyst,Bachelor's,10.0,68184.0,3,3.0,2,NO,Yes,single,2026/01/01,16,0
+EMP0815,Sarah Thompson,25,other,HR,HR Manager,High School,0.0,98324.0,5,5.0,3,NO,Yes,Single,2018-05-20,118,no
+EMP0136,Charles Gonzalez,35,other,Sales,Sales Executive,Masters,7.0,42878.0,3,3.0,4,Yes,No,married,23-09-2017,75,0
+EMP0328,David Johnson,41,other,Operations,Operations Coordinator,phd,19.0,54573.0,4,2.0,3,YES,yes,Divorced,2/4/2022,67,yes
+EMP0746,Sandra Lopez,40,female,IT,Developer,phd,6.0,71590.0,3,4.0,5,NO,No,married,06-03-2022,78,0
+EMP0651,Nancy Sanchez,46,Female,Finance,Accountant,Master's,1.0,39895.0,2,5.0,3,yes,No,Divorced,16-01-2017,112,No
+EMP1139,Andrew Lopez,36,Other,Sales,Sales Manager,Masters,6.0,101282.0,3,5.0,5,NO,No,Single,10/30/2023,82,yes
+EMP0920,Andrew Davis,53,male,Finance,Accountant,phd,8.0,46846.0,2,4.0,4,NO,No,married,2019-07-22,84,no
+EMP1215,Dorothy Clark,32,Male,sales,Sales Representative,Masters,0.0,47044.0,4,3.0,1,YES,No,single,2021/07/17,103,No
+EMP0399,Betty Jones,40,female,Marketing,Marketing Coordinator,Master's,15.0,47358.0,4,3.0,4,Yes,No,Divorced,2018/02/19,44,0
+EMP0332,Helen Moore,28,female,Finance,Finance Manager,phd,7.0,106503.0,3,3.0,3,NO,No,Single,2021/10/17,11,1
+EMP0159,Charles Harris,36,male,Marketing,Marketing Coordinator,bachelors,9.0,46287.0,2,5.0,4,YES,no,divorced,12-01-2020,104,Yes
+EMP0141,Matthew Torres,51,FEMALE,HR,HR Specialist,Masters,23.0,91154.0,4,3.0,4,no,No,Single,1/3/2017,94,0
+EMP0260,Lisa Lewis,52,Male,Sales,Sales Representative,High School,22.0,60609.0,3,3.0,2,yes,No,divorced,2023-06-26,100,No
+EMP0340,Helen Clark,49,FEMALE,IT,IT Manager,Bachelors,25.0,139029.0,3,2.0,2,no,No,divorced,2022-06-17,42,1
+EMP0995,David Jones,36,Female,Finance,Financial Analyst,Masters,0.0,70215.0,3,3.0,5,Yes,No,divorced,2018-02-20,102,1
+EMP0702,Emily Jones,31,other,Operations,Operations Analyst,High School,12.0,73332.0,3,3.0,4,NO,No,Married,2019-08-17,44,1
+EMP1106,Daniel Brown,42,male,Finance,Finance Manager,phd,22.0,124692.0,1,1.0,5,no,No,Divorced,05-12-2018,36,yes
+EMP0425,Kenneth King,29,Female,Marketing,Marketing Manager,bachelors,4.0,104704.0,1,3.0,3,no,No,married,2022/06/13,95,yes
+EMP0945,Michael Taylor,24,MALE,HR,HR Specialist,Masters,4.0,67259.0,2,4.0,4,Yes,no,divorced,2024-03-20,107,1
+EMP0066,Steven Young,58,Female,IT,Systems Analyst,bachelors,13.0,76946.0,3,3.0,5,YES,Yes,Married,2025-06-08,116,0
+EMP0414,Emily Flores,48,other,Finance,Finance Manager,Bachelor's,27.0,130335.0,2,3.0,3,YES,Yes,Single,04-11-2025,36,1
+EMP0779,Kevin Young,37,male,Operations,Operations Manager,bachelors,2.0,101491.0,3,4.0,4,no,Yes,single,19-08-2017,72,0
+EMP1108,Kevin Lewis,23,FEMALE,IT,QA Engineer,High School,0.0,43486.0,1,1.0,4,NO,No,married,2017/06/10,109,Yes
+EMP0097,Jane Garcia,45,other,HR,HR Generalist,masters,3.0,43470.0,2,2.0,3,No,No,married,2022-09-08,95,Yes
+EMP0310,Betty Allen,58,female,Operations,Operations Manager,phd,63.0,118354.0,5,2.0,3,no,No,divorced,2019-07-04,19,Yes
+EMP1079,Karen Lewis,57,Female,IT,Systems Analyst,Bachelors,10.0,65346.0,3,1.0,2,no,No,married,2023/09/19,112,0
+EMP0627,Ashley Flores,36,MALE,IT,Developer,Masters,1.0,60503.0,2,1.0,3,Yes,Yes,Single,12/3/2022,27,no
+EMP0157,Andrew Robinson,59,female,HR,HR Specialist,Bachelors,41.0,105215.0,2,1.0,5,NO,No,divorced,2019/10/12,111,no
+EMP0725,Daniel Taylor,45,male,IT,IT Manager,bachelors,18.0,119775.0,2,2.0,5,NO,No,single,1/3/2026,112,Yes
+EMP0610,Kevin Nguyen,39,male,Marketing,Marketing Manager,phd,5.0,103628.0,2,4.0,5,Yes,No,married,2020-07-25,26,0
+EMP1133,Ashley Wilson,23,other,Operations,Operations Coordinator,High School,1.0,,2,2.0,3,Yes,Yes,Married,2018-01-30,81,No
+EMP0504,Matthew Brown,23,male,Finance,Finance Manager,bachelors,4.0,95805.0,1,5.0,3,No,Yes,single,2023-08-05,115,1
+EMP1064,Michael Torres,34,Male,HR,HR Generalist,bachelors,2.0,40651.0,3,3.0,3,No,No,divorced,8/19/2016,50,1
+EMP1051,Jessica Scott,21,Female,Sales,Sales Executive,High School,0.0,40306.0,4,3.0,4,no,Yes,Divorced,8/28/2016,91,No
+EMP0381,Amanda Anderson,49,FEMALE,Finance,Finance Manager,Bachelors,23.0,129639.0,2,1.0,2,NO,Yes,Divorced,15-02-2024,116,1
+EMP0934,Sarah Allen,48,male,Sales,Sales Executive,Bachelor's,2.0,37850.0,3,1.0,2,Yes,Yes,single,7/26/2017,114,0
+EMP0536,David Wright,51,male, Sales ,Sales Representative,phd,14.0,39386.0,3,1.0,4,No,No,divorced,2025-06-19,15,0
+EMP0283,John Lee,56,other,HR,HR Specialist,High School,7.0,66573.0,2,1.0,5,No,No,Married,2/24/2017,30,1
+EMP1218,Daniel Lee,20,Non-binary,Operations,Operations Coordinator,Masters,1.0,34789.0,3,5.0,1,YES,No,Single,2017/01/24,64,0
+EMP0410,Karen Johnson,39,FEMALE,Marketing,Marketing Coordinator,bachelors,17.0,47353.0,3,4.0,4,No,No,Married,2016/04/17,33,no
+EMP1055,Emily Wright,58,Male,IT,QA Engineer,masters,27.0,54409.0,4,4.0,3,YES,Yes,single,13-04-2024,51,0
+EMP1069,Anthony Robinson,37,Other,HR,HR Generalist,masters,9.0,44407.0,3,3.0,3,No,No,Married,2020/05/10,70,yes
+EMP0585,Dorothy Ramirez,30,Female,Finance,Financial Analyst,High School,6.0,68825.0,3,,3,no,No,Divorced,2024-08-17,32,1
+EMP0574,Matthew Nguyen,31,Other,Operations,Operations Analyst,bachelors,0.0,61102.0,4,4.0,3,yes,No,Married,14-05-2018,61,No
+EMP0926,Emily Lewis,57,Male,Sales,Sales Executive,bachelors,23.0,65908.0,3,4.0,4,No,No,Divorced,2025/05/22,26,yes
+EMP0179,Emily Smith,32,MALE,HR,HR Manager,PhD,11.0,94095.0,3,4.0,3,Yes,Yes,Single,12/5/2022,107,0
+EMP0994,Helen Brown,27,other,Sales,Sales Executive,Bachelor's,5.0,,3,1.0,3,YES,No,married,2021/07/08,88,0
+EMP0968,Joshua Davis,56,other,Operations,Operations Coordinator,Bachelor's,17.0,57522.0,2,3.0,3,yes,No,divorced,2024-08-14,108,0
+EMP0287,Steven Harris,22,Female,Finance,Accountant,PhD,0.0,33693.0,2,5.0,3,No,No,Divorced,2020-09-19,19,1
+EMP0391,Debra Lee,30,FEMALE,Marketing,Marketing Manager,masters,5.0,107928.0,2,4.0,2,YES,Yes,single,2024/08/02,90,0
+EMP0865,Nancy Rodriguez,29,other,HR,HR Generalist,High School,9.0,42944.0,1,3.0,3,Yes,No,Married,26-05-2016,79,0
+EMP0089,Andrew Anderson,57,Male,Operations,Operations Manager,Bachelors,32.0,140566.0,3,5.0,5,NO,no,single,7/2/2025,13,1
+EMP0808,Michael Moore,32,MALE,IT,Developer,masters,7.0,66766.0,3,4.0,4,YES,No,Divorced,2016-03-14,103,0
+EMP1006,Jessica Hernandez,24,Male,Marketing,Marketing Specialist,masters,4.0,69629.0,3,1.0,2,yes,no,Single,2019-09-20,112,0
+EMP0900,Steven Clark,56,male,Finance,Financial Analyst,Master's,35.0,97435.0,2,5.0,4,YES,No,married,2016-03-22,59,1
+EMP0491,Michelle Moore,51,other,Finance,Financial Analyst,Master's,31.0,100431.0,3,4.0,3,YES,No,Single,2021/10/09,94,Yes
+EMP1043,John Flores,60,Male,Operations,Operations Analyst,Master's,23.0,79796.0,3,3.0,3,YES,Yes,Married,19-03-2024,79,no
+EMP1128,Michelle Garcia,53,female,HR,HR Generalist,Bachelors,14.0,49254.0,4,3.0,3,no,No,Married,2025-12-23,82,0
+EMP0291,Daniel Taylor,49,Other,IT,Developer,Bachelor's,19.0,81693.0,4,4.0,3,yes,No,single,2024-04-13,41,No
+EMP0286,Mark Taylor,36,other,Finance,Financial Analyst,Bachelor's,7.0,71994.0,4,4.0,3,NO,No,Single,2023-09-26,59,1
+EMP1208,Debra Perez,42,Non-binary,Finance,Finance Manager,phd,23.0,133586.0,4,3.0,3,Yes,No,single,2016-03-25,15,yes
+EMP1113,Charles Anderson,20,male,It,Developer,High School,1.0,71290.0,4,2.0,4,no,Yes,Married,17-09-2017,92,0
+EMP0267,Emily Perez,22,male,IT,IT Manager,masters,2.0,92674.0,3,1.0,1,Yes,Yes,Divorced,2/22/2019,34,No
+EMP0060,Thomas Taylor,29,male,Marketing,Marketing Specialist,PhD,4.0,72062.0,4,4.0,5,yes,no,Married,2024/11/20,45,1
+EMP1204,Stephanie Scott,36,female,Finance,Accountant,masters,1.0,40327.0,4,4.0,5,Yes,No,Single,4/27/2021,112,0
+EMP0372,William Harris,35,MALE,Hr,HR Generalist,High School,7.0,42013.0,4,4.0,3,YES,No,divorced,2023/09/05,116,1
+EMP0788,Daniel Ramirez,31,female,Operations,Operations Manager,Master's,7.0,103936.0,4,5.0,3,Yes,No,divorced,3/8/2016,43,No
+EMP0756,James Moore,54,Other,Operations,Operations Analyst,Master's,29.0,89217.0,3,,4,Yes,No,divorced,2017/08/23,50,yes
+EMP0366,William Sanchez,31,Female,IT,Developer,Bachelors,7.0,65448.0,5,4.0,4,YES,Yes,married,2024-07-30,42,No
+EMP0715,Jane Hill,37,male,it,QA Engineer,Masters,16.0,46352.0,3,4.0,3,no,Yes,Divorced,2026/03/13,58,1
+EMP1189,Emily Clark,27,FEMALE,Sales,Sales Executive,Bachelors,9.0,42557.0,4,4.0,3,NO,Yes,Single,11/19/2020,114,1
+EMP0630,Donald Walker,26,Other,hr,HR Specialist,Bachelor's,6.0,66828.0,3,1.0,3,No,No,divorced,2024/06/16,52,1
+EMP1145,David Lopez,36,MALE,IT,Developer,PhD,3.0,68586.0,3,3.0,4,yes,Yes,Single,2020-03-03,46,Yes
+EMP0896,Paul King,58,Non-binary,Sales,Sales Executive,Bachelors,40.0,69929.0,3,4.0,3,no,No,Divorced,2/3/2022,12,1
+EMP0678,John Allen,53,FEMALE,Marketing,Marketing Coordinator,phd,3.0,31853.0,4,2.0,1,NO,No,divorced,2022-08-06,10,1
+EMP0986,Thomas Taylor,35,Other,SALES,Sales Representative,masters,7.0,41093.0,2,3.0,1,NO,No,married,5/30/2020,37,Yes
+EMP0416,Daniel Flores,56,Male,Operations,Operations Manager,Bachelors,16.0,119967.0,3,3.0,3,NO,No,Single,06-01-2018,100,1
+EMP0901,Sarah Perez,35,FEMALE,Finance,Financial Analyst,Masters,8.0,63238.0,3,1.0,1,No,No,Married,5/26/2025,38,no
+EMP0084,Donald Miller,23,Other,Finance,Accountant,bachelors,5.0,45114.0,4,4.0,1,Yes,No,single,2018/08/25,104,No
+EMP0130,Sandra Thomas,54,Female,IT,Systems Analyst,phd,24.0,88132.0,4,5.0,3,YES,Yes,divorced,01-01-2021,100,1
+EMP0753,Andrew Clark,23,Non-binary,  IT  ,Systems Analyst,phd,2.0,59473.0,3,3.0,4,No,No,divorced,2020-04-24,77,0
+EMP1237,Donald Williams,32,male,Marketing,Marketing Coordinator,Master's,2.0,33210.0,4,3.0,2,Yes,No,single,21-01-2024,115,no
+EMP1178,Emily Thomas,52,Non-binary,IT,Systems Analyst,bachelors,12.0,71732.0,4,2.0,3,no,No,Divorced,23-11-2025,86,0
+EMP0629,Helen Perez,31,male,It,Developer,Master's,11.0,74921.0,3,3.0,4,YES,No,married,2017/05/31,81,0
+EMP0261,Anthony Wright,28,MALE,Finance,Financial Analyst,phd,0.0,55759.0,3,4.0,3,YES,No,single,03-06-2022,44,0
+EMP0597,Helen Thomas,44,Female,Sales,Sales Manager,masters,19.0,124646.0,3,3.0,3,no,No,single,2016-12-01,61,Yes
+EMP0611,Jane Clark,33,male,IT,QA Engineer,Master's,13.0,47725.0,2,4.0,5,No,No,Married,6/1/2019,117,0
+EMP0992,Jane Rodriguez,26,Female,Operations,Operations Manager,masters,4.0,106300.0,5,4.0,3,no,No,Divorced,02-04-2021,71,0
+EMP0623,Emily Moore,28,MALE,Finance,Accountant,phd,6.0,31111.0,3,2.0,1,No,No,Single,08-04-2024,56,1
+EMP0139,Laura Wilson,47,FEMALE,Finance,Financial Analyst,masters,17.0,79115.0,3,3.0,2,NO,No,single,2017/06/19,81,No
+EMP0293,Lisa Davis,32,MALE,Marketing,Marketing Coordinator,phd,13.0,54468.0,4,4.0,4,NO,No,divorced,08-12-2025,84,No
+EMP1038,Charles Ramirez,46,FEMALE,Sales,Sales Executive,masters,12.0,47799.0,1,2.0,4,Yes,No,divorced,08-10-2018,87,No
+EMP0440,Ashley Robinson,41,Other,Hr,HR Specialist,bachelors,17.0,86661.0,3,2.0,3,yes,No,divorced,2019/09/15,12,0
+EMP0142,Betty Wilson,33,FEMALE,IT,Developer,Bachelors,14.0,79021.0,3,1.0,4,yes,No,single,2017/07/02,42,0
+EMP0803,Nancy Young,51,MALE,Marketing,Marketing Coordinator,bachelors,11.0,,3,4.0,1,yes,No,single,2018/03/29,35,0
+EMP0483,Thomas Miller,45,male,Operations,Operations Analyst,phd,19.0,73569.0,3,3.0,2,No,Yes,Single,12/26/2025,98,yes
+EMP0468,Mark Moore,43,Non-binary,Operations,Operations Analyst,Bachelor's,1.0,62451.0,3,4.0,3,YES,No,single,11/21/2020,10,No
+EMP0140,Matthew Thomas,56,Other,IT,QA Engineer,PhD,2.0,44721.0,4,4.0,4,Yes,Yes,married,08-09-2020,44,yes
+EMP0845,Laura Davis,49,MALE,It,QA Engineer,Bachelors,11.0,44212.0,3,1.0,4,Yes,No,Married,3/31/2021,91,1
+EMP0946,John Hernandez,41,FEMALE,HR,HR Manager,Bachelors,6.0,97451.0,3,4.0,4,Yes,No,single,2020-09-26,62,1
+EMP0225,Emily Garcia,57,other,Finance,Finance Manager,Master's,19.0,119836.0,2,4.0,2,yes,Yes,Married,2022/01/06,111,1
+EMP0618,Lisa Smith,53,Female,Marketing,Marketing Coordinator,Bachelors,22.0,52792.0,4,3.0,4,Yes,yes,Divorced,2023/08/19,119,no
+EMP0275,Ashley Miller,21,Other,IT,QA Engineer,masters,1.0,36842.0,3,4.0,2,yes,Yes,divorced,08-05-2019,48,yes
+EMP0324,Debra Jones,20,female,Operations,Operations Coordinator,High School,1.0,39849.0,2,5.0,4,NO,No,Divorced,09-06-2017,75,No
+EMP0351,Mark Torres,33,Other,HR,HR Generalist,Bachelors,7.0,45436.0,2,2.0,1,NO,No,Single,2021-05-28,61,1
+EMP0722,Amanda Allen,23,other,Operations,Operations Coordinator,High School,1.0,43797.0,4,2.0,2,NO,Yes,married,2024/05/28,76,no
+EMP0482,Amanda Allen,21,Female,IT,Systems Analyst,masters,1.0,52857.0,3,5.0,3,no,No,Divorced,2018-07-31,91,0
+EMP0412,Mark Young,53,Other,HR,HR Specialist,Bachelor's,10.0,69455.0,3,3.0,2,no,no,Divorced,18-08-2020,102,no
+EMP1115,John Thompson,47,Female,Finance,Accountant,PhD,22.0,52259.0,3,2.0,3,no,No,divorced,2024/05/06,105,1
+EMP0567,Daniel Lee,59,Male,Operations,Operations Coordinator,phd,19.0,53282.0,3,4.0,3,Yes,No,single,2016-12-31,47,no
+EMP1093,William Jones,23,Male,IT,IT Manager,Bachelor's,3.0,104409.0,4,4.0,3,YES,No,divorced,7/28/2024,67,Yes
+EMP0353,Daniel Garcia,60,MALE,Operations,Operations Manager,Master's,3.0,97714.0,3,5.0,4,YES,No,Divorced,2018/06/14,25,yes
+EMP1167,Mark Torres,55,FEMALE,SALES,Sales Representative,Bachelors,35.0,55540.0,2,1.0,3,no,Yes,Married,2019/01/07,54,1
+EMP0261,Anthony Wright,28,MALE,Finance,Financial Analyst,phd,0.0,55759.0,3,4.0,3,YES,No,single,03-06-2022,44,0
+EMP0847,Robert Moore,34,female,Marketing,Marketing Specialist,Bachelors,2.0,53190.0,4,2.0,2,no,No,Married,2022/06/17,10,yes
+EMP0553,Jane Johnson,30,other,Operations,Operations Manager,Master's,7.0,106471.0,4,1.0,2,no,Yes,Married,7/22/2016,90,1
+EMP0645,Jessica Jones,59,FEMALE,IT,Systems Analyst,masters,10.0,69734.0,3,4.0,4,yes,No,divorced,2025/06/24,25,no
+EMP0530,Amanda Ramirez,21,Non-binary,Sales,Sales Manager,Master's,1.0,93222.0,4,4.0,4,YES,No,divorced,1/18/2022,89,0
+EMP0580,Amanda Sanchez,49,Other,Finance,Finance Manager,Bachelors,17.0,128558.0,2,1.0,2,No,No,single,2022/06/18,64,No
+EMP0543,Emily Garcia,35,FEMALE,Finance,Accountant,phd,4.0,42446.0,3,5.0,4,yes,No,single,01-06-2025,52,no
+EMP0661,David Garcia,30,other,Operations,Operations Coordinator,Bachelors,6.0,42642.0,3,5.0,5,No,No,Married,2017-11-29,55,No
+EMP0322,Ashley White,26,Male,Finance,Finance Manager,Bachelor's,5.0,104239.0,3,3.0,2,Yes,No,married,2016/12/14,107,no
+EMP0821,James Brown,29,male,it,Systems Analyst,bachelors,11.0,72537.0,3,2.0,4,No,Yes,Married,11/24/2025,18,1
+EMP0711,Ashley Williams,28,other,Sales,Sales Manager,PhD,4.0,107882.0,4,4.0,3,YES,No,Divorced,18-10-2022,96,No
+EMP0948,Joshua Harris,32,Female,HR,HR Specialist,bachelors,12.0,72974.0,1,5.0,5,No,No,single,2020-11-16,97,0
+EMP0382,Michael Young,46,Other,Finance,Accountant,Bachelors,9.0,47290.0,3,3.0,2,No,No,Divorced,3/18/2024,39,1
+EMP0040,Nancy Jones,42,MALE,Marketing,Marketing Coordinator,phd,0.0,45732.0,3,2.0,3,Yes,Yes,married,2023-10-19,104,1
+EMP0031,Lisa Nguyen,60,female,IT,Developer,masters,34.0,104880.0,4,3.0,5,NO,No,married,4/18/2017,84,no
+EMP0243,Karen Williams,55,male,Operations,Operations Analyst,Masters,19.0,89787.0,3,1.0,4,no,Yes,Married,13-09-2020,22,no
+EMP0858,Sandra Williams,36,Female,IT,IT Manager,masters,5.0,102053.0,4,4.0,1,no,No,Married,2016-03-28,86,Yes
+EMP0137,Kenneth Williams,47,Male,IT,Developer,bachelors,16.0,85430.0,2,2.0,5,NO,No,married,2023-03-02,112,0
+EMP0311,Charles Gonzalez,22,Other,HR,HR Manager,masters,4.0,,3,4.0,5,YES,No,divorced,2018/03/03,60,0
+EMP1063,Michelle Flores,21,FEMALE,Marketing,Marketing Manager,Bachelor's,3.0,104920.0,3,5.0,4,NO,No,Married,13-08-2024,69,0
+EMP1228,Helen Moore,59,Other,Operations,Operations Coordinator,PhD,6.0,42908.0,3,3.0,5,No,No,divorced,15-08-2025,30,0
+EMP1173,Emily Rodriguez,46,Non-binary,IT,IT Manager,PhD,0.0,101355.0,3,3.0,4,No,No,married,2024/10/12,52,0
+EMP1125,Daniel Walker,51,male,Sales,Sales Executive,High School,21.0,57861.0,3,4.0,2,No,No,divorced,6/29/2016,12,0
+EMP1189,Emily Clark,27,FEMALE,Sales,Sales Executive,Bachelors,9.0,42557.0,4,4.0,3,NO,Yes,Single,11/19/2020,114,1
+EMP0463,Daniel Taylor,60,male,IT,Developer,Bachelor's,4.0,67755.0,4,4.0,3,YES,No,married,2023-02-26,60,No
+EMP0004,Kenneth Gonzalez,22,Female,IT,Systems Analyst,Master's,4.0,62661.0,3,2.0,1,No,No,single,2023/02/16,13,yes
+EMP0112,Thomas Rodriguez,34,Non-binary,IT,QA Engineer,Master's,5.0,39115.0,3,3.0,5,YES,No,married,2016/06/03,71,yes
+EMP0674,Betty Allen,38,Female,Marketing,Marketing Manager,PhD,0.0,100211.0,3,2.0,4,NO,Yes,married,2018/10/16,26,1
+EMP1100,Amanda Smith,30,female,Operations,Operations Coordinator,bachelors,12.0,41557.0,4,4.0,4,NO,No,married,2017/06/14,66,0
+EMP0701,Lisa Young,49,MALE,Sales,Sales Manager,PhD,12.0,111364.0,2,4.0,4,Yes,No,divorced,2021/04/23,54,1
+EMP0925,Paul Wright,37,Female,It,QA Engineer,PhD,17.0,51947.0,3,2.0,3,NO,No,Married,12/5/2016,15,No
+EMP0837,Laura Johnson,48,other,it,IT Manager,bachelors,10.0,101459.0,3,5.0,5,No,No,married,2022/02/03,67,Yes
+EMP0377,Betty Williams,55,male,Marketing,Marketing Manager,Masters,32.0,149985.0,2,4.0,1,NO,No,divorced,2019/07/02,74,yes
+EMP0544,Jessica Torres,21,other,IT,QA Engineer,Master's,1.0,44025.0,2,4.0,3,No,No,Divorced,9/10/2019,96,no
+EMP0439,Ashley Perez,52,male,Operations,Operations Manager,Master's,26.0,130505.0,5,5.0,4,no,no,divorced,2021-04-02,71,0
+EMP0315,Dorothy White,50,female,HR,HR Manager,Masters,19.0,125267.0,2,1.0,3,NO,Yes,single,11-09-2018,101,Yes
+EMP1033,Matthew Johnson,39,Female,HR,HR Manager,Masters,0.0,90592.0,2,4.0,5,NO,No,married,13-01-2022,62,1
+EMP0320,Jessica Wright,40,Male,Operations,Operations Manager,Bachelor's,17.0,125133.0,2,4.0,2,NO,No,married,2017/03/10,58,1
+EMP1040,Sandra Torres,48,Male,Marketing,Marketing Manager,phd,10.0,108315.0,3,3.0,3,Yes,No,married,2021-01-10,93,0
+EMP0967,Laura Jones,57,Male,Operations,Operations Coordinator,phd,22.0,56156.0,3,5.0,4,YES,No,Single,10/12/2024,20,1
+EMP0006,Sandra Scott,27,male,Operations,Operations Analyst,Bachelor's,2.0,67137.0,5,3.0,4,No,No,single,2019-01-01,11,no
+EMP0101,David Sanchez,47,Male,Marketing,Marketing Specialist,Master's,9.0,76747.0,2,3.0,2,yes,No,divorced,3/7/2023,22,1
+EMP0714,David Moore,21,male,Operations,Operations Analyst,Masters,3.0,62460.0,2,4.0,1,YES,Yes,Divorced,10/31/2024,28,1
+EMP0571,Helen King,27,Female,Sales,Sales Representative,Bachelors,8.0,40008.0,2,5.0,2,yes,Yes,Divorced,08-06-2025,76,1
+EMP0549,Sarah Young,41,Other,Operations,Operations Analyst,masters,18.0,85351.0,3,2.0,1,NO,No,Single,30-03-2025,56,1
+EMP0947,Michelle Taylor,39,Female,Finance,Accountant,Bachelors,4.0,49221.0,2,3.0,3,NO,No,Divorced,02-04-2017,85,1
+EMP0913,Rebecca White,49,Non-binary,HR,HR Generalist,High School,8.0,38515.0,2,5.0,4,YES,No,married,10/26/2018,18,0
+EMP0712,Michael Thomas,39,Male,HR,HR Specialist,High School,4.0,,5,1.0,4,No,No,Divorced,10-02-2019,75,1
+EMP0710,Sarah Scott,59,female,IT,Developer,Masters,41.0,103004.0,3,1.0,4,yes,No,single,2023-05-19,100,no
+EMP1171,Michelle Hernandez,37,male,IT,Systems Analyst,Master's,0.0,53123.0,3,1.0,5,Yes,No,Married,2021-12-27,46,0
+EMP0228,Robert Moore,23,Female,IT,QA Engineer,bachelors,0.0,35415.0,3,5.0,4,YES,Yes,married,2023-01-14,57,0
+EMP0431,Karen Moore,31,Male,Sales,Sales Representative,PhD,10.0,48955.0,4,4.0,3,YES,No,Single,2025/09/11,17,0
+EMP0590,Helen White,32,Male,Marketing,Marketing Specialist,Masters,3.0,71900.0,3,3.0,3,Yes,Yes,Married,2020-11-12,69,1
+EMP0716,Karen Anderson,53,female,IT,Developer,High School,24.0,87157.0,3,4.0,4,no,No,Single,2017/12/20,34,0
+EMP0667,John Harris,42,male,Marketing,Marketing Specialist,bachelors,10.0,76607.0,3,4.0,5,NO,no,Married,2020/08/10,88,0
+EMP0067,Jessica Martinez,30,Other,Operations,Operations Analyst,bachelors,1.0,61650.0,4,3.0,2,no,No,Married,13-02-2021,18,1
+EMP1104,Kevin Moore,58,Female,Marketing,Marketing Coordinator,bachelors,0.0,40445.0,1,2.0,4,NO,Yes,Single,24-04-2021,80,no
+EMP0068,Joseph Hill,46,other,Operations,Operations Coordinator,bachelors,25.0,58413.0,2,3.0,2,no,No,Divorced,2025-03-14,17,1
+EMP0472,Mark Jones,54,other,Operations,Operations Analyst,Bachelors,13.0,73664.0,4,5.0,3,Yes,yes,divorced,6/24/2016,13,No
+EMP0212,Andrew Miller,43,Non-binary,Marketing,Marketing Specialist,PhD,17.0,84765.0,4,4.0,3,NO,No,divorced,12-08-2019,107,1
+EMP0013,Nancy Wright,42,male,Operations,Operations Analyst,masters,23.0,92350.0,3,4.0,3,no,No,Married,2018-07-09,56,0
+EMP0923,Donna King,35,male,IT,QA Engineer,masters,6.0,36019.0,3,4.0,4,yes,no,Divorced,2016/05/17,35,0
+EMP0724,Michelle Young,42,MALE,HR,HR Generalist,masters,6.0,37506.0,5,4.0,5,NO,No,Single,2019/04/03,87,0
+EMP0300,Dorothy White,28,Male,HR,HR Generalist,Bachelors,3.0,42373.0,3,4.0,4,NO,No,Single,03-02-2017,21,Yes
+EMP0809,Daniel Rodriguez,38,MALE,IT,Developer,Bachelor's,15.0,80584.0,2,3.0,5,Yes,No,single,2024/02/10,14,1
+EMP0853,Joseph Wilson,23,Other,Finance,Accountant,Masters,0.0,31207.0,3,3.0,2,No,No,divorced,2020-03-20,111,No
+EMP1144,Andrew Thomas,20,Non-binary,IT,Developer,PhD,2.0,60671.0,3,5.0,3,NO,No,married,2020/03/09,71,0
+EMP1143,Donald Walker,43,Male,Sales,Sales Representative,phd,4.0,41843.0,4,2.0,4,Yes,Yes,divorced,1/4/2020,38,1
+EMP0666,Debra Gonzalez,41,male,Finance,Accountant,Master's,10.0,48247.0,2,2.0,5,No,Yes,Married,3/2/2016,35,0
+EMP1210,Karen Davis,27,Male,HR,HR Specialist,bachelors,1.0,66300.0,3,4.0,4,No,Yes,Single,8/11/2021,38,No
+EMP0443,Mark Jones,45,FEMALE,HR,HR Manager,phd,24.0,129912.0,5,2.0,2,YES,No,Married,2017-12-09,91,0
+EMP1184,Thomas Williams,52,Male,Sales,Sales Executive,High School,32.0,60238.0,2,2.0,3,no,No,Married,2020/10/14,99,no
+EMP0765,Debra Taylor,26,other,Sales,Sales Manager,PhD,0.0,97786.0,2,4.0,2,yes,No,Married,01-05-2024,96,1
+EMP1191,Emily Ramirez,22,male,Sales,Sales Executive,PhD,2.0,39710.0,4,3.0,3,yes,Yes,single,2025-07-26,106,No
+EMP0813,Dorothy Flores,32,MALE,Sales,Sales Manager,PhD,4.0,104065.0,3,3.0,4,YES,No,Married,6/11/2024,16,0
+EMP0895,Michelle Jones,20,Other,Finance,Finance Manager,PhD,2.0,102407.0,5,2.0,1,Yes,Yes,single,28-01-2023,107,0
+EMP1103,Betty Young,20,Other,IT,QA Engineer,Master's,1.0,,4,3.0,3,no,No,Single,12/7/2021,19,0
+EMP0274,Mark Thompson,26,Other,Sales,Sales Executive,Masters,5.0,44126.0,4,4.0,4,YES,No,married,2023/06/06,64,1
+EMP0465,Sandra Ramirez,35,FEMALE,Sales,Sales Executive,bachelors,7.0,40607.0,3,4.0,2,Yes,No,Single,2018/11/23,18,yes
+EMP0363,Matthew Allen,57,Other,Operations,Operations Analyst,phd,7.0,73822.0,3,3.0,3,YES,No,Married,26-09-2025,114,0
+EMP0238,Nancy Lewis,42,female,Marketing,Marketing Coordinator,Master's,10.0,35071.0,1,4.0,5,No,No,divorced,2023-10-25,34,no
+EMP1168,Paul Hernandez,31,Non-binary,HR,HR Manager,Masters,0.0,94730.0,4,3.0,3,No,No,Divorced,15-07-2016,61,No
+EMP0515,Debra Flores,53,other,Finance,Finance Manager,Master's,28.0,131930.0,3,2.0,3,no,no,Married,2026-05-10,97,0
+EMP0003,Nancy Perez,43,Female,  IT  ,IT Manager,bachelors,11.0,111611.0,3,1.0,5,Yes,No,single,2016/11/18,24,0
+EMP0007,Kenneth Lee,25,male,Operations,Operations Analyst,Bachelors,5.0,59359.0,5,4.0,5,No,No,married,2022/01/16,71,1
+EMP0371,Ashley Smith,28,MALE,Sales,Sales Manager,Bachelor's,8.0,105493.0,3,4.0,3,YES,No,married,11/25/2020,12,no
+EMP0312,Lisa Jones,38,Non-binary,HR,HR Manager,phd,9.0,116877.0,4,2.0,3,Yes,No,Married,2017/10/21,73,Yes
+EMP1095,Amanda Martin,29,Other,Sales,Sales Manager,High School,5.0,106459.0,3,1.0,1,No,no,Divorced,8/5/2020,42,0
+EMP0915,Joseph Gonzalez,21,Female,Finance,Accountant,Bachelor's,3.0,46539.0,3,4.0,4,YES,No,Divorced,19-02-2023,52,0
+EMP1161,Betty Martinez,57,Male,Finance,Finance Manager,High School,20.0,138515.0,2,5.0,4,No,No,Married,2022-01-27,117,yes
+EMP0683,Donald Garcia,45,Female,Operations,Operations Manager,masters,20.0,127978.0,3,5.0,3,No,No,divorced,2020/06/18,15,Yes
+EMP0970,Karen Thomas,58,Other,Hr,HR Generalist,Master's,24.0,52312.0,4,4.0,2,no,No,Married,2024/06/27,95,0
+EMP0216,Michael Miller,33,Other,IT,Developer,PhD,7.0,66942.0,3,4.0,2,no,No,single,08-04-2018,26,1
+EMP0965,Laura White,58,male,HR,HR Generalist,High School,35.0,63120.0,3,4.0,2,yes,yes,Single,4/27/2018,38,0
+EMP0028,William Lopez,37,MALE,IT,Systems Analyst,masters,7.0,73882.0,2,3.0,2,no,No,Married,28-12-2018,32,No
+EMP1230,Donald Davis,47,female,HR,HR Generalist,phd,5.0,43288.0,4,4.0,2,Yes,No,Single,7/30/2022,106,0
+EMP0971,Daniel Lewis,40,FEMALE,Marketing,Marketing Manager,bachelors,19.0,118267.0,3,3.0,3,YES,Yes,married,2019-03-27,18,no
+EMP1094,Sarah Lee,38,FEMALE,Operations,Operations Manager,Master's,18.0,117173.0,3,1.0,3,YES,Yes,single,1/6/2020,75,0
+EMP1030,Matthew Robinson,38,female,HR,HR Specialist,Masters,5.0,66617.0,3,1.0,4,NO,No,Divorced,03-10-2024,77,0
+EMP0546,Matthew Wright,23,MALE,Marketing,Marketing Manager,bachelors,5.0,105302.0,4,4.0,3,No,No,Divorced,2016-03-27,84,Yes
+EMP0070,Betty Torres,38,MALE,Hr,HR Generalist,Bachelors,6.0,41732.0,3,3.0,3,NO,No,divorced,19-11-2024,67,0
+EMP0827,Ashley Perez,50,other,Operations,Operations Manager,bachelors,23.0,118645.0,3,4.0,3,NO,No,Married,07-08-2020,89,yes
+EMP0917,Stephanie Martinez,22,Female,Operations,Operations Coordinator,bachelors,4.0,41689.0,4,3.0,3,YES,Yes,married,3/26/2023,58,0
+EMP0355,Jessica Garcia,40,Other,Finance,Financial Analyst,Masters,20.0,79363.0,2,5.0,4,Yes,No,Divorced,2021/07/09,90,0
+EMP1117,Jane Lewis,32,other,Marketing,Marketing Specialist,Bachelor's,11.0,76554.0,3,1.0,5,no,No,Married,2018/03/30,82,no
+EMP1223,Andrew Thomas,55,MALE,IT,QA Engineer,High School,,42990.0,3,2.0,4,no,no,Married,11/16/2022,95,no
+EMP0257,Donald Scott,49,other,Sales,Sales Manager,High School,24.0,119322.0,2,5.0,1,Yes,Yes,single,2017-09-21,93,0
+EMP0292,Michael Smith,49,Non-binary,Operations,Operations Manager,masters,54.0,126615.0,4,3.0,3,no,No,divorced,2017/01/15,30,0
+EMP0026,Debra Ramirez,25,other,It,Developer,PhD,7.0,68290.0,1,4.0,4,YES,Yes,married,8/29/2017,28,yes
+EMP0337,Paul Hernandez,46,male,Marketing,Marketing Manager,PhD,4.0,106936.0,4,5.0,1,YES,No,divorced,2023/09/09,14,0
+EMP0075,Lisa Garcia,42,MALE,Finance,Finance Manager,PhD,24.0,130283.0,2,3.0,2,No,No,Divorced,2023-06-24,45,0
+EMP0048,Andrew Perez,49,Male,Marketing,Marketing Coordinator,masters,18.0,61617.0,4,3.0,3,NO,No,Married,18-11-2020,64,1
+EMP0319,David Brown,39,Non-binary,sales,Sales Manager,bachelors,14.0,114707.0,4,4.0,4,no,No,single,2019-07-19,46,1
+EMP0107,Laura Nguyen,55,other,Operations,Operations Coordinator,High School,23.0,55205.0,5,5.0,4,yes,No,Single,2021-01-19,103,0
+EMP0950,Daniel Thompson,24,MALE,IT,IT Manager,Bachelor's,5.0,103974.0,3,,4,YES,Yes,married,4/13/2024,27,no
+EMP0056,Lisa Brown,52,female,Marketing,Marketing Specialist,phd,11.0,71273.0,3,5.0,5,no,Yes,Single,13-09-2017,53,1
+EMP0862,Emily Rodriguez,21,Other,HR ,HR Generalist,High School,3.0,35173.0,2,5.0,3,yes,Yes,divorced,2017-05-16,116,No
+EMP0214,Laura Young,22,FEMALE,Finance,Financial Analyst,Master's,4.0,66996.0,3,4.0,2,NO,No,divorced,2020-01-07,35,1
+EMP0121,Helen White,23,Female,Finance,Finance Manager,Masters,5.0,102241.0,4,2.0,3,YES,Yes,Single,2/16/2023,56,0
+EMP0632,Betty Allen,31,other,IT,IT Manager,High School,4.0,98256.0,2,2.0,4,NO,No,Divorced,2/14/2018,118,0
+EMP0533,Emily Thomas,51,male,HR,HR Manager,Master's,27.0,126675.0,3,4.0,1,NO,Yes,Divorced,2017-11-26,62,0
+EMP0586,Karen Allen,25,Female,Operations,Operations Coordinator,Bachelors,5.0,39768.0,2,1.0,4,no,No,Single,2024-10-06,63,Yes
+EMP0073,Rebecca Jones,51,male,Operations,Operations Manager,High School,20.0,124159.0,3,1.0,2,NO,Yes,divorced,2023-11-23,58,0
+EMP0411,Kevin Anderson,34,male,Operations,Operations Coordinator,Bachelors,3.0,42362.0,3,3.0,3,No,No,divorced,2023/04/14,91,yes
+EMP0768,William Wright,26,Female,IT,Systems Analyst,bachelors,31.0,57190.0,3,3.0,4,No,No,Single,2018/09/11,112,No
+EMP0843,Karen Johnson,39,Non-binary,HR,HR Manager,PhD,8.0,116283.0,4,5.0,3,YES,No,single,2021/05/21,80,1
+EMP0568,William Harris,38,MALE,Sales,Sales Manager,PhD,6.0,102239.0,2,4.0,2,Yes,Yes,divorced,2025/01/15,48,yes
+EMP0433,Donna Williams,59,male,IT,IT Manager,Bachelors,2.0,99560.0,3,3.0,1,YES,Yes,single,2024/03/19,53,0
+EMP0561,Michelle Jackson,32,female,Finance,Accountant,phd,3.0,43375.0,2,3.0,5,No,No,Married,3/26/2022,96,Yes
+EMP1014,Dorothy Young,45,other,Marketing,Marketing Manager,masters,19.0,115371.0,4,5.0,5,YES,No,single,2023-03-15,85,yes
+EMP0885,Michael Jones,35,FEMALE,Marketing,Marketing Coordinator,phd,3.0,37941.0,2,4.0,4,yes,No,divorced,2018-01-21,89,yes
+EMP0621,Stephanie Rodriguez,30,Female,HR,HR Generalist,High School,10.0,53538.0,3,4.0,4,YES,No,divorced,2016/04/04,31,0
+EMP0631,Stephanie Wright,36,Non-binary,HR,HR Generalist,masters,16.0,53978.0,5,1.0,3,yes,no,married,17-05-2023,102,Yes
+EMP0527,Amanda Young,48,male,Operations,Operations Coordinator,Bachelor's,26.0,56584.0,4,4.0,5,Yes,no,Married,2020/04/16,96,yes
+EMP1076,David Garcia,22,Male,IT,Developer,Master's,0.0,67209.0,4,4.0,5,yes,No,divorced,08-09-2017,83,1
+EMP0326,Michelle Hernandez,29,Male,Sales,Sales Executive,phd,2.0,45196.0,2,4.0,2,yes,No,divorced,9/20/2019,16,0
+EMP1138,Ashley Scott,59,Other,HR,HR Manager,Bachelor's,5.0,109955.0,2,4.0,3,NO,No,Single,6/28/2026,66,No
+EMP1174,Betty Robinson,50,Non-binary,Operations,Operations Coordinator,PhD,20.0,49099.0,4,3.0,4,NO,no,single,2017-07-10,20,1
+EMP0317,Michael Jackson,50,male,sales,Sales Manager,PhD,24.0,128369.0,2,5.0,2,YES,No,Married,08-07-2023,77,1
+EMP0694,Nancy Hernandez,40,Female,IT,IT Manager,Bachelor's,2.0,108264.0,2,4.0,3,No,No,single,2024/08/04,18,no
+EMP0937,Paul Thomas,20,female,Operations,Operations Analyst,Bachelors,0.0,52519.0,3,4.0,4,NO,no,Married,2024-07-22,30,1
+EMP0466,Steven Jones,36,Other,HR,HR Manager,Bachelors,10.0,111142.0,3,3.0,3,Yes,Yes,Married,2022-11-19,57,0
+EMP0600,Laura Walker,29,Male,Operations,Operations Coordinator,masters,8.0,45342.0,5,1.0,3,Yes,No,Single,2020/02/22,73,Yes
+EMP1165,Steven Hill,50,male,Sales,Sales Executive,phd,13.0,47217.0,2,5.0,4,No,No,Divorced,12/17/2019,58,1
+EMP1090,Amanda Hill,40,Non-binary,Marketing,Marketing Coordinator,Bachelor's,11.0,53048.0,5,2.0,2,no,yes,Married,2018/03/20,56,yes
+EMP0573,Charles Nguyen,27,Female,Finance,Financial Analyst,Bachelors,6.0,61675.0,3,4.0,3,No,No,Single,12/7/2016,68,1
+EMP0615,Rebecca Allen,59,FEMALE,Operations,Operations Analyst,Bachelors,15.0,72000.0,4,4.0,2,yes,Yes,Divorced,5/12/2018,33,0
+EMP0061,Steven Davis,37,Other,Operations,Operations Analyst,bachelors,,9999999.0,5,5.0,3,YES,No,married,6/12/2016,22,0
+EMP0434,Karen Miller,45,other,Operations,Operations Coordinator,Bachelor's,50.0,41149.0,5,5.0,4,no,No,Single,2016/01/17,105,Yes
+EMP0812,Sarah Gonzalez,31,FEMALE,Finance,Financial Analyst,Bachelor's,6.0,59035.0,3,4.0,3,yes,no,Single,2019-05-31,110,1
+EMP0093,Sarah Garcia,44,Female,Marketing,Marketing Specialist,masters,2.0,62618.0,5,4.0,2,No,No,married,2022/04/19,30,No
+EMP0972,Donna Torres,54,FEMALE,Operations,Operations Analyst,PhD,36.0,99055.0,3,3.0,3,YES,No,single,2023/07/20,90,yes
+EMP1159,Emily Williams,54,Female,Sales,Sales Executive,bachelors,3.0,41519.0,2,4.0,4,No,No,divorced,29-09-2020,72,Yes
+EMP0352,David Harris,44,male,Operations,Operations Manager,masters,13.0,123690.0,3,3.0,3,no,No,Single,2023/11/10,103,no
+EMP0195,Steven Jackson,44,Female,Marketing,Marketing Manager,bachelors,16.0,127132.0,1,4.0,3,No,No,single,11/6/2024,33,No
+EMP0281,Karen Lee,59,Non-binary,IT,IT Manager,PhD,20.0,124908.0,3,3.0,2,yes,no,Divorced,07-05-2018,26,yes
+EMP1098,Jane Young,52,MALE,HR,HR Generalist,Masters,29.0,56708.0,5,4.0,3,yes,Yes,divorced,8/6/2021,32,1
+EMP0889,Thomas Moore,21,Non-binary,IT,Systems Analyst,Masters,0.0,63138.0,2,3.0,3,No,Yes,married,12-01-2022,76,Yes
+EMP0360,Karen Martinez,60,Other,IT,Systems Analyst,PhD,0.0,47986.0,3,3.0,5,NO,No,single,2019/05/13,91,Yes
+EMP1233,Helen Martin,52,MALE,IT,Developer,Master's,31.0,97476.0,4,4.0,5,No,No,Married,30-06-2024,85,0
+EMP0616,Jane Rodriguez,34,Male,Finance,Accountant,Bachelor's,10.0,44538.0,3,3.0,4,NO,No,divorced,11/20/2023,80,1
+EMP0942,Robert Lee,59,Non-binary,Marketing,Marketing Coordinator,phd,40.0,62337.0,1,1.0,3,YES,no,single,2023-07-06,67,no
+EMP0592,Anthony Smith,31,female,Finance,Finance Manager,phd,7.0,101397.0,5,3.0,2,no,No,married,11/3/2024,36,0
+EMP0459,Emily Hernandez,55,Other,Marketing,Marketing Coordinator,Masters,33.0,61135.0,4,3.0,3,No,No,single,11-12-2018,62,1
+EMP0559,Charles Allen,56,MALE,Sales,Sales Representative,PhD,19.0,52891.0,3,4.0,3,YES,Yes,Married,8/25/2021,17,0
+EMP0183,Mark Scott,29,Other,IT,Developer,Master's,10.0,73148.0,1,4.0,4,no,No,Divorced,2022-05-06,21,Yes
+EMP0111,Robert King,29,Female,Operations,Operations Manager,masters,4.0,106031.0,3,4.0,4,Yes,No,Married,10/31/2019,84,no
+EMP1032,Rebecca Young,25,Non-binary,Marketing,Marketing Specialist,Bachelors,1.0,64683.0,4,4.0,3,yes,No,Divorced,18-06-2024,110,yes
+EMP1172,Debra White,38,Non-binary,HR,HR Manager,High School,0.0,94105.0,1,5.0,4,Yes,No,Divorced,2021-10-03,23,Yes
+EMP0205,Matthew Davis,58,male,Sales,Sales Executive,PhD,30.0,71059.0,4,4.0,4,YES,No,married,4/20/2020,71,yes
+EMP0598,Michelle Rodriguez,34,Other,Hr,HR Generalist,Masters,13.0,56963.0,3,4.0,3,no,No,single,2025/10/11,79,0
+EMP0912,William King,52,Other,HR,HR Manager,phd,2.0,98070.0,2,3.0,4,no,Yes,Divorced,2024/01/27,66,0
+EMP0888,Helen Moore,24,FEMALE,IT,QA Engineer,Master's,1.0,41254.0,3,3.0,2,yes,Yes,Married,2019/03/27,55,No
+EMP1126,Thomas Brown,54,female,Sales,Sales Executive,Bachelors,32.0,65590.0,3,4.0,1,no,No,Divorced,22-02-2024,44,0
+EMP0910,Nancy Scott,44,Other,Finance,Accountant,High School,24.0,58147.0,3,3.0,4,yes,No,married,2025-08-18,101,No
+EMP0603,Dorothy Harris,31,Other,Operations,Operations Manager,PhD,6.0,105288.0,3,5.0,4,YES,No,divorced,13-01-2021,103,0
+EMP0184,Thomas Wilson,58,Other,Sales,Sales Executive,bachelors,1.0,38037.0,3,4.0,5,YES,no,Divorced,05-03-2016,26,yes
+EMP0138,Joshua Jackson,22,female,Marketing,Marketing Specialist,phd,1.0,50833.0,3,4.0,3,yes,No,Married,12/5/2020,96,0
+EMP0709,Nancy Davis,42,Non-binary,Finance,Finance Manager,Masters,14.0,115482.0,3,4.0,2,no,No,Married,13-06-2022,56,yes
+EMP0081,Sarah Sanchez,32,Male,SALES,Sales Manager,bachelors,0.0,82738.0,3,1.0,5,YES,Yes,Divorced,19-03-2017,90,0
+EMP0894,Charles Walker,36,Non-binary,Marketing,Marketing Specialist,bachelors,18.0,79732.0,3,2.0,4,No,Yes,married,11-08-2025,20,Yes
+EMP0537,Sandra Jones,44,other,Marketing,Marketing Coordinator,Master's,23.0,56739.0,4,3.0,4,NO,No,Divorced,2020/11/08,27,no
+EMP0481,Nancy Ramirez,48,female,Sales,Sales Manager,Bachelors,23.0,126964.0,5,1.0,3,Yes,yes,married,21-12-2017,26,Yes
+EMP0166,Donald White,21,MALE,Marketing,Marketing Coordinator,Masters,2.0,46542.0,3,5.0,1,No,No,Married,1/9/2022,22,yes
+EMP0249,Lisa Lee,26,Male,IT,Systems Analyst,PhD,8.0,76897.0,3,5.0,2,Yes,No,Single,3/10/2020,94,No
+EMP0308,Helen Miller,37,Male,Marketing,Marketing Specialist,Bachelor's,19.0,89332.0,2,4.0,4,No,No,Divorced,2023/08/31,66,yes
+EMP0742,Steven Allen,20,MALE,Finance,Accountant,bachelors,1.0,35151.0,3,3.0,3,No,Yes,Married,2022-08-22,107,0
+EMP0542,William Moore,55,Non-binary,IT,QA Engineer,bachelors,,66259.0,2,3.0,1,NO,No,Single,2/7/2024,12,Yes
+EMP0335,Paul Wilson,38,Non-binary,Operations,Operations Analyst,Bachelor's,8.0,69721.0,5,3.0,5,No,No,divorced,2021-09-30,30,yes
+EMP0098,Karen Hernandez,33,Male,Operations,Operations Coordinator,phd,9.0,48987.0,4,3.0,4,no,No,Married,2024-06-19,35,0
+EMP0552,Matthew Lewis,32,Other,Operations,Operations Coordinator,masters,1.0,,3,3.0,5,yes,Yes,Married,5/30/2020,35,no
+EMP1242,Joseph Wilson,50,male,HR,HR Generalist,Bachelors,12.0,38580.0,4,2.0,3,No,no,divorced,25-03-2026,120,0
+EMP0908,Dorothy Martinez,48,Female,IT,Systems Analyst,Bachelors,14.0,79861.0,3,4.0,2,YES,Yes,married,5/25/2025,53,no
+EMP0932,Daniel Taylor,24,Other,Sales,Sales Executive,masters,0.0,34790.0,3,4.0,5,yes,No,divorced,15-09-2023,86,Yes
+EMP0775,Charles Walker,36,female,Marketing,Marketing Manager,Master's,17.0,122097.0,4,4.0,3,YES,No,Divorced,6/30/2020,27,yes
+EMP0637,Robert Harris,55,Female,Sales,Sales Executive,High School,8.0,42054.0,3,4.0,4,yes,No,married,12/16/2024,18,No
+EMP1188,James Martinez,41,other,HR,HR Specialist,High School,10.0,69612.0,3,3.0,1,no,No,divorced,2022/01/29,93,1
+EMP0303,Michael Nguyen,56,Female,Marketing,Marketing Coordinator,Masters,37.0,76005.0,1,4.0,3,No,no,divorced,7/17/2016,66,0
+EMP0345,Dorothy Scott,22,Male,HR,HR Generalist,Bachelor's,3.0,38720.0,3,1.0,4,Yes,No,married,2020-11-18,62,No
+EMP0389,Joseph Gonzalez,59,other,Operations,Operations Coordinator,PhD,21.0,64603.0,3,3.0,1,YES,No,Single,2024/08/04,26,0
+EMP0236,Stephanie Torres,48,Male,Marketing,Marketing Manager,High School,25.0,140602.0,2,2.0,3,yes,Yes,single,2023/11/10,88,0
+EMP0916,John Gonzalez,44,female,Sales,Sales Representative,bachelors,1.0,38741.0,3,1.0,3,yes,No,Divorced,17-04-2022,64,No
+EMP1120,Paul Scott,39,female,Operations,Operations Coordinator,Master's,14.0,47816.0,2,1.0,2,Yes,No,Single,2019-01-28,48,1
+EMP0306,Nancy Flores,50,female,Operations,Operations Analyst,PhD,18.0,76633.0,3,1.0,1,NO,No,married,2022/01/31,118,No
+EMP0869,Debra Harris,24,female,Finance,Accountant,Masters,6.0,,3,3.0,3,yes,Yes,divorced,15-05-2026,53,yes
+EMP1035,James Jackson,32,Female,Sales,Sales Executive,Bachelor's,5.0,35492.0,3,1.0,1,No,No,Divorced,4/17/2016,109,no
+EMP0250,Dorothy Martin,37,FEMALE,HR,HR Specialist,phd,2.0,53973.0,3,3.0,4,NO,No,Married,2023/12/06,84,no
+EMP0856,Stephanie Walker,53,female,Operations,Operations Coordinator,phd,14.0,37231.0,1,4.0,3,yes,Yes,Single,24-07-2017,76,0
+EMP0839,Kevin Miller,57,female,Finance,Accountant,Bachelor's,24.0,48965.0,3,3.0,5,Yes,No,divorced,2024-01-15,12,no
+EMP0072,David Walker,44,female,Sales,Sales Manager,Master's,23.0,125363.0,3,3.0,4,yes,No,single,7/21/2019,54,Yes
+EMP0095,James Thompson,24,other,Sales,Sales Executive,High School,0.0,41930.0,2,3.0,3,no,No,married,2022-11-18,35,1
+EMP0614,Michael Hernandez,25,other,Finance,Financial Analyst,phd,1.0,68099.0,3,3.0,2,NO,Yes,married,2/18/2019,77,no
+EMP0034,Emily Scott,33,Male,Sales,Sales Representative,masters,4.0,43569.0,2,3.0,4,no,No,married,22-04-2021,76,No
+EMP0866,Laura Davis,60,Male,Marketing,Marketing Specialist,phd,31.0,105936.0,3,1.0,3,yes,no,Divorced,8/1/2025,21,0
+EMP0449,Debra Harris,41,FEMALE,Marketing,Marketing Specialist,PhD,4.0,62013.0,4,1.0,5,No,Yes,Married,2/2/2024,63,1
+EMP0446,Nancy Lee,51,female,Finance,Finance Manager,phd,29.0,137891.0,3,4.0,2,NO,No,Single,2022-07-14,97,1
+EMP0931,Ashley Brown,38,MALE,Operations,Operations Analyst,PhD,2.0,53544.0,5,5.0,3,YES,No,Married,22-01-2019,77,yes
+EMP0655,Andrew Robinson,22,female,HR,HR Specialist,Bachelors,4.0,60394.0,3,4.0,3,Yes,No,Married,2021/11/23,104,0
+EMP0766,Rebecca Brown,57,male,Marketing,Marketing Specialist,Masters,15.0,77329.0,4,3.0,4,YES,No,single,2021/05/09,96,1
+EMP0078,Kenneth Brown,32,Other,Sales,Sales Executive,masters,13.0,57780.0,2,5.0,3,No,No,divorced,21-06-2024,78,No
+EMP0085,Donna Wright,27,FEMALE,IT,IT Manager,Master's,6.0,105211.0,4,3.0,5,no,No,divorced,2022-09-11,63,Yes
+EMP0987,Emily Brown,40,MALE,Sales,Sales Manager,Bachelors,14.0,125687.0,2,3.0,5,yes,Yes,Married,2023/06/04,85,1
+EMP0083,Robert Williams,56,Male,sales,Sales Representative,Masters,9.0,42949.0,3,2.0,5,No,No,divorced,10/23/2023,86,yes
+EMP0458,Donald Harris,34,male,Operations,Operations Analyst,PhD,2.0,57268.0,3,3.0,4,No,No,Single,2023/03/15,49,No
+EMP0721,Sarah Jones,23,male,IT,Systems Analyst,Master's,0.0,59463.0,3,4.0,4,NO,No,Single,02-10-2020,22,0
+EMP0833,Andrew Scott,60,Non-binary,It,QA Engineer,High School,12.0,47242.0,3,3.0,4,no,no,Married,5/11/2016,30,0
+EMP0437,Joshua Thompson,27,other, Sales ,Sales Representative,bachelors,7.0,49214.0,5,3.0,4,YES,yes,married,2026/01/02,66,0
+EMP0705,Stephanie Ramirez,52,Non-binary,Operations,Operations Manager,Bachelor's,18.0,118199.0,2,5.0,5,Yes,No,divorced,07-09-2022,108,1
+EMP1012,John Martinez,31,Male,HR,HR Specialist,Bachelor's,8.0,72945.0,4,4.0,3,YES,No,Married,1/19/2023,117,0
+EMP0405,Joseph Allen,35,Other,Finance,Finance Manager,High School,1.0,96506.0,4,4.0,1,YES,Yes,divorced,2017-10-05,75,0
+EMP1112,David Young,28,MALE,Finance,Financial Analyst,phd,5.0,58745.0,3,5.0,3,NO,No,Married,11-01-2021,119,No
+EMP0679,Michael Davis,26,MALE,Finance,Financial Analyst,phd,1.0,62262.0,3,4.0,3,yes,No,Divorced,9/18/2021,52,0
+EMP1164,Karen Harris,30,MALE,IT,QA Engineer,Bachelors,0.0,43715.0,4,1.0,3,no,No,Divorced,3/25/2016,16,1
+EMP0105,Kenneth Nguyen,41,Other,Operations,Operations Manager,masters,20.0,122709.0,2,2.0,3,NO,No,single,2020/12/16,104,1
+EMP0784,Karen Robinson,22,Non-binary,Marketing,Marketing Coordinator,phd,3.0,39163.0,3,3.0,4,yes,no,single,02-05-2025,117,0
+EMP0677,Ashley Robinson,29,female,Marketing,Marketing Manager,Master's,9.0,109408.0,2,5.0,3,yes,Yes,Married,10-04-2026,117,Yes
+EMP0063,Lisa Nguyen,44,MALE,Operations,Operations Analyst,Bachelors,21.0,82251.0,2,5.0,4,yes,No,Single,14-08-2025,18,0
+EMP0282,Amanda Garcia,42,Non-binary,Finance,Accountant,phd,23.0,62958.0,4,2.0,5,no,No,Single,26-12-2021,96,0
+EMP0904,Sandra Garcia,39,Female,It,IT Manager,Masters,1.0,92107.0,2,4.0,5,YES,no,married,11/20/2024,25,no
+EMP0239,Matthew Martinez,55,Female,Operations,Operations Coordinator,phd,10.0,39913.0,3,2.0,2,YES,Yes,Married,5/7/2016,77,0
+EMP0224,David Johnson,48,Female,IT,QA Engineer,Bachelor's,24.0,65279.0,3,3.0,3,no,No,married,8/8/2024,32,1
+EMP0146,Andrew Allen,49,other,Marketing,Marketing Manager,Bachelors,23.0,126775.0,5,3.0,2,Yes,No,single,2022/07/18,90,Yes
+EMP1190,Karen Clark,48,Other,IT,QA Engineer,Master's,5.0,46210.0,3,2.0,5,yes,Yes,single,5/28/2026,93,no
+EMP0374,Matthew Johnson,43,Non-binary,IT,Developer,Master's,24.0,89264.0,2,3.0,5,yes,No,divorced,03-02-2016,45,No
+EMP0119,Debra Hill,27,other,Marketing,Marketing Specialist,High School,9.0,72492.0,3,3.0,5,yes,Yes,divorced,11/25/2024,45,No
+EMP0909,Emily Young,58,female,Marketing,Marketing Coordinator,PhD,15.0,49162.0,1,4.0,5,Yes,No,single,2025-10-09,29,1
+EMP0251,Stephanie Lopez,58,MALE,Sales,Sales Manager,PhD,23.0,132344.0,3,1.0,2,No,No,married,2020-05-22,106,yes
+EMP1229,Amanda Moore,20,MALE,  IT  ,QA Engineer,PhD,2.0,32211.0,3,4.0,4,Yes,No,divorced,2021/02/22,108,no
+EMP0010,Jessica Jackson,60,MALE,Hr,HR Generalist,bachelors,28.0,56800.0,4,1.0,5,YES,No,Single,2025/10/05,97,no
+EMP0450,Robert Garcia,46,Non-binary,Operations,Operations Analyst,phd,1.0,53915.0,5,1.0,4,YES,Yes,married,3/13/2025,76,1
+EMP0991,Matthew Clark,52,Non-binary,HR,HR Manager,High School,31.0,140521.0,5,3.0,2,YES,Yes,married,2022/02/16,44,1
+EMP0594,Sarah Allen,28,other,Sales,Sales Manager,PhD,9.0,109991.0,3,3.0,2,Yes,Yes,married,25-11-2018,33,1
+EMP0390,Michelle Miller,56,Non-binary,HR,HR Manager,masters,35.0,153136.0,5,2.0,3,NO,Yes,single,2026/06/20,107,0
+EMP1000,Jane Rodriguez,32,Other,It,IT Manager,High School,3.0,102107.0,3,4.0,3,no,Yes,Married,4/22/2018,89,No
+EMP1023,Michael Harris,58,female,IT,IT Manager,PhD,11.0,112352.0,3,3.0,3,NO,No,Divorced,2018-07-09,33,No
+EMP0558,Debra Brown,53,Male,Sales,Sales Executive,masters,19.0,54776.0,2,5.0,1,YES,No,married,2023-12-16,24,Yes
+EMP0461,Rebecca Moore,25,FEMALE,Sales,Sales Representative,bachelors,4.0,36867.0,3,1.0,3,NO,No,divorced,26-05-2024,60,no
+EMP1174,Betty Robinson,50,Non-binary,Operations,Operations Coordinator,PhD,20.0,49099.0,4,3.0,4,NO,no,single,2017-07-10,20,1
+EMP0145,Robert Perez,49,Other,Finance,Accountant,Masters,8.0,35632.0,5,4.0,2,No,No,Married,2020/05/28,83,0
+EMP0502,John Wright,22,other,Sales,Sales Manager,Bachelors,1.0,104630.0,3,5.0,2,yes,No,married,24-06-2023,38,0
+EMP1177,Mark Martin,57,FEMALE,IT,QA Engineer,Bachelor's,38.0,73512.0,1,5.0,3,No,No,Married,16-01-2021,55,1
+EMP0540,Betty Martinez,32,female,Marketing,Marketing Coordinator,Master's,0.0,43209.0,5,5.0,4,NO,No,Divorced,31-03-2023,63,1
+EMP0178,Laura Hernandez,57,FEMALE,HR,HR Specialist,Bachelors,7.0,73818.0,3,1.0,3,No,No,divorced,2016-08-28,46,No
+EMP1231,Ashley Anderson,35,Other,HR,HR Manager,Bachelors,4.0,104622.0,3,1.0,2,no,Yes,single,23-02-2026,69,Yes
+EMP0786,Joseph Torres,40,Male,SALES,Sales Representative,Masters,15.0,54747.0,1,1.0,5,Yes,No,single,8/22/2020,88,0
+EMP0662,Lisa Jackson,22,Female,Finance,Finance Manager,Master's,0.0,96373.0,3,3.0,3,NO,No,Married,2020/12/09,75,yes
+EMP0545,Michelle Wilson,43,Non-binary,IT,Systems Analyst,bachelors,10.0,70967.0,3,2.0,5,no,No,Single,2021/07/01,21,No
+EMP0008,Stephanie Sanchez,55,FEMALE,HR,HR Specialist,Master's,13.0,76584.0,4,3.0,3,Yes,No,Married,11/18/2024,71,No
+EMP0625,Betty Miller,44,Other,HR,HR Generalist,masters,9.0,40997.0,1,4.0,4,YES,No,married,12/12/2022,107,No
+EMP0954,Emily White,52,Other,HR,HR Generalist,PhD,17.0,55899.0,3,5.0,4,yes,no,single,15-03-2026,28,1
+EMP0358,Lisa Scott,40,female,HR,HR Generalist,masters,18.0,50639.0,3,4.0,4,yes,Yes,single,2023/11/10,64,0
+EMP0330,Rebecca Hernandez,54,other,HR,HR Generalist,PhD,5.0,52094.0,3,3.0,3,NO,No,Single,6/15/2018,52,no
+EMP0794,Andrew Davis,53,MALE,Operations,Operations Analyst,PhD,9.0,72003.0,4,2.0,3,yes,yes,single,17-02-2016,10,Yes
+EMP0939,Dorothy Brown,36,Female,Sales,Sales Executive,Bachelors,7.0,37879.0,4,2.0,3,no,yes,Married,31-03-2018,96,1
+EMP0259,Jessica Martin,27,MALE,Marketing,Marketing Coordinator,bachelors,6.0,44290.0,3,2.0,1,Yes,No,Divorced,12/5/2025,45,0
+EMP0985,William Gonzalez,37,MALE,HR,HR Specialist,PhD,8.0,71836.0,4,1.0,3,yes,No,divorced,9/4/2022,88,1
+EMP1135,Rebecca Nguyen,22,Other,Operations,Operations Manager,Bachelors,3.0,101298.0,5,5.0,3,Yes,No,Divorced,11/9/2023,99,1
+EMP0874,Stephanie Lee,48,Male,Finance,Finance Manager,bachelors,21.0,129426.0,3,3.0,5,yes,Yes,Divorced,2022-01-22,12,no
+EMP0672,Dorothy Perez,23,male,Hr,HR Manager,High School,2.0,101484.0,5,4.0,3,NO,No,single,2021/11/05,101,yes
+EMP0938,Michelle Moore,46,MALE,Finance,Financial Analyst,PhD,9.0,75597.0,2,3.0,1,yes,No,married,23-03-2018,37,yes
+EMP0526,Sandra Nguyen,58,female,Operations,Operations Analyst,phd,31.0,104765.0,3,2.0,4,no,No,single,2017-03-18,73,1
+EMP1041,Paul Martinez,30,Female,Operations,Operations Analyst,bachelors,8.0,64470.0,2,3.0,5,YES,No,Single,1/1/2024,52,1
+EMP0737,Charles Young,30,FEMALE, Sales ,Sales Representative,Bachelor's,9.0,38476.0,4,3.0,4,NO,No,Divorced,2020/01/16,108,0
+EMP0848,Matthew Nguyen,29,FEMALE,Finance,Finance Manager,Master's,10.0,114460.0,1,4.0,3,Yes,Yes,Married,2017-01-30,27,0
+EMP1213,Mark Ramirez,59,Female,Finance,Accountant,High School,0.0,46032.0,2,5.0,3,YES,No,divorced,2023-10-27,106,no
+EMP0441,Amanda Johnson,49,Female,Marketing,Marketing Specialist,Bachelors,5.0,58880.0,1,4.0,5,No,No,married,2017-06-05,86,1
+EMP0532,Stephanie Williams,57,Non-binary,Sales,Sales Representative,Bachelor's,2.0,34191.0,5,4.0,3,NO,no,Divorced,1/3/2020,54,0
+EMP0227,Lisa Davis,29,Male,Operations,Operations Coordinator,PhD,1.0,42142.0,4,4.0,2,no,No,divorced,27-11-2018,98,0
+EMP0229,Laura Allen,24,FEMALE,IT,IT Manager,PhD,0.0,96513.0,5,1.0,5,yes,Yes,married,2023-07-24,50,no
+EMP1107,Daniel Johnson,36,Male,Operations,Operations Manager,Master's,5.0,98151.0,4,4.0,3,yes,No,Married,1/3/2021,88,yes
+EMP0213,Amanda Martinez,55,female,Operations,Operations Analyst,Master's,1.0,67784.0,3,5.0,3,NO,No,single,2021/10/12,21,0
+EMP0080,William Taylor,30,Other,Sales,Sales Manager,Master's,4.0,101947.0,4,3.0,4,no,No,Married,8/24/2025,58,0
+EMP0149,Robert King,37,male,Finance,Accountant,Bachelors,9.0,37052.0,3,4.0,4,YES,No,single,2026/03/25,96,0
+EMP1074,Lisa Lewis,27,Male,Operations,Operations Coordinator,PhD,4.0,33712.0,3,2.0,2,yes,No,Married,3/11/2023,104,no
+EMP0797,Laura Hill,30,Female,IT,Systems Analyst,PhD,8.0,68353.0,3,3.0,3,Yes,Yes,Married,2020-05-19,19,0
+EMP0824,Laura Martinez,53,Male,Operations,Operations Analyst,Bachelor's,0.0,59836.0,2,3.0,3,No,No,Married,2023-08-14,100,0
+EMP0134,Donald Torres,47,Female,HR,HR Generalist,Bachelors,28.0,52976.0,2,3.0,3,no,No,married,05-03-2023,103,yes
+EMP0882,Daniel Perez,57,FEMALE,IT,Developer,Masters,24.0,77647.0,4,2.0,3,No,No,Married,02-02-2026,73,0
+EMP0409,Ashley King,44,Non-binary,Marketing,Marketing Specialist,PhD,21.0,88190.0,4,3.0,4,yes,Yes,divorced,29-04-2017,63,0
+EMP0789,Amanda Flores,25,other,IT,IT Manager,Bachelor's,4.0,106040.0,3,3.0,3,NO,No,Married,9/17/2024,57,1
+EMP0508,Sarah Smith,24,MALE,Operations,Operations Analyst,Masters,1.0,59766.0,4,3.0,3,no,No,Married,27-03-2018,39,1
+EMP0997,Emily Torres,20,female,it,IT Manager,masters,0.0,-45000.0,3,3.0,4,no,No,married,2023/07/25,19,0
+EMP0505,Joseph Young,42,FEMALE,Finance,Finance Manager,Bachelor's,24.0,124244.0,4,4.0,3,NO,No,single,2/23/2020,41,0
+EMP0757,Mark Lewis,53,Other,IT,Developer,bachelors,0.0,54718.0,3,2.0,4,No,Yes,Married,8/9/2024,31,0
+EMP0348,Betty Smith,54,Non-binary,IT,QA Engineer,masters,18.0,46706.0,5,2.0,3,NO,No,married,2016-03-03,34,No
+EMP0387,Thomas Hill,40,Female,IT,Systems Analyst,Master's,11.0,74054.0,2,4.0,5,no,no,married,5/3/2024,22,0
+EMP0001,Jessica Johnson,58,female,hr,HR Specialist,Masters,28.0,96318.0,3,3.0,2,Yes,no,Single,14-06-2018,84,Yes
+EMP0361,Emily Miller,36,Non-binary,IT,Systems Analyst,Bachelors,11.0,77232.0,3,3.0,3,NO,No,Divorced,2020/01/18,118,1
+EMP1206,Charles Smith,56,other,HR,HR Specialist,Bachelors,21.0,85968.0,3,3.0,2,No,No,Single,2024/12/30,82,1
+EMP0476,Michael Nguyen,33,Non-binary,sales,Sales Executive,phd,7.0,38539.0,5,5.0,5,No,No,single,2018-09-24,60,yes
+EMP0876,Daniel Martinez,54,Male,Sales,Sales Manager,masters,34.0,140737.0,3,5.0,5,no,No,Divorced,2022-12-22,111,yes
+EMP0870,John Moore,37,female,IT,Systems Analyst,bachelors,0.0,65580.0,2,4.0,3,yes,no,Divorced,2020/01/21,11,1
+EMP0850,Rebecca Taylor,53,Female,IT,Developer,masters,6.0,73717.0,3,2.0,3,YES,no,Married,2019-08-08,18,0
+EMP0696,Mark Harris,35,other,Marketing,Marketing Specialist,Master's,13.0,78221.0,3,3.0,5,yes,yes,divorced,22-08-2022,98,No
+EMP0173,Charles Wilson,29,FEMALE,Operations,Operations Coordinator,masters,10.0,43412.0,2,4.0,3,Yes,No,Single,1/4/2019,14,Yes
+EMP0451,Anthony Anderson,39,Non-binary,Marketing,Marketing Manager,Bachelors,19.0,124737.0,5,4.0,3,NO,No,single,2026/05/23,27,Yes
+EMP0126,Michelle Garcia,55,MALE,Finance,Financial Analyst,masters,3.0,76817.0,4,1.0,4,Yes,Yes,Divorced,12/31/2020,101,yes
+EMP0717,James King,35,FEMALE,Operations,Operations Manager,Masters,8.0,100649.0,3,2.0,2,yes,No,Married,7/26/2019,43,yes
+EMP0531,Debra Hernandez,36,other,IT,IT Manager,phd,1.0,95671.0,3,5.0,3,YES,No,Divorced,2019-08-05,71,Yes
+EMP0091,Kevin King,53,female,Marketing,Marketing Manager,Master's,5.0,92162.0,3,2.0,1,NO,Yes,married,31-01-2024,32,1
+EMP1234,Helen Smith,54,Non-binary,IT,QA Engineer,Masters,10.0,49055.0,3,4.0,2,no,no,Married,2018-02-06,41,1
+EMP0182,Laura Torres,26,male,Operations,Operations Coordinator,Master's,4.0,43736.0,4,5.0,1,NO,No,Single,1/17/2017,32,1
+EMP0738,Betty Moore,24,male,Finance,Accountant,Master's,2.0,40658.0,4,2.0,4,No,No,Single,30-07-2022,72,no
+EMP0415,Michael Scott,53,MALE,Finance,Finance Manager,High School,3.0,100812.0,3,5.0,3,yes,No,Divorced,04-03-2021,85,1
+EMP0252,Kevin Lee,55,male,Operations,Operations Manager,Bachelors,2.0,106141.0,3,3.0,3,No,no,Divorced,01-08-2019,112,No
+EMP0070,Betty Torres,38,MALE,Hr,HR Generalist,Bachelors,6.0,41732.0,3,3.0,3,NO,No,divorced,19-11-2024,67,0
+EMP0132,Debra Wright,25,female,Sales,Sales Executive,PhD,4.0,39896.0,5,3.0,3,yes,No,Married,18-11-2024,31,no
+EMP0301,Dorothy Thompson,36,female,Finance,Finance Manager,Master's,13.0,107250.0,2,3.0,5,Yes,No,divorced,4/29/2024,110,No
+EMP0846,John Hernandez,36,FEMALE,Finance,Finance Manager,Masters,10.0,108508.0,2,3.0,3,no,No,Married,2019/12/12,18,0
+EMP0327,Steven Thompson,40,female,Marketing,Marketing Manager,Master's,19.0,131413.0,4,1.0,2,yes,No,married,2018/03/15,88,No
+EMP1247,Thomas Wright,20,Female,Finance,Accountant,PhD,0.0,41958.0,2,2.0,3,Yes,No,Married,16-12-2024,106,no
+EMP0891,Steven Ramirez,42,Other,Sales,Sales Executive,bachelors,1.0,36494.0,3,3.0,5,NO,No,Single,06-05-2024,118,No
+EMP0500,Betty Davis,56,Male,SALES,Sales Manager,masters,14.0,114814.0,2,4.0,3,No,No,divorced,2019/07/22,20,yes
+EMP1009,Rebecca Miller,27,Other,Marketing,Marketing Manager,High School,6.0,103423.0,3,4.0,3,No,No,Married,2018-07-12,25,No
+EMP0365,Steven White,58,other,Marketing,Marketing Coordinator,Bachelor's,40.0,69679.0,5,2.0,3,No,No,divorced,2023-11-10,28,no
+EMP0496,Amanda Martinez,37,male,Finance,Finance Manager,phd,5.0,100640.0,3,3.0,3,NO,No,Divorced,9/16/2020,55,Yes
+EMP1187,Thomas Johnson,53,MALE,Marketing,Marketing Coordinator,Masters,32.0,67255.0,3,3.0,3,yes,No,single,2016/07/29,98,1
+EMP0339,Kevin Miller,30,Non-binary,Marketing,Marketing Manager,Masters,1.0,95673.0,3,3.0,4,YES,no,divorced,2017-06-17,101,1
+EMP0422,Emily Thompson,41,Male,HR,HR Specialist,bachelors,0.0,58399.0,4,,1,yes,no,single,31-12-2017,18,1
+EMP0165,Michael Ramirez,58,FEMALE,Operations,Operations Coordinator,Bachelor's,14.0,50077.0,3,4.0,3,Yes,No,Divorced,01-08-2020,118,yes
+EMP0029,Mark Williams,50,Other,HR,HR Specialist,Bachelors,29.0,89661.0,2,5.0,3,yes,No,Married,2018-07-02,11,no
+EMP0517,Robert Martinez,58,male,Sales,Sales Executive,Master's,0.0,37771.0,3,4.0,4,no,No,Single,3/18/2016,25,1
+EMP0194,Matthew Harris,43,female,Marketing,Marketing Coordinator,High School,11.0,40943.0,3,3.0,3,YES,No,married,4/20/2016,69,no
+EMP0878,Mark Nguyen,21,Male,Operations,Operations Manager,Master's,1.0,95913.0,3,5.0,4,Yes,No,married,8/24/2021,85,No
+EMP1053,Steven Gonzalez,43,female,Operations,Operations Analyst,phd,22.0,88205.0,3,4.0,3,Yes,No,Divorced,4/17/2022,119,1
+EMP0170,Betty Martin,34,Non-binary,Operations,Operations Manager,bachelors,8.0,102406.0,2,3.0,2,yes,Yes,divorced,22-03-2026,68,1
+EMP0799,Ashley Smith,40,Non-binary,Operations,Operations Manager,Bachelor's,21.0,116622.0,5,5.0,3,Yes,No,single,2022-11-19,10,yes
+EMP0653,Helen Jones,53,Other,IT,QA Engineer,PhD,11.0,47465.0,5,4.0,4,yes,No,Married,29-03-2017,70,1
+EMP0174,David Gonzalez,42,other,HR,HR Generalist,masters,16.0,47805.0,3,4.0,3,yes,no,Married,2024-04-25,115,0
+EMP0519,Stephanie Gonzalez,35,Non-binary,Operations,Operations Analyst,PhD,8.0,59170.0,4,3.0,2,NO,No,Divorced,13-12-2019,75,no
+EMP1037,Debra Scott,27,male,Marketing,Marketing Specialist,phd,7.0,79010.0,5,5.0,3,NO,No,single,2024/05/16,31,0
+EMP0880,Thomas Robinson,45,FEMALE,Operations,Operations Coordinator,Bachelors,7.0,32508.0,3,4.0,2,NO,No,Single,2019-12-12,25,0
+EMP0492,Jessica Harris,44,FEMALE,Marketing,Marketing Manager,masters,14.0,110411.0,3,3.0,4,No,No,married,15-12-2023,35,yes
+EMP0074,William Martin,33,Male,IT,QA Engineer,bachelors,14.0,50625.0,3,4.0,3,yes,No,married,14-08-2020,25,yes
+EMP1067,Michael Martinez,55,Female,Operations,Operations Coordinator,Bachelor's,35.0,58689.0,3,3.0,4,YES,Yes,married,05-05-2017,89,Yes
+EMP0588,Donna Perez,38,Non-binary,IT,Systems Analyst,phd,6.0,58993.0,3,4.0,4,Yes,No,Divorced,20-03-2019,111,No
+EMP0658,Joshua Jackson,52,Female,Operations,Operations Manager,High School,30.0,141435.0,3,4.0,2,no,No,Single,2020-02-19,71,No
+EMP0235,Michael Anderson,27,other,Marketing,Marketing Manager,Bachelors,9.0,108513.0,3,5.0,4,NO,no,Married,2/23/2023,37,No
+EMP0215,Nancy Ramirez,27,male,Marketing,Marketing Coordinator,bachelors,3.0,42019.0,3,2.0,5,yes,No,single,2024/11/02,120,Yes
+EMP0163,Matthew King,48,Other,IT,Systems Analyst,Bachelors,17.0,87183.0,3,4.0,3,Yes,No,Single,31-01-2021,117,1
+EMP0133,Amanda Johnson,45,FEMALE,Finance,Finance Manager,Masters,27.0,135892.0,5,3.0,3,No,no,Divorced,6/18/2020,95,1
+EMP0875,Anthony Miller,48,Female,Finance,Accountant,Master's,19.0,44502.0,1,1.0,4,No,Yes,divorced,2020-08-30,74,1
+EMP0826,James Miller,28,female,Operations,Operations Analyst,masters,3.0,67584.0,3,1.0,4,YES,Yes,Divorced,2021-02-22,104,0
+EMP1047,James Hernandez,21,Male,Finance,Financial Analyst,phd,1.0,63766.0,3,1.0,3,yes,Yes,married,2020-03-15,118,yes
+EMP0186,Emily Miller,47,MALE,HR,HR Specialist,phd,27.0,93348.0,2,4.0,4,yes,Yes,single,02-07-2021,29,0
+EMP0042,Thomas Moore,58,MALE,Marketing,Marketing Specialist,phd,28.0,87885.0,3,3.0,3,NO,No,Married,2022-12-23,33,1
+EMP0693,Amanda Garcia,31,female,Operations,Operations Manager,Bachelors,5.0,87852.0,3,4.0,2,No,No,single,07-06-2023,13,no
+EMP0109,Donald Perez,24,Male,Operations,Operations Manager,masters,5.0,105702.0,3,4.0,4,Yes,No,Divorced,12-02-2024,47,0
+EMP0974,Paul Flores,48,Non-binary,Sales,Sales Manager,Masters,16.0,124687.0,3,2.0,3,yes,No,single,09-04-2023,39,0
+EMP0569,Anthony Miller,23,FEMALE,Finance,Financial Analyst,phd,2.0,59942.0,2,5.0,2,no,No,Single,6/25/2024,92,0
+EMP0728,Emily White,60,female,Sales,Sales Representative,Masters,3.0,33309.0,4,3.0,4,yes,Yes,single,24-10-2017,23,0
+EMP1080,Stephanie Torres,36,Non-binary,Marketing,Marketing Specialist,masters,18.0,70710.0,4,1.0,3,yes,No,Single,26-12-2017,84,1
+EMP1227,Jessica Smith,38,MALE,IT,QA Engineer,PhD,4.0,41342.0,3,3.0,1,No,No,Divorced,8/24/2019,34,1
+EMP0484,Nancy Flores,54,Other,HR,HR Generalist,Bachelors,15.0,45352.0,3,3.0,4,NO,No,Divorced,2018/04/08,35,yes
+EMP0469,Joshua Anderson,42,Male,Marketing,Marketing Manager,Bachelors,6.0,101911.0,1,1.0,2,Yes,No,Divorced,2019/09/27,79,1
+EMP0025,Andrew Young,57,female,IT,Developer,bachelors,23.0,89380.0,3,4.0,4,Yes,Yes,divorced,08-12-2018,82,0
+EMP1092,Kevin Clark,40,other,Operations,Operations Analyst,bachelors,19.0,81690.0,3,4.0,1,yes,No,divorced,2025/12/26,82,1
+EMP0949,Daniel Williams,28,Female,Marketing,Marketing Coordinator,masters,7.0,40926.0,3,3.0,4,yes,No,Single,2022/02/01,45,yes
+EMP0849,Paul Lee,51,male,Operations,Operations Coordinator,PhD,26.0,63660.0,4,2.0,3,NO,No,single,2026-05-06,104,Yes
+EMP1078,Donald Davis,32,other,Finance,Accountant,Masters,14.0,46414.0,3,5.0,5,NO,No,divorced,05-07-2025,28,No
+EMP0367,Charles Flores,45,Non-binary,IT,IT Manager,High School,6.0,108053.0,1,5.0,3,NO,No,Married,27-11-2021,77,Yes
+EMP0951,Lisa Garcia,26,other,IT,Systems Analyst,Bachelors,3.0,58627.0,3,2.0,4,no,No,single,23-09-2023,32,0
+EMP1121,Steven Harris,47,Non-binary,IT,Developer,High School,29.0,93580.0,3,2.0,4,no,No,Divorced,2020-09-06,85,1
+EMP0384,Jane Flores,32,FEMALE,Finance,Financial Analyst,Master's,,73144.0,5,3.0,3,NO,No,Married,11/16/2021,31,yes
+EMP0718,Anthony Wright,44,other,Finance,Accountant,PhD,12.0,49034.0,3,3.0,4,yes,Yes,Married,17-05-2023,57,yes
+EMP0455,Kevin Martin,54,female,IT,IT Manager,Bachelor's,11.0,107474.0,3,5.0,5,NO,No,married,2016/04/21,49,0
+EMP0265,Donald Martinez,37,Non-binary,Finance,Finance Manager,Master's,13.0,114752.0,4,2.0,5,Yes,No,Divorced,2025/09/23,45,1
+EMP1250,Joshua Garcia,25,FEMALE,Marketing,Marketing Specialist,masters,0.0,62488.0,2,3.0,3,Yes,yes,Single,2024-09-10,79,Yes
+EMP0233,Laura White,44,Other,HR,HR Manager,High School,20.0,119518.0,3,4.0,3,No,Yes,Married,2022/01/27,98,Yes
+EMP0445,Amanda Brown,36,Female,HR,HR Specialist,Bachelor's,10.0,74629.0,5,3.0,5,No,No,Divorced,5/16/2020,103,no
+EMP0396,Kevin Smith,28,MALE,IT,QA Engineer,masters,7.0,41915.0,4,3.0,4,YES,No,divorced,23-06-2018,105,Yes
+EMP0918,Kenneth Nguyen,31,female,Operations,Operations Manager,Bachelors,0.0,93309.0,4,2.0,5,No,Yes,Married,09-01-2017,27,yes
+EMP0177,Daniel Martinez,22,male,Sales,Sales Executive,High School,2.0,42317.0,3,1.0,3,no,No,Divorced,11/20/2018,88,0
+EMP0019,William Harris,47,Male,Marketing,Marketing Coordinator,Bachelors,24.0,53689.0,3,3.0,4,yes,No,married,6/4/2023,114,yes
+EMP1118,Stephanie Martin,47,FEMALE,Marketing,Marketing Specialist,High School,0.0,72514.0,2,3.0,3,YES,No,Married,2021-09-24,102,1
+EMP1238,Nancy Wilson,32,FEMALE,IT,Developer,phd,7.0,72126.0,2,2.0,1,Yes,No,single,06-01-2026,89,No
+EMP0922,Donna Robinson,48,FEMALE,Operations,Operations Analyst,Masters,6.0,67901.0,4,2.0,5,No,No,divorced,13-02-2016,106,0
+EMP0771,Jane Nguyen,36,MALE,Marketing,Marketing Manager,Bachelor's,13.0,103491.0,3,3.0,3,yes,Yes,Single,2025-12-04,98,no
+EMP0596,Kenneth Smith,23,Other,Sales,Sales Executive,Masters,0.0,46736.0,3,4.0,5,YES,Yes,divorced,19-10-2024,30,1
+EMP0062,Kevin Taylor,42,Male,IT,Systems Analyst,Bachelor's,24.0,94609.0,3,3.0,3,NO,No,Married,4/11/2021,93,1
+EMP0273,John Walker,48,Non-binary,Operations,Operations Coordinator,Bachelor's,19.0,57952.0,4,4.0,3,No,No,Divorced,2023/12/29,108,1
+EMP1198,James Lewis,37,Non-binary,HR ,HR Manager,masters,16.0,124840.0,2,5.0,2,YES,Yes,single,2017/05/17,12,no
+EMP0279,Thomas Martin,60,MALE,Sales,Sales Representative,bachelors,28.0,56025.0,4,5.0,5,no,No,divorced,2022-07-18,26,0
+EMP0953,Emily Johnson,36,Non-binary,Operations,Operations Analyst,Master's,13.0,87999.0,4,3.0,4,no,No,married,2018/12/04,71,no
+EMP0695,Charles Walker,33,Female,Operations,Operations Coordinator,Bachelors,12.0,50641.0,5,3.0,3,Yes,No,Married,2026-06-13,19,0
+EMP0369,Kenneth Ramirez,59,other,Operations,Operations Manager,masters,19.0,122473.0,3,4.0,3,no,No,single,2019/06/15,38,1
+EMP1008,Jessica Walker,36,Other,Marketing,Marketing Manager,Bachelor's,0.0,95021.0,3,5.0,3,yes,No,Divorced,2017/06/09,36,0
+EMP0736,Betty Lee,46,Male,Hr,HR Specialist,masters,0.0,56719.0,3,4.0,3,No,No,married,2/16/2017,50,yes
+EMP0927,Stephanie White,48,other,IT,IT Manager,Bachelor's,25.0,131256.0,5,3.0,4,Yes,Yes,Married,2024/03/04,31,No
+EMP0975,Lisa Walker,36,MALE,IT,Developer,bachelors,13.0,72020.0,3,1.0,2,No,Yes,divorced,2024-11-06,111,no
+EMP0810,Matthew Thompson,45,MALE,IT,QA Engineer,Bachelor's,21.0,53692.0,3,3.0,5,no,No,single,2025-07-08,67,0
+EMP1156,Amanda White,54,male,Marketing,Marketing Coordinator,Bachelors,20.0,49819.0,3,1.0,3,YES,Yes,Single,2018-10-31,98,1
+EMP0548,Charles Martin,24,Female,HR,HR Generalist,PhD,6.0,48093.0,3,4.0,4,no,No,divorced,2020-07-22,83,1
+EMP1001,Sarah Lopez,26,other,Finance,Finance Manager,PhD,5.0,110911.0,3,5.0,2,No,Yes,married,2020/01/07,16,1
+EMP0689,Matthew Thomas,43,FEMALE,Operations,Operations Analyst,Bachelor's,21.0,73029.0,1,2.0,5,yes,No,Single,2/14/2021,48,yes
+EMP0739,Steven Miller,50,Female,Finance,Finance Manager,Bachelors,30.0,141807.0,2,3.0,5,No,No,Married,2/24/2018,88,1
+EMP1217,Mark Martinez,29,female,Sales,Sales Representative,Masters,4.0,43403.0,2,4.0,1,yes,Yes,Divorced,2020-07-24,28,Yes
+EMP0457,Steven White,48,Non-binary,Sales,Sales Manager,PhD,7.0,102746.0,4,2.0,1,YES,No,Single,17-08-2017,77,0
+EMP0394,Thomas Taylor,52,female,IT,IT Manager,High School,23.0,127766.0,3,4.0,5,NO,Yes,single,12/9/2017,90,No
+EMP0676,Paul Johnson,57,MALE,Marketing,Marketing Specialist,bachelors,22.0,85203.0,3,4.0,2,YES,No,Married,11/19/2018,50,0
+EMP0761,Laura Martinez,42,other,Marketing,Marketing Specialist,High School,6.0,64003.0,3,3.0,3,Yes,No,divorced,23-11-2023,87,1
+EMP0219,Michelle Rodriguez,29,Other,IT,Systems Analyst,Master's,9.0,66365.0,3,4.0,5,Yes,No,Married,16-04-2020,66,yes
+EMP0729,Michelle Smith,38,FEMALE,Operations,Operations Coordinator,bachelors,5.0,41049.0,4,5.0,3,Yes,Yes,Divorced,2026-02-07,60,yes
+EMP0420,Robert Gonzalez,54,Male,Finance,Accountant,Bachelors,17.0,52298.0,3,4.0,1,no,no,single,01-09-2018,80,0
+EMP0376,Sandra Sanchez,34,Female,Finance,Accountant,bachelors,8.0,41046.0,3,3.0,3,no,No,divorced,10/16/2018,66,0
+EMP0413,Nancy Jones,45,Non-binary,Marketing,Marketing Manager,masters,17.0,125275.0,2,4.0,1,no,No,Single,10/26/2022,78,0
+EMP0075,Lisa Garcia,42,MALE,Finance,Finance Manager,PhD,24.0,130283.0,2,3.0,2,No,No,Divorced,2023-06-24,45,0
+EMP1194,Stephanie Garcia,57,Male,Finance,Financial Analyst,High School,21.0,82238.0,2,5.0,4,No,No,single,2017/03/16,42,1
+EMP0979,Robert King,43,female,IT,Systems Analyst,Bachelors,7.0,63078.0,3,3.0,4,no,No,Single,2019-07-30,58,no
+EMP0501,Donna Lewis,32,other,HR,HR Manager,Bachelor's,3.0,91176.0,3,1.0,2,no,No,single,2026/05/28,10,yes
+EMP0907,Emily White,55,other,Operations,Operations Coordinator,Bachelor's,35.0,64137.0,1,2.0,3,no,No,single,2022-04-25,15,1
+EMP0617,Joshua Garcia,58,Female,Finance,Financial Analyst,Bachelors,15.0,85322.0,3,4.0,3,NO,No,single,2025/04/12,69,1
+EMP0115,Andrew King,40,MALE,HR,HR Specialist,PhD,4.0,67517.0,3,3.0,5,yes,Yes,Divorced,2022-03-21,98,No
+EMP0418,Sarah Davis,30,Other,Operations,Operations Analyst,phd,,62052.0,3,5.0,3,NO,No,Married,3/31/2020,93,Yes
+EMP0602,Ashley Jackson,21,male,HR,HR Manager,Master's,0.0,107058.0,3,4.0,5,YES,No,single,2021/05/24,117,0
+EMP0605,William Johnson,44,female,Finance,Finance Manager,Masters,11.0,103975.0,5,4.0,2,Yes,Yes,married,2024-06-30,115,no
+EMP0944,Amanda Gonzalez,51,Male,HR,HR Generalist,masters,25.0,68561.0,3,2.0,4,no,No,Divorced,6/28/2019,60,0
+EMP0090,James Young,29,Other,IT,Developer,PhD,7.0,75072.0,4,4.0,1,Yes,Yes,married,2022/02/24,78,1
+EMP0933,Stephanie Harris,60,Non-binary,Finance,Finance Manager,phd,1.0,96157.0,3,3.0,5,yes,No,Divorced,2018/04/29,67,1
+EMP1221,Stephanie Smith,47,Female,Marketing,Marketing Specialist,masters,7.0,69300.0,2,4.0,3,no,No,married,17-04-2022,41,No
+EMP0754,William Davis,48,male,IT,QA Engineer,masters,20.0,59028.0,3,5.0,3,Yes,No,Single,2026-01-16,51,yes
+EMP0499,Karen Thompson,56,female,Marketing,Marketing Specialist,PhD,8.0,74596.0,3,4.0,3,NO,No,Married,30-05-2025,116,yes
+EMP1209,Charles Hernandez,44,female,Operations,Operations Analyst,phd,18.0,88485.0,4,3.0,4,No,No,Divorced,2019-06-21,118,No
+EMP1004,Jane Moore,34,FEMALE,IT,Systems Analyst,PhD,,67348.0,3,4.0,4,YES,Yes,Married,10/18/2023,82,Yes
+EMP1002,Joseph Wilson,58,Female,Finance,Accountant,Masters,25.0,54349.0,3,,5,Yes,no,single,1/3/2025,64,1
+EMP0012,Kenneth Garcia,60,Female,Operations,Operations Analyst,Masters,27.0,96838.0,4,4.0,3,No,No,married,2017/11/07,57,1
+EMP0397,Emily Lewis,27,other,IT,Systems Analyst,phd,2.0,56888.0,1,5.0,2,No,yes,married,2024-05-10,89,1
+EMP0851,Mark Rodriguez,28,other,HR,HR Specialist,Bachelors,7.0,64648.0,4,5.0,3,NO,No,Married,12-11-2020,85,No
+EMP0556,Donald Lopez,50,MALE,HR,HR Specialist,bachelors,7.0,69366.0,5,4.0,2,No,No,Divorced,7/15/2022,112,No
+EMP0043,Stephanie Torres,32,Male,  IT  ,IT Manager,PhD,11.0,114075.0,4,4.0,4,Yes,No,single,2019/08/31,25,1
+EMP0168,Sandra Gonzalez,29,Female,IT,IT Manager,Bachelor's,8.0,114046.0,3,3.0,4,No,No,Single,2021-01-02,58,no
+EMP0417,Donald Lee,44,Other,IT,Systems Analyst,High School,23.0,83387.0,3,5.0,2,no,Yes,divorced,04-03-2026,33,No
+EMP0577,Jane Wilson,32,Other,Operations,Operations Coordinator,phd,0.0,33001.0,5,5.0,4,NO,No,Single,5/17/2019,68,yes
+EMP0268,Thomas Rodriguez,34,female,Operations,Operations Analyst,masters,3.0,62073.0,2,4.0,2,yes,No,Single,2/8/2018,101,no
+EMP1054,Ashley Young,20,female,Operations,Operations Manager,Bachelor's,0.0,99840.0,4,1.0,3,No,No,married,21-05-2024,90,0
+EMP0427,Jane Robinson,36,Female,Operations,Operations Coordinator,phd,11.0,46413.0,3,5.0,3,no,Yes,divorced,2018-05-19,111,no
+EMP0691,John Lee,51,Male,Operations,Operations Analyst,masters,4.0,71801.0,3,2.0,4,NO,No,single,2024-04-15,24,0
+EMP0545,Michelle Wilson,43,Non-binary,IT,Systems Analyst,bachelors,10.0,70967.0,3,2.0,5,no,No,Single,2021/07/01,21,No
+EMP1195,Rebecca King,29,Female,Finance,Accountant,Bachelors,3.0,48666.0,5,4.0,4,YES,No,divorced,2021-10-09,30,0
+EMP0675,Kenneth Lewis,22,male,SALES,Sales Representative,phd,3.0,35761.0,4,3.0,3,no,No,married,11/1/2022,56,yes
+EMP0690,Jane Hill,47,Female,Finance,Accountant,High School,27.0,52048.0,1,3.0,1,yes,No,single,10/10/2021,31,no
+EMP1123,Lisa Smith,59,Female,IT,Systems Analyst,Masters,21.0,84049.0,3,1.0,3,yes,Yes,single,16-09-2016,71,no
+EMP1249,Michael Ramirez,46,Other,HR,HR Specialist,High School,20.0,80975.0,4,4.0,3,NO,No,married,2020-12-16,88,1
+EMP0160,Jessica Robinson,40,female,HR,HR Generalist,bachelors,,60529.0,3,4.0,4,NO,No,Divorced,14-02-2020,34,no
+EMP1005,Emily Hill,42,male,Operations,Operations Manager,phd,7.0,113556.0,3,4.0,3,No,No,married,12-09-2017,110,0
+EMP0258,John Ramirez,59,Female,Sales,Sales Manager,Bachelors,0.0,92503.0,4,3.0,4,No,Yes,divorced,2019-04-10,91,0
+EMP0959,Karen Flores,47,Non-binary,Finance,Accountant,phd,20.0,53715.0,4,3.0,3,Yes,No,divorced,03-07-2021,79,1
+EMP0336,Emily Hernandez,49,female,HR,HR Manager,Bachelor's,12.0,120061.0,3,5.0,5,NO,No,Single,6/6/2018,68,0
+EMP0980,Paul Davis,53,Other,IT,IT Manager,Masters,29.0,138450.0,3,4.0,1,YES,Yes,married,2/9/2016,46,No
+EMP0016,Joseph Miller,51,Female,Operations,Operations Analyst,phd,3.0,65264.0,5,2.0,3,no,no,divorced,2023-03-31,52,Yes
+EMP1024,Kevin Hill,44,FEMALE,HR,HR Manager,phd,6.0,102201.0,3,4.0,2,no,Yes,Divorced,2025/06/12,106,1
+EMP0325,Daniel Flores,29,Female,HR,HR Generalist,masters,1.0,38184.0,4,3.0,4,YES,No,Married,2022/05/05,47,0
+EMP0769,Kenneth Torres,29,Male,Finance,Accountant,masters,6.0,45486.0,3,2.0,3,Yes,no,Divorced,2024/06/05,72,1
+EMP0608,James Wright,33,Non-binary,Sales,Sales Executive,Master's,14.0,50186.0,2,4.0,4,No,No,Married,2016/08/29,22,yes
+EMP1122,Michael Davis,23,female,HR,HR Generalist,High School,0.0,37110.0,1,4.0,2,Yes,No,divorced,2024-11-21,118,0
+EMP1010,Emily Jackson,36,Female,HR,HR Specialist,bachelors,15.0,82049.0,4,3.0,3,yes,No,married,2021/10/30,62,yes
+EMP1180,Kevin Jackson,53,FEMALE,Finance,Finance Manager,Bachelors,32.0,141060.0,4,5.0,5,Yes,No,married,2017-11-10,80,No
+EMP0223,Betty Young,52,Female,Finance,Financial Analyst,masters,13.0,71194.0,3,4.0,1,No,No,single,05-02-2020,98,0
+EMP0180,Jane Smith,59,other,Finance,Accountant,Masters,26.0,54448.0,4,4.0,3,NO,No,Single,8/19/2021,89,yes
+EMP1099,William Young,33,Male,SALES,Sales Executive,Bachelors,13.0,55436.0,3,2.0,4,YES,Yes,single,04-01-2025,111,1
+EMP0100,Ashley Wilson,37,Non-binary,Sales,Sales Representative,Bachelor's,5.0,,3,2.0,3,no,No,single,21-12-2021,110,0
+EMP0758,Matthew Young,22,MALE,Marketing,Marketing Manager,masters,2.0,92707.0,3,1.0,4,No,No,Married,4/18/2020,10,0
+EMP0522,Jessica Lee,55,Female,Marketing,Marketing Specialist,Bachelors,14.0,73434.0,2,4.0,1,yes,No,Single,2016/12/02,75,0
+EMP0762,Jane Ramirez,35,FEMALE,IT,Developer,Master's,6.0,62745.0,3,4.0,2,no,No,Single,2017/08/24,90,yes
+EMP0023,David Wright,36,male,Finance,Accountant,masters,16.0,50478.0,1,3.0,4,Yes,No,Married,2020/11/29,11,Yes
+EMP0357,Lisa Robinson,31,Female,Operations,Operations Manager,Bachelor's,5.0,109870.0,3,5.0,3,Yes,No,Single,2019/08/25,113,1
+EMP0734,Jessica Rodriguez,39,MALE,IT,QA Engineer,PhD,15.0,49453.0,3,5.0,2,no,Yes,Single,4/6/2020,10,1
+EMP1058,Karen Martinez,20,male,Finance,Finance Manager,phd,0.0,97283.0,3,2.0,2,NO,No,divorced,22-06-2019,54,1
+EMP1192,Sarah Garcia,46,Male,HR,HR Manager,Master's,12.0,126886.0,3,4.0,4,NO,No,Single,14-04-2021,119,Yes
+EMP0612,Sarah Allen,54,male,HR,HR Generalist,PhD,16.0,47267.0,3,2.0,4,No,No,married,2021-01-24,57,Yes
+EMP1085,Mark Perez,60,FEMALE,Finance,Accountant,masters,9.0,43287.0,5,5.0,2,No,No,married,3/1/2018,54,1
+EMP0341,Robert Taylor,40,Other,HR,HR Specialist,Masters,2.0,60441.0,3,4.0,4,no,no,divorced,2024-11-07,57,No
+EMP0432,Michael Moore,52,MALE,IT,IT Manager,masters,22.0,137956.0,4,3.0,3,no,No,married,23-05-2019,13,No
+EMP0940,Ashley Garcia,49,Non-binary,HR,HR Specialist,High School,4.0,61611.0,3,5.0,1,No,No,Divorced,1/21/2016,75,yes
+EMP0218,Michelle Garcia,42,Female,IT,Systems Analyst,PhD,14.0,75323.0,3,5.0,3,YES,Yes,Single,2016/02/03,89,No
+EMP0204,Rebecca Sanchez,59,Female,Sales,Sales Representative,PhD,10.0,40686.0,2,5.0,3,NO,No,married,2022-08-14,82,yes
+EMP1028,Kenneth King,56,Male,Marketing,Marketing Manager,phd,16.0,116209.0,4,4.0,2,NO,No,Married,2016/04/08,17,No
+EMP1152,Mark Nguyen,55,other,Operations,Operations Manager,PhD,16.0,112834.0,3,1.0,3,no,No,Divorced,2021-12-22,52,1
+EMP0094,Donald Thompson,24,MALE,Operations,Operations Coordinator,bachelors,1.0,44168.0,3,2.0,2,yes,Yes,Married,5/13/2023,10,no
+EMP0902,Daniel Hernandez,45,FEMALE,Sales,Sales Representative,High School,20.0,50847.0,3,3.0,2,Yes,yes,married,2/23/2017,104,0
+EMP0069,Ashley Nguyen,20,Other,HR,HR Generalist,masters,1.0,35207.0,4,4.0,3,yes,No,single,2026/06/17,99,no
+EMP1075,Karen Clark,36,FEMALE,Marketing,Marketing Specialist,PhD,10.0,71442.0,2,2.0,5,no,No,married,2021-12-13,34,No
+EMP0285,Anthony Gonzalez,47,Non-binary,Marketing,Marketing Specialist,PhD,18.0,87528.0,3,1.0,2,No,No,Married,2017/05/19,101,Yes
+EMP0697,Kenneth White,36,Non-binary,Sales,Sales Representative,Bachelor's,13.0,40211.0,3,5.0,4,yes,Yes,single,2020/10/01,52,0
+EMP0086,Dorothy Thomas,24,Non-binary,Finance,Financial Analyst,Masters,5.0,76236.0,4,3.0,2,No,No,Married,07-09-2019,56,Yes
+EMP0435,Kevin Garcia,39,FEMALE,Marketing,Marketing Specialist,bachelors,17.0,84600.0,4,2.0,4,Yes,No,Married,07-08-2019,80,no
+EMP1226,Robert Williams,48,male,hr,HR Manager,phd,21.0,128335.0,3,3.0,3,No,No,Single,2022-06-11,83,no
+EMP0154,Robert Smith,53,other,HR,HR Generalist,Bachelors,23.0,62437.0,5,4.0,2,no,No,Divorced,2019/08/08,45,Yes
+EMP0076,Daniel Wright,45,Non-binary,IT,IT Manager,bachelors,7.0,102496.0,3,4.0,1,NO,No,single,2025/06/24,50,no
+EMP1109,Jessica Brown,39,FEMALE,Finance,Accountant,masters,8.0,49934.0,5,5.0,2,NO,no,single,2023/04/01,72,1
+EMP0790,Jessica Gonzalez,38,Other,IT,QA Engineer,Bachelors,5.0,39251.0,3,5.0,2,no,No,divorced,2020-06-09,16,0
+EMP0581,Sandra Clark,36,Other,IT,IT Manager,masters,7.0,109006.0,3,4.0,2,no,no,Divorced,22-02-2024,61,0
+EMP0447,Robert Jackson,41,Male,Sales,Sales Manager,Bachelor's,21.0,132188.0,4,3.0,3,NO,No,Single,2025/08/28,52,Yes
+EMP0704,Kenneth Miller,42,Non-binary,Marketing,Marketing Coordinator,PhD,23.0,56655.0,4,3.0,4,Yes,Yes,Married,2016-08-02,101,0
+EMP0189,James Rodriguez,31,Female,HR,HR Generalist,Masters,6.0,48483.0,3,1.0,2,YES,yes,Divorced,2022-03-20,107,0
+EMP0272,Jane Harris,35,Male,HR,HR Manager,High School,0.0,92945.0,3,5.0,4,No,No,Divorced,4/22/2023,112,Yes
+EMP0237,Steven Moore,55,male,It,Systems Analyst,Master's,14.0,81912.0,4,4.0,3,No,No,Divorced,2020-07-23,30,0
+EMP0488,Michelle King,44,MALE,Marketing,Marketing Manager,Bachelors,9.0,103912.0,3,2.0,5,no,No,Single,10/10/2023,30,no
+EMP1232,Betty Young,37,MALE,HR,HR Manager,PhD,0.0,97242.0,3,3.0,3,Yes,Yes,Divorced,2023-09-26,11,1
+EMP0560,Laura Rodriguez,48,Female,Sales,Sales Manager,PhD,29.0,140897.0,1,4.0,3,yes,yes,Married,2021/08/06,45,0
+EMP0118,Robert Williams,59,female,Marketing,Marketing Manager,Bachelors,39.0,145602.0,3,2.0,5,no,No,Single,14-11-2018,16,yes
+EMP0638,Jessica Martinez,51,Non-binary,HR,HR Specialist,masters,3.0,56459.0,2,1.0,4,yes,No,Married,2026-04-30,84,no
+EMP1146,Jessica King,46,female,Finance,Finance Manager,PhD,17.0,117759.0,3,3.0,5,yes,No,Married,2/11/2018,67,0
+EMP0802,Amanda Ramirez,40,other,Marketing,Marketing Specialist,High School,6.0,68044.0,3,3.0,1,NO,No,single,2017/02/25,66,yes
+EMP0751,John Miller,35,other,Operations,Operations Analyst,Master's,1.0,60667.0,4,3.0,3,No,Yes,single,22-02-2025,48,1
+EMP0513,Lisa Miller,47,Non-binary,Finance,Accountant,bachelors,23.0,61506.0,3,3.0,3,yes,No,Single,2021/12/28,83,yes
+EMP0634,Thomas Anderson,56,Other,Finance,Financial Analyst,masters,,83043.0,5,3.0,4,NO,No,Single,2020-01-26,72,No
+EMP0886,John Nguyen,57,FEMALE,Operations,Operations Manager,masters,27.0,133072.0,2,2.0,5,no,Yes,Divorced,2024-09-01,82,no
+EMP1082,Rebecca Nguyen,60,MALE,HR,HR Generalist,High School,35.0,73073.0,3,3.0,2,YES,Yes,Single,2021/06/28,25,yes
+EMP0966,Betty Hill,45,Other,HR,HR Specialist,Masters,11.0,74902.0,1,2.0,3,NO,Yes,Divorced,12-10-2025,59,no
+EMP0127,Steven Thompson,50,Other,IT,QA Engineer,phd,8.0,52365.0,5,5.0,3,yes,No,Single,11/3/2016,55,0
+EMP0791,Thomas Allen,24,female,Sales,Sales Manager,phd,2.0,101933.0,4,4.0,2,NO,No,single,2016-05-13,12,Yes
+EMP0830,Stephanie King,56,FEMALE,Finance,Financial Analyst,Bachelors,20.0,86100.0,3,3.0,5,YES,No,Divorced,2017-03-27,39,0
+EMP0117,Donald Brown,52,MALE,Finance,Accountant,Master's,22.0,65590.0,3,3.0,3,yes,Yes,Single,2025/05/30,62,yes
+EMP0474,Betty Rodriguez,25,Male,HR ,HR Manager,Master's,7.0,114712.0,2,4.0,3,no,No,Single,2025-03-03,85,No
+EMP0741,Kevin Moore,22,Non-binary,Sales,Sales Executive,Bachelor's,4.0,46182.0,3,2.0,1,NO,Yes,single,2023-09-05,22,yes
+EMP1111,Robert Martinez,44,Female,Finance,Financial Analyst,High School,2.0,62082.0,4,3.0,5,Yes,No,Divorced,11/28/2016,32,0
+EMP0058,Kenneth Flores,27,Male,Finance,Finance Manager,High School,9.0,102163.0,3,3.0,3,NO,No,Married,09-09-2018,16,No
+EMP0604,Sarah Flores,28,MALE,Marketing,Marketing Specialist,masters,6.0,60991.0,5,3.0,3,YES,Yes,single,2024/04/02,40,No
+EMP0787,Anthony Wright,32,MALE,Finance,Accountant,PhD,6.0,37765.0,4,5.0,5,no,No,married,10/28/2017,64,1
+EMP0831,Karen Robinson,37,Non-binary,Finance,Accountant,PhD,13.0,46435.0,4,3.0,2,yes,no,Divorced,3/4/2016,53,Yes
+EMP0120,Jessica Young,48,other,IT,Systems Analyst,bachelors,5.0,63923.0,4,4.0,4,no,Yes,married,02-09-2020,42,No
+EMP0657,Betty Lopez,26,MALE,Marketing,Marketing Coordinator,PhD,0.0,34199.0,3,4.0,4,NO,No,Single,08-09-2018,88,1
+EMP1025,Andrew Perez,26,MALE,Operations,Operations Analyst,Master's,7.0,71342.0,5,,4,Yes,Yes,Married,7/27/2022,48,no
+EMP0670,Betty Ramirez,26,male,Finance,Financial Analyst,masters,6.0,61803.0,3,2.0,4,no,No,Married,2023-03-14,119,no
+EMP0106,Stephanie Brown,43,FEMALE,Finance,Financial Analyst,Bachelors,22.0,83270.0,4,1.0,1,Yes,Yes,Single,2023-03-25,110,1
+EMP0636,Daniel Lopez,53,male,Sales,Sales Manager,Masters,-3.0,108674.0,3,5.0,3,No,no,Divorced,2026-03-19,61,Yes
+EMP0370,Charles Martinez,60,female,IT,Developer,PhD,9.0,75089.0,3,4.0,1,yes,Yes,divorced,5/4/2026,91,0
+EMP0269,Donald Young,32,other,Sales,Sales Executive,PhD,14.0,34758.0,2,4.0,2,Yes,Yes,Married,2024-10-01,11,yes
+EMP0656,Laura Robinson,33,Male,Operations,Operations Coordinator,Bachelors,5.0,38438.0,3,5.0,4,yes,No,Divorced,20-05-2020,70,1
+EMP0820,Donna Miller,29,Male,Operations,Operations Analyst,phd,10.0,73107.0,4,4.0,1,No,No,married,2/4/2019,92,1
+EMP0823,James Lopez,33,other,Operations,Operations Manager,bachelors,3.0,93936.0,3,3.0,5,NO,No,Single,13-11-2017,78,0
+EMP1050,Stephanie King,49,Non-binary,IT,IT Manager,PhD,9.0,105807.0,4,4.0,3,YES,No,divorced,2/22/2022,92,0
+EMP0047,Stephanie Thomas,24,Female,Operations,Operations Analyst,Master's,6.0,79145.0,3,4.0,5,YES,No,single,2023/06/02,115,No
+EMP0350,Lisa Clark,39,other,IT,Developer,masters,12.0,70917.0,5,4.0,3,Yes,No,married,2025/02/12,28,0
+EMP1101,Donna Rodriguez,38,FEMALE,Finance,Accountant,Bachelors,1.0,47821.0,3,3.0,3,yes,No,Divorced,20-09-2023,14,0
+EMP0877,Donna Williams,39,female,Hr,HR Manager,High School,2.0,97178.0,2,4.0,4,yes,No,married,2024/10/14,18,no
+EMP0774,Amanda Miller,21,Other,Sales,Sales Executive,PhD,3.0,33364.0,3,2.0,3,Yes,Yes,Single,18-10-2016,90,0
+EMP0196,Steven Hill,22,Other,Finance,Accountant,phd,3.0,30000.0,4,3.0,2,YES,Yes,divorced,2026-01-15,26,No
+EMP0103,Helen Garcia,41,MALE,Sales,Sales Manager,masters,1.0,106922.0,3,3.0,3,No,Yes,married,19-09-2021,61,0
+EMP0005,Donna Thompson,44,male,Operations,Operations Analyst,Master's,13.0,72598.0,2,4.0,3,YES,No,Married,10/31/2017,80,1
+EMP0620,Joseph Sanchez,29,Female,Sales,Sales Manager,PhD,3.0,101049.0,3,5.0,3,YES,Yes,divorced,27-08-2023,115,No
+EMP0572,Daniel Torres,47,Male,Finance,Financial Analyst,Masters,2.0,67209.0,2,4.0,3,Yes,No,single,2023/05/30,47,0
+EMP0053,Anthony Robinson,40,female,Sales,Sales Representative,High School,6.0,40393.0,3,1.0,5,yes,Yes,divorced,28-01-2018,109,no
+EMP0264,Sarah Harris,33,other,Marketing,Marketing Manager,bachelors,8.0,112417.0,3,1.0,2,YES,No,divorced,12/27/2022,44,No
+EMP1162,Sarah Torres,27,female,Marketing,Marketing Specialist,phd,9.0,69646.0,3,3.0,2,No,No,Married,16-04-2026,39,1
+EMP0444,Jessica Nguyen,45,Other,SALES,Sales Manager,PhD,5.0,95054.0,2,4.0,5,yes,no,Single,9/8/2023,107,0
+EMP1062,Robert King,56,Male,Marketing,Marketing Coordinator,High School,3.0,47257.0,4,2.0,5,Yes,No,divorced,2025-01-16,97,no
+EMP0783,Kenneth Harris,26,Male,Finance,Finance Manager,PhD,8.0,105295.0,3,3.0,1,yes,No,divorced,2024/04/30,93,Yes
+EMP0838,Emily Rodriguez,46,MALE,Operations,Operations Coordinator,Masters,20.0,67188.0,5,1.0,5,no,no,Divorced,2025-04-22,29,0
+EMP1160,Kenneth Brown,47,Male,IT,QA Engineer,bachelors,0.0,35344.0,3,3.0,2,yes,Yes,married,2022/10/08,49,0
+EMP0692,Michelle Walker,26,Female,Operations,Operations Analyst,High School,2.0,65171.0,2,2.0,3,NO,Yes,married,2024-10-19,15,yes
+EMP0305,Emily Perez,56,female,Marketing,Marketing Specialist,Masters,15.0,81671.0,2,3.0,3,yes,No,Divorced,25-12-2023,28,no
+EMP0342,Helen Smith,41,MALE,Operations,Operations Coordinator,masters,16.0,46187.0,4,3.0,5,no,No,divorced,2022/07/25,44,1
+EMP0984,James Anderson,22,male,Sales,Sales Manager,Masters,4.0,101120.0,3,2.0,4,no,Yes,married,11-05-2018,18,0
+EMP0314,Matthew King,58,male,Hr,HR Manager,PhD,34.0,152952.0,3,4.0,4,no,No,Divorced,25-06-2018,63,0
+EMP0150,Charles Flores,41,Other,HR,HR Specialist,bachelors,20.0,86759.0,3,3.0,4,No,No,Divorced,27-11-2023,107,0
+EMP0125,Donna Ramirez,31,MALE,Operations,Operations Analyst,phd,9.0,71702.0,3,1.0,5,yes,No,single,2020/02/13,85,No
+EMP0806,John Perez,39,male,Marketing,Marketing Manager,High School,2.0,95104.0,4,3.0,4,YES,Yes,Married,29-11-2021,97,No
+EMP0575,Kevin Taylor,44,Female,Marketing,Marketing Manager,phd,8.0,107677.0,3,4.0,4,Yes,Yes,single,10/4/2023,54,0
+EMP0698,Robert King,44,male,  IT  ,IT Manager,masters,17.0,121098.0,5,1.0,3,No,No,Married,8/9/2021,68,yes
+EMP0665,Dorothy Gonzalez,57,Female,HR,HR Specialist,PhD,26.0,85290.0,1,3.0,3,NO,No,Single,2025/02/22,62,0
+EMP0051,Debra Smith,24,other,HR,HR Specialist,phd,5.0,60082.0,2,3.0,2,no,No,single,3/30/2023,56,0
+EMP1245,William Hill,42,other,Operations,Operations Manager,Bachelors,12.0,109962.0,3,3.0,4,no,No,single,2019/02/17,101,1
+EMP0727,Amanda Gonzalez,39,Female,Finance,Finance Manager,phd,4.0,98493.0,3,,4,Yes,no,divorced,21-10-2018,97,0
+EMP0800,Helen Taylor,45,Female,hr,HR Manager,Masters,5.0,106255.0,4,5.0,3,YES,No,Divorced,15-04-2017,83,Yes
+EMP0834,Betty Harris,27,MALE,Marketing,Marketing Specialist,bachelors,0.0,56783.0,4,3.0,2,YES,Yes,divorced,2025/10/27,94,yes
+EMP0354,Joseph Young,48,male,HR,HR Manager,bachelors,29.0,142471.0,4,1.0,3,No,No,married,29-12-2019,73,No
+EMP1225,Kevin Young,32,Male,IT,IT Manager,bachelors,6.0,104105.0,4,4.0,4,NO,No,divorced,2022-07-04,96,no
+EMP0143,Emily White,42,Male,Marketing,Marketing Specialist,High School,20.0,75651.0,4,4.0,3,yes,no,married,2021/01/18,115,No
+EMP0471,Mark Miller,20,FEMALE,Marketing,Marketing Specialist,Bachelors,25.0,54541.0,4,4.0,3,NO,no,Single,27-01-2024,92,0
+EMP0883,John Hernandez,57,Female,Marketing,Marketing Coordinator,Bachelors,20.0,57599.0,1,4.0,3,NO,No,single,08-04-2016,55,No
+EMP0654,Paul Jones,55,MALE,HR,HR Specialist,bachelors,24.0,88138.0,3,4.0,4,no,No,Married,2022/10/08,47,no
+EMP0400,Kevin Johnson,38,female,HR,HR Generalist,Bachelors,17.0,56670.0,3,4.0,3,YES,yes,Married,2018/03/28,16,yes
+EMP1027,Kenneth Miller,32,Female,HR,HR Generalist,phd,14.0,46976.0,3,4.0,2,no,no,divorced,11/2/2024,86,0
+EMP1222,Dorothy Hernandez,60,Non-binary,Operations,Operations Manager,Master's,1.0,92843.0,2,4.0,3,NO,No,divorced,10-12-2023,74,yes
+EMP0321,Kevin Garcia,38,female,Marketing,Marketing Coordinator,Bachelor's,18.0,52799.0,3,2.0,2,no,Yes,divorced,2020/05/20,77,yes
+EMP0020,Joseph Jackson,22,male,IT,Developer,Bachelor's,2.0,60761.0,3,2.0,2,Yes,No,married,2017-10-06,53,No
+EMP0685,Lisa Rodriguez,56,male,Marketing,Marketing Specialist,Master's,29.0,93687.0,4,5.0,1,no,No,Married,29-08-2016,18,no
+EMP0036,Donald Torres,27,male,Operations,Operations Manager,phd,1.0,111805.0,3,4.0,4,No,Yes,Single,9/23/2024,106,no
+EMP0825,Paul Nguyen,43,Male,Marketing,Marketing Specialist,Bachelor's,2.0,71381.0,1,3.0,4,Yes,No,Married,21-11-2021,13,yes
+EMP0903,Michael Hernandez,33,female,Sales,Sales Executive,High School,0.0,40504.0,3,5.0,5,Yes,Yes,single,5/8/2023,112,yes
+EMP0506,John Jackson,51,FEMALE,Sales,Sales Representative,Masters,4.0,34587.0,3,3.0,3,Yes,Yes,divorced,8/29/2020,48,1
+EMP0828,Anthony Young,49,Male,HR,HR Manager,phd,11.0,108937.0,3,4.0,4,yes,yes,single,2023-03-01,58,1
+EMP1140,Steven Jackson,23,Non-binary,IT,QA Engineer,phd,0.0,36117.0,5,3.0,1,Yes,No,Single,3/26/2018,102,0
+EMP0408,Betty Torres,36,Non-binary,Marketing,Marketing Coordinator,masters,8.0,47903.0,3,1.0,2,no,No,Married,07-07-2022,28,yes
+EMP0921,William Moore,34,Non-binary,Marketing,Marketing Manager,bachelors,7.0,107146.0,3,3.0,3,NO,No,divorced,27-11-2019,59,Yes
+EMP0818,William Martin,47,Female,HR,HR Generalist,Master's,23.0,51903.0,2,5.0,2,No,Yes,Divorced,4/27/2016,112,0
+EMP0867,Jane Harris,26,MALE,Marketing,Marketing Specialist,phd,6.0,64185.0,4,4.0,4,No,No,divorced,2019-06-03,98,0
+EMP0538,Donald Sanchez,21,female,Finance,Finance Manager,Masters,3.0,92343.0,3,4.0,1,No,No,married,03-09-2025,57,0
+EMP0759,Joshua Wright,40,Other,Finance,Finance Manager,phd,5.0,105430.0,2,5.0,1,Yes,No,married,15-09-2024,89,No
+EMP1137,Charles Wright,50,Female,IT,Systems Analyst,Master's,6.0,64918.0,5,5.0,5,no,No,married,2021-04-06,118,0
+EMP1068,Kenneth Wright,41,Female,IT,IT Manager,phd,11.0,114934.0,3,3.0,4,yes,No,divorced,8/31/2018,38,1
+EMP0039,Sandra Lewis,43,Female,Operations,Operations Analyst,masters,16.0,89794.0,5,1.0,3,yes,no,Married,8/5/2018,41,yes
+EMP0176,Laura Miller,44,Other,Sales,Sales Executive,phd,8.0,46757.0,4,5.0,3,Yes,No,Married,2016/03/07,65,1
+EMP0246,Sandra Wright,23,Male,HR,HR Manager,phd,1.0,94995.0,4,5.0,4,yes,No,Married,22-12-2017,98,0
+EMP0811,Rebecca Miller,31,Male,HR,HR Specialist,PhD,1.0,68050.0,2,4.0,5,Yes,No,divorced,19-11-2020,97,yes
+EMP1154,Sandra Taylor,49,MALE,Operations,Operations Manager,PhD,1.0,97787.0,3,5.0,2,NO,No,Divorced,2023/12/28,26,no
+EMP1086,Sandra Garcia,36,Other,Operations,Operations Coordinator,masters,15.0,40120.0,3,4.0,3,YES,no,Married,2025-01-15,38,no
+EMP1059,Donald Smith,23,MALE,Marketing,Marketing Coordinator,High School,28.0,41822.0,4,5.0,3,no,no,divorced,2020-06-07,92,0
+EMP0785,Stephanie Miller,49,Male,HR,HR Manager,phd,16.0,119298.0,4,3.0,3,NO,No,single,2018/06/04,35,no
+EMP0490,Laura Rodriguez,28,MALE,HR,HR Generalist,Bachelor's,3.0,46247.0,5,2.0,4,NO,Yes,Divorced,2021-12-14,55,1
+EMP0490,Laura Rodriguez,28,MALE,HR,HR Generalist,Bachelor's,3.0,46247.0,5,2.0,4,NO,Yes,Divorced,2021-12-14,55,1
+EMP0155,Sarah Torres,39,male,Finance,Finance Manager,Bachelor's,18.0,119121.0,3,4.0,3,No,No,Single,5/18/2025,35,0
+EMP0639,Joshua Jackson,56,Non-binary,SALES,Sales Executive,PhD,21.0,48816.0,2,5.0,2,YES,No,Married,2024-02-27,16,0
+EMP0962,Thomas Sanchez,43,Other,Marketing,Marketing Coordinator,Bachelors,12.0,43309.0,3,4.0,3,No,No,Divorced,2016/01/14,91,0
+EMP0663,Nancy Williams,48,other,HR,HR Generalist,Masters,19.0,47433.0,2,4.0,2,NO,No,Single,2020/05/18,100,0
+EMP0854,Robert King,31,female,IT,Developer,Bachelor's,6.0,61801.0,3,3.0,3,YES,no,Divorced,2026/05/05,26,1
+EMP0943,Kevin Lopez,24,male,Sales,Sales Representative,Bachelor's,3.0,30234.0,3,1.0,4,YES,No,Single,29-03-2023,11,yes
+EMP0288,Rebecca Hill,40,Non-binary,Marketing,Marketing Specialist,Master's,3.0,59197.0,3,5.0,4,yes,Yes,Married,30-10-2022,62,1
+EMP0626,Steven Nguyen,29,Female,IT,Developer,phd,2.0,61276.0,3,4.0,5,yes,No,Married,9/10/2016,16,Yes
+EMP1199,Paul Williams,44,FEMALE,HR,HR Generalist,Master's,25.0,62693.0,2,4.0,5,Yes,Yes,Divorced,14-05-2020,27,0
+EMP0686,Charles Clark,40,Other,Operations,Operations Manager,PhD,11.0,121734.0,4,3.0,2,Yes,Yes,Divorced,2016/09/20,24,Yes
+EMP1248,Emily Allen,26,other,IT,Systems Analyst,Master's,5.0,60406.0,2,5.0,3,yes,no,Divorced,22-09-2019,10,yes
+EMP0990,Kevin Nguyen,25,MALE,  IT  ,Developer,bachelors,3.0,62730.0,3,4.0,3,YES,No,Single,16-04-2021,10,No
+EMP0570,Rebecca Lopez,32,MALE,Operations,Operations Analyst,Masters,8.0,71324.0,3,5.0,3,yes,No,divorced,11-09-2023,48,0
+EMP0654,Paul Jones,55,MALE,HR,HR Specialist,bachelors,24.0,88138.0,3,4.0,4,no,No,Married,2022/10/08,47,no
+EMP0735,Thomas Anderson,48,FEMALE,Marketing,Marketing Coordinator,phd,30.0,63152.0,3,4.0,3,NO,Yes,Divorced,2019/02/23,16,1
+EMP0793,Kenneth Ramirez,57,Non-binary,Operations,Operations Analyst,PhD,7.0,69070.0,3,3.0,4,no,No,single,2018-08-04,47,yes
+EMP0018,Debra Miller,25,Male,Operations,Operations Manager,Master's,3.0,102540.0,4,2.0,5,No,Yes,Married,9/11/2025,84,Yes
+EMP0128,Andrew Hernandez,56,Male,HR,HR Manager,Bachelors,20.0,122443.0,2,2.0,4,Yes,Yes,divorced,2020/02/09,10,1
+EMP0323,Anthony Wilson,47,MALE,Operations,Operations Manager,PhD,,139692.0,3,4.0,2,No,No,Single,2018-01-12,107,0
+EMP0256,Dorothy Hill,24,Other,Operations,Operations Coordinator,PhD,4.0,43295.0,3,4.0,2,YES,No,Single,18-09-2019,115,no
+EMP1049,Lisa Allen,37,Non-binary,Marketing,Marketing Specialist,Masters,17.0,75571.0,3,3.0,3,Yes,No,Divorced,2017/03/17,47,yes
+EMP0983,Andrew Walker,24,Other,HR ,HR Specialist,bachelors,2.0,50321.0,5,2.0,3,Yes,No,divorced,14-09-2023,113,no
+EMP0928,Lisa Lewis,42,Male,Sales,Sales Manager,Masters,15.0,120633.0,3,1.0,4,no,Yes,Single,2019/06/28,114,0
+EMP0981,Steven Gonzalez,53,Other,IT,QA Engineer,bachelors,6.0,38292.0,3,2.0,4,no,No,single,2021/10/07,111,1
+EMP1245,William Hill,42,other,Operations,Operations Manager,Bachelors,12.0,109962.0,3,3.0,4,no,No,single,2019/02/17,101,1
+EMP0191,Ashley Moore,48,Other,HR,HR Specialist,bachelors,10.0,77609.0,3,5.0,2,no,No,Divorced,27-10-2018,101,0
+EMP0116,Daniel Garcia,37,Non-binary,Sales,Sales Representative,PhD,7.0,48774.0,3,4.0,5,no,Yes,single,2025/12/02,47,Yes
+EMP0993,Donna Perez,43,male,Operations,Operations Manager,Bachelor's,1.0,101669.0,3,3.0,4,No,Yes,single,1/14/2025,47,Yes
+EMP1246,Kevin Wilson,35,Male,HR,HR Generalist,Masters,10.0,45857.0,3,4.0,3,no,No,Single,06-12-2024,16,Yes
+EMP1011,Matthew Ramirez,48,FEMALE,Operations,Operations Coordinator,Bachelor's,8.0,-45000.0,3,2.0,2,NO,No,Single,27-11-2024,48,yes
+EMP0607,Emily Nguyen,36,Male,Marketing,Marketing Specialist,PhD,16.0,73278.0,4,3.0,5,no,Yes,single,2018-11-19,44,No
+EMP0181,James Miller,59,other,HR,HR Specialist,Masters,27.0,96502.0,3,4.0,4,yes,No,single,2016/11/19,47,1
+EMP0302,Charles Flores,23,male,HR,HR Specialist,phd,4.0,59268.0,3,4.0,2,No,No,divorced,2019-10-16,35,1
+EMP0497,Daniel Gonzalez,22,Female,IT,Systems Analyst,Masters,1.0,52815.0,5,3.0,4,NO,No,divorced,2023/03/31,90,0
+EMP0349,Debra Jackson,59,other,Finance,Accountant,bachelors,23.0,58341.0,5,4.0,4,No,No,single,2022-06-12,37,1
+EMP1102,Paul Moore,44,other,Sales,Sales Manager,High School,7.0,105854.0,2,1.0,5,No,No,married,22-03-2026,24,no
+EMP0037,Lisa King,24,Other,IT,Systems Analyst,Master's,3.0,58784.0,1,4.0,2,no,Yes,married,2022/04/08,101,0
+EMP0745,Sarah Scott,40,female,Operations,Operations Coordinator,bachelors,20.0,56157.0,2,3.0,1,yes,No,Single,2025/03/28,13,no
+EMP1151,Donna Moore,51,MALE,Sales,Sales Representative,masters,2.0,39373.0,3,4.0,2,yes,No,Divorced,8/4/2025,69,0
+EMP1056,Michael Wilson,49,Female,Marketing,Marketing Specialist,masters,31.0,100428.0,3,4.0,4,Yes,No,married,2023-03-08,65,Yes
+EMP0518,Michael Gonzalez,44,Female,IT,Developer,bachelors,21.0,81375.0,4,3.0,4,Yes,Yes,Single,2024-10-09,95,no
+EMP0373,Joshua Moore,20,MALE,HR,HR Specialist,bachelors,2.0,59656.0,2,4.0,3,Yes,No,Divorced,11/9/2023,32,no
+EMP0046,Kevin Hill,25,Female,hr,HR Generalist,bachelors,6.0,40524.0,3,2.0,3,YES,No,single,07-01-2024,62,No
+EMP0477,James Flores,37,MALE,HR,HR Specialist,Master's,19.0,80953.0,3,3.0,3,Yes,Yes,divorced,2023/04/23,36,1
+EMP0158,Lisa Flores,53,MALE,Marketing,Marketing Manager,phd,11.0,111121.0,3,1.0,5,NO,Yes,single,18-08-2019,70,Yes
+EMP1114,Matthew Harris,27,MALE,IT,QA Engineer,phd,1.0,39952.0,3,5.0,3,YES,Yes,Single,05-05-2018,81,0
+EMP0172,Betty Anderson,53,female,Operations,Operations Coordinator,Bachelor's,24.0,53072.0,4,1.0,3,YES,No,married,7/3/2017,102,no
+EMP0017,Emily Perez,48,Female,HR,HR Specialist,Bachelors,3.0,64278.0,3,5.0,4,No,No,Married,2025-10-21,71,0
+EMP0512,Matthew Robinson,30,Non-binary,SALES,Sales Executive,phd,6.0,36507.0,2,3.0,2,NO,No,Divorced,2019-04-09,24,no
+EMP0049,Rebecca Wright,45,Other,Marketing,Marketing Coordinator,bachelors,4.0,50106.0,2,5.0,3,yes,No,Single,2/16/2019,105,no
+EMP0192,Kevin Flores,48,male,Marketing,Marketing Specialist,Bachelor's,20.0,90552.0,5,5.0,5,no,No,Divorced,2020/12/08,28,1
+EMP0547,Betty Taylor,51,other,Marketing,Marketing Coordinator,masters,10.0,,4,2.0,5,NO,Yes,single,2020-05-10,53,1
+EMP0516,Anthony Martin,45,FEMALE,HR,HR Generalist,Masters,16.0,51228.0,3,3.0,5,yes,Yes,divorced,2025-02-18,16,no
+EMP0659,Andrew Lee,42,MALE,Marketing,Marketing Specialist,Masters,7.0,69015.0,4,3.0,4,Yes,no,divorced,7/30/2023,78,1
+EMP1046,Joseph Anderson,43,FEMALE,Operations,Operations Manager,Bachelors,8.0,115044.0,5,4.0,2,Yes,no,married,2016-09-06,69,0
+EMP1020,Karen Walker,55,Non-binary,HR,HR Generalist,phd,22.0,54979.0,3,3.0,4,no,No,Divorced,15-10-2016,114,1
+EMP1070,Donna Johnson,39,MALE,SALES,Sales Executive,Masters,9.0,42765.0,4,5.0,5,No,No,divorced,16-12-2019,42,1
+EMP0960,Joshua Rodriguez,53,MALE,Finance,Financial Analyst,High School,14.0,75118.0,3,4.0,4,No,No,Married,12-09-2025,80,1
+EMP1201,William Taylor,44,MALE,IT,IT Manager,masters,5.0,99682.0,3,1.0,5,No,Yes,married,10/9/2022,100,1
+EMP0284,William Jones,59,Male,Sales,Sales Representative,Masters,30.0,62923.0,3,3.0,4,YES,No,divorced,2017/07/02,16,0
+EMP0798,Jane Clark,40,Female,Marketing,Marketing Manager,phd,19.0,136008.0,3,4.0,3,no,No,single,24-01-2025,23,yes
+EMP0226,Stephanie Jones,24,female,Operations,Operations Analyst,High School,6.0,69727.0,2,4.0,4,Yes,No,Single,2021-01-31,99,1
+EMP0027,Michael Martin,45,FEMALE,IT,QA Engineer,High School,2.0,36919.0,2,5.0,3,NO,Yes,single,17-12-2022,48,no
+EMP0438,Emily Rodriguez,50,Male,Marketing,Marketing Manager,phd,25.0,135087.0,2,1.0,4,Yes,Yes,divorced,9/7/2022,84,0
+EMP1240,John Young,59,male,Marketing,Marketing Coordinator,Masters,2.0,32747.0,3,5.0,1,YES,Yes,Single,2020/10/15,61,0
+EMP0230,Andrew Smith,44,Male,  IT  ,Systems Analyst,phd,15.0,74228.0,4,1.0,3,No,Yes,Single,3/14/2022,84,no
+EMP0038,Rebecca Allen,49,MALE,Finance,Accountant,Bachelors,28.0,65285.0,3,5.0,4,no,No,divorced,2/9/2019,46,no
+EMP0750,John Hill,51,Female,Marketing,Marketing Coordinator,Bachelor's,32.0,,4,2.0,1,NO,No,Single,01-01-2019,79,Yes
+EMP0470,Emily Garcia,25,FEMALE,Finance,Accountant,Bachelors,3.0,45111.0,5,5.0,4,yes,No,Single,22-04-2020,85,1
+EMP1091,Joshua Torres,30,male,Operations,Operations Coordinator,Master's,3.0,44178.0,3,3.0,5,No,No,Married,10/27/2017,100,1
+EMP0699,Kevin Jackson,47,Non-binary,Operations,Operations Manager,Bachelor's,18.0,127737.0,3,4.0,3,YES,No,divorced,2017/05/20,77,0
+EMP0688,Nancy King,50,Male,Marketing,Marketing Manager,bachelors,10.0,108676.0,4,4.0,3,no,No,single,2019/10/10,102,0
+EMP0640,Rebecca Jones,23,Non-binary,Finance,Accountant,Masters,2.0,44068.0,2,3.0,4,yes,No,Divorced,2023/12/28,94,0
+EMP1119,John Wilson,37,Non-binary,Sales,Sales Executive,phd,14.0,51247.0,1,2.0,5,NO,No,married,14-06-2024,83,0
+EMP1066,Debra Hernandez,25,Non-binary,Finance,Accountant,Master's,4.0,39083.0,3,4.0,5,no,no,divorced,2017/11/26,23,0
+EMP1157,Debra Sanchez,50,Male,IT,Systems Analyst,bachelors,10.0,71309.0,3,3.0,3,no,No,married,2025/03/17,39,1
+EMP0801,Matthew Rodriguez,25,male,IT,Systems Analyst,Bachelors,0.0,57011.0,3,4.0,3,No,No,married,2023/04/24,79,0
+EMP0161,Robert Walker,37,Non-binary,Marketing,Marketing Manager,masters,11.0,113648.0,2,4.0,5,no,No,married,28-12-2024,23,no
+EMP0957,Dorothy Perez,26,FEMALE,Sales,Sales Representative,Bachelors,2.0,50347.0,3,3.0,5,No,No,single,11/13/2018,109,Yes
+EMP0822,Emily Miller,37,male,Operations,Operations Manager,High School,10.0,108137.0,5,2.0,3,No,No,Divorced,2023/12/01,114,Yes
+EMP1084,Debra Williams,57,Non-binary,Finance,Financial Analyst,Bachelor's,31.0,94681.0,3,4.0,1,yes,No,single,2020-05-09,74,1
+EMP0878,Mark Nguyen,21,Male,Operations,Operations Manager,Master's,1.0,95913.0,3,5.0,4,Yes,No,married,8/24/2021,85,No
+EMP0914,Nancy Perez,21,Non-binary,HR,HR Manager,Bachelors,0.0,104102.0,2,4.0,4,Yes,No,single,2016-10-01,56,1
+EMP0153,Robert Miller,48,male,HR,HR Specialist,Masters,20.0,82874.0,5,4.0,4,No,no,single,9/14/2019,63,No
+EMP1166,Betty Jackson,28,male,Marketing,Marketing Manager,Bachelor's,1.0,,3,2.0,3,NO,No,divorced,9/21/2016,78,Yes
+EMP0510,Charles Martin,36,Other,IT,QA Engineer,Bachelors,7.0,38968.0,4,3.0,4,NO,no,Divorced,2021-07-12,103,0
+EMP1071,Donald Clark,53,Other,Operations,Operations Analyst,phd,9.0,66654.0,3,3.0,3,no,No,single,29-06-2017,104,no
+EMP0104,Anthony Martinez,45,male,IT,Systems Analyst,PhD,1.0,68154.0,3,3.0,3,YES,Yes,Single,12/26/2017,42,0
+EMP0587,Andrew Miller,27,Non-binary,Operations,Operations Coordinator,masters,8.0,41323.0,3,3.0,3,No,No,married,2021-08-03,113,yes
+EMP1129,Andrew Martinez,56,FEMALE,Finance,Finance Manager,PhD,19.0,120462.0,3,4.0,4,YES,Yes,Married,3/31/2025,62,No
+EMP0054,Paul Moore,53,other,Finance,Accountant,High School,30.0,51531.0,1,5.0,3,yes,Yes,Single,10-12-2023,78,1
+EMP0152,Daniel Williams,21,female,Operations,Operations Coordinator,Bachelors,3.0,42951.0,5,2.0,2,NO,Yes,Married,2025/04/14,35,1
+EMP0404,James Johnson,32,female,Operations,Operations Analyst,phd,12.0,66237.0,3,1.0,2,YES,no,Divorced,2021-06-08,111,yes
+EMP0208,Kenneth Johnson,55,male,Sales,Sales Executive,Masters,7.0,41298.0,4,3.0,1,yes,Yes,divorced,8/30/2024,53,No
+EMP1207,Jane Allen,21,female,Finance,Finance Manager,High School,3.0,103601.0,4,4.0,3,YES,No,Single,04-08-2025,16,1
+EMP0009,Mark Harris,59,Other,Finance,Accountant,Bachelor's,20.0,46607.0,4,3.0,3,NO,No,married,2024/06/02,118,0
+EMP1015,James Anderson,47,Other,IT,Developer,bachelors,5.0,74711.0,2,2.0,3,No,No,single,2022-03-16,55,yes
+EMP1061,Joshua Jackson,36,female,Finance,Accountant,Master's,7.0,42699.0,3,5.0,3,no,No,Single,3/22/2022,13,no
+EMP0453,Helen Garcia,45,other,Finance,Financial Analyst,Master's,12.0,76835.0,3,5.0,2,NO,No,Divorced,2022-11-16,118,0
+EMP0254,Donald Hernandez,27,MALE,Marketing,Marketing Coordinator,phd,1.0,38967.0,3,2.0,3,Yes,No,married,20-04-2023,95,yes
+EMP0897,James Anderson,31,Female,Sales,Sales Representative,masters,-3.0,41717.0,5,2.0,4,No,No,single,2019-07-30,41,0
+EMP1116,Debra White,52,other,Marketing,Marketing Specialist,bachelors,25.0,90966.0,4,3.0,4,yes,Yes,single,2017/05/03,88,0
+EMP0881,Paul Hill,56,male,Marketing,Marketing Coordinator,PhD,2.0,30694.0,2,4.0,4,YES,Yes,divorced,23-07-2022,67,1
+EMP1205,Kevin Torres,49,male,Sales,Sales Manager,bachelors,17.0,117735.0,1,3.0,3,yes,No,Married,2023/06/30,107,1
+EMP0624,David Thomas,24,male,HR,HR Generalist,Master's,6.0,35966.0,3,5.0,4,Yes,No,married,2024/12/09,107,1
+EMP0346,Charles Anderson,33,FEMALE,IT,Developer,phd,3.0,65763.0,4,4.0,4,YES,No,married,23-08-2016,86,0
+EMP1097,Donna Smith,51,MALE,Operations,Operations Coordinator,PhD,7.0,43248.0,4,4.0,3,No,Yes,Married,2019/01/14,58,no
+EMP0263,William Wilson,57,male,HR,HR Specialist,phd,17.0,87780.0,3,4.0,2,No,No,married,2018/11/22,16,No
+EMP0151,Matthew Walker,31,FEMALE,Finance,Finance Manager,Master's,12.0,107981.0,5,3.0,3,YES,No,single,2025/03/06,55,yes
+EMP0473,Nancy King,43,Other,Operations,Operations Manager,High School,18.0,123532.0,3,3.0,3,Yes,Yes,divorced,3/19/2016,89,Yes
+EMP0641,Amanda Walker,50,female,Finance,Accountant,Bachelor's,18.0,43976.0,3,4.0,3,No,No,Married,09-06-2020,25,1
+EMP0938,Michelle Moore,46,MALE,Finance,Financial Analyst,PhD,9.0,75597.0,2,3.0,1,yes,No,married,23-03-2018,37,yes
+EMP1202,Joseph Lopez,44,MALE,IT,Developer,masters,12.0,74234.0,4,4.0,2,YES,no,single,26-08-2024,108,no
+EMP0551,Robert Smith,34,MALE,HR,HR Manager,Master's,11.0,121029.0,5,4.0,5,Yes,Yes,divorced,22-07-2024,22,1
+EMP0929,Jessica Perez,29,Other,Finance,Finance Manager,Bachelors,4.0,99748.0,3,5.0,5,Yes,yes,divorced,19-12-2016,67,0
+EMP0489,Robert Thompson,41,female,HR,HR Manager,Bachelor's,3.0,104736.0,3,1.0,3,no,No,single,2025-08-15,58,0
+EMP1150,Betty Hill,20,other,Sales,Sales Representative,phd,0.0,38551.0,5,3.0,1,YES,yes,Single,25-11-2023,10,Yes
+EMP0147,Kevin Walker,33,female,Operations,Operations Manager,Bachelor's,8.0,,3,2.0,4,YES,No,divorced,12/13/2022,13,yes
+EMP0403,Stephanie King,53,Male,sales,Sales Executive,bachelors,13.0,40198.0,2,3.0,2,Yes,No,Single,2020/05/10,69,0
+EMP0955,Sandra Smith,46,MALE,HR,HR Specialist,PhD,5.0,65665.0,3,2.0,2,yes,Yes,divorced,2019-07-27,94,no
+EMP1197,Donald Thomas,27,female,Operations,Operations Analyst,Bachelors,1.0,63149.0,3,5.0,1,No,no,Single,2022-08-04,89,yes
+EMP0660,Dorothy Sanchez,46,male,Marketing,Marketing Specialist,Master's,24.0,93421.0,3,3.0,2,NO,No,divorced,3/16/2021,105,0
+EMP0464,Sarah Hill,33,Non-binary,Marketing,Marketing Manager,PhD,8.0,113984.0,3,5.0,4,Yes,No,single,2023-05-29,48,0
+EMP0187,Debra Harris,51,MALE,HR,HR Manager,phd,3.0,104868.0,2,4.0,3,Yes,No,Married,2023-12-30,99,No
+EMP0609,Jane Brown,50,female,Marketing,Marketing Specialist,phd,5.0,63333.0,3,4.0,5,yes,No,Single,31-07-2016,99,no
+EMP0144,Robert Miller,21,MALE,Sales,Sales Representative,masters,2.0,48423.0,3,3.0,4,No,Yes,married,2016-06-13,47,Yes
+EMP0752,Dorothy Walker,36,Non-binary,HR,HR Specialist,bachelors,14.0,74531.0,4,4.0,1,NO,no,Single,2017/02/25,107,No
+EMP0982,Charles Wright,23,male,Sales,Sales Representative,Masters,1.0,41816.0,4,3.0,3,yes,No,Married,2021-06-20,37,0
+EMP0198,Andrew King,43,other,Finance,Finance Manager,Bachelors,7.0,107082.0,3,3.0,1,yes,No,married,29-09-2023,27,0
+EMP0884,Robert Allen,50,other,Marketing,Marketing Coordinator,phd,28.0,53650.0,3,1.0,4,NO,No,Single,2019/10/11,38,No
+EMP0280,Joseph Allen,28,Female,Operations,Operations Analyst,phd,8.0,58218.0,3,3.0,3,Yes,No,Married,11/4/2019,19,0
+EMP0294,Robert Brown,41,Non-binary,IT,IT Manager,Bachelors,21.0,125799.0,5,5.0,1,YES,No,single,2024/09/26,91,Yes
+EMP1158,Joseph Moore,54,Male,Marketing,Marketing Manager,Master's,21.0,129455.0,3,4.0,3,no,No,Married,2018-01-11,55,0
+EMP0401,Sarah Davis,22,Male,HR,HR Manager,bachelors,0.0,101046.0,2,1.0,5,Yes,Yes,Divorced,1/17/2021,69,Yes
+EMP0123,Laura Walker,23,Non-binary,HR,HR Specialist,Bachelors,3.0,70252.0,4,4.0,4,Yes,no,Married,2025-12-07,83,0
+EMP0203,Kenneth Miller,41,other,HR,HR Generalist,Bachelors,6.0,43777.0,3,4.0,2,Yes,Yes,married,2023/03/02,53,1
+EMP0836,Michelle Miller,38,Non-binary,Finance,Accountant,Masters,3.0,42197.0,3,2.0,4,NO,No,single,3/25/2021,71,1
+EMP0247,Anthony Nguyen,37,Male,Operations,Operations Manager,PhD,18.0,117823.0,3,2.0,4,YES,No,single,2022/01/29,107,yes
+EMP1212,David Hernandez,48,Non-binary,Sales,Sales Executive,Masters,29.0,60478.0,4,4.0,3,No,No,divorced,2019-12-10,111,0
+EMP1200,Laura Sanchez,58,FEMALE,Marketing,Marketing Specialist,phd,15.0,71884.0,4,5.0,4,NO,No,married,25-09-2025,87,Yes
+EMP0385,Rebecca Jackson,23,FEMALE,Marketing,Marketing Manager,Master's,4.0,101916.0,3,4.0,4,YES,no,Married,2018-01-01,60,no
+EMP0855,Anthony Jones,23,Non-binary,Sales,Sales Executive,High School,5.0,41602.0,1,3.0,5,YES,No,single,2022-12-08,60,No
+EMP0220,David King,39,Male,Finance,Finance Manager,masters,10.0,112120.0,4,4.0,3,NO,No,single,11/28/2022,53,no
+EMP0642,Michelle Harris,58,Non-binary,Sales,Sales Representative,PhD,30.0,51676.0,3,4.0,3,Yes,No,Married,2022-07-19,13,0
+EMP0002,Debra Gonzalez,43,other,Marketing,Marketing Specialist,bachelors,20.0,80922.0,3,4.0,1,Yes,No,single,2019/10/25,11,yes
+EMP0113,Kevin Harris,33,Non-binary,HR,HR Specialist,PhD,4.0,65648.0,2,1.0,4,NO,No,divorced,26-01-2024,31,0
+EMP0699,Kevin Jackson,47,Non-binary,Operations,Operations Manager,Bachelor's,18.0,127737.0,3,4.0,3,YES,No,divorced,2017/05/20,77,0
+EMP1219,Matthew Davis,30,Non-binary,Finance,Financial Analyst,Master's,0.0,60360.0,3,2.0,1,No,Yes,married,2024-06-18,99,1
+EMP0952,Michael Jones,33,FEMALE, Sales ,Sales Executive,Master's,14.0,50447.0,3,4.0,5,no,No,Divorced,2026/05/26,66,1
+EMP1148,Andrew Jones,32,Non-binary,HR,HR Manager,masters,0.0,95215.0,5,4.0,1,No,No,single,2016/06/24,86,1
+EMP0442,James Lee,30,other,Operations,Operations Coordinator,Masters,11.0,45466.0,3,2.0,4,no,No,married,25-09-2018,57,0
+EMP0664,Emily Hill,31,Male,IT,IT Manager,High School,3.0,105186.0,4,4.0,5,yes,No,Single,2020-09-23,28,Yes
+EMP1165,Steven Hill,50,male,Sales,Sales Executive,phd,13.0,47217.0,2,5.0,4,No,No,Divorced,12/17/2019,58,1
+EMP0318,James Wilson,52,other,Operations,Operations Manager,Master's,26.0,133929.0,3,5.0,1,NO,no,divorced,2019-09-20,84,No
+EMP0649,Ashley Smith,45,Other,Operations,Operations Analyst,phd,24.0,87754.0,3,1.0,2,no,No,divorced,2022/01/11,107,0
+EMP0710,Sarah Scott,59,female,IT,Developer,Masters,41.0,103004.0,3,1.0,4,yes,No,single,2023-05-19,100,no
+EMP0973,Robert Martinez,50,female,Marketing,Marketing Coordinator,Bachelor's,5.0,54971.0,2,2.0,3,No,No,Single,2018/11/28,32,1
+EMP0628,Kevin Flores,54,Male,Marketing,Marketing Coordinator,phd,25.0,61698.0,5,4.0,3,YES,No,divorced,2024-10-11,120,0
+EMP0633,Kevin Perez,56,FEMALE,Finance,Accountant,PhD,28.0,55207.0,3,2.0,3,Yes,No,Single,24-07-2021,73,Yes
+EMP1244,James Garcia,31,Non-binary,HR,HR Specialist,Master's,4.0,71650.0,4,4.0,2,no,No,Divorced,2024/01/02,64,0
+EMP1176,Helen Clark,33,Non-binary,Finance,Accountant,Bachelor's,11.0,44388.0,3,3.0,4,No,Yes,Divorced,4/18/2017,64,1
+EMP0796,Joseph Wright,38,male,Operations,Operations Analyst,Bachelor's,1.0,62933.0,2,4.0,2,yes,Yes,Single,2023-02-27,60,No
+EMP0646,Kevin Rodriguez,21,other,Sales,Sales Executive,bachelors,3.0,44873.0,1,3.0,2,yes,No,single,2025-03-20,105,0
+EMP1013,Nancy Robinson,54,female,Finance,Accountant,bachelors,33.0,62213.0,2,5.0,4,NO,No,Divorced,03-01-2026,105,1
+EMP0557,John Walker,31,Non-binary,Sales,Sales Manager,High School,0.0,98649.0,3,4.0,4,NO,No,married,2018-11-15,80,No
+EMP0682,Stephanie Garcia,49,other,HR,HR Generalist,phd,21.0,66608.0,3,4.0,4,yes,No,married,5/21/2023,27,1
+EMP0578,Paul Ramirez,45,Male,IT,Systems Analyst,Bachelors,14.0,72882.0,5,3.0,3,no,No,married,20-09-2018,98,1
+EMP1110,Lisa Lee,39,Male,Operations,Operations Analyst,Bachelor's,11.0,72502.0,3,3.0,1,YES,Yes,Married,2021-07-27,59,No
+EMP0525,Stephanie Miller,28,Non-binary,IT,QA Engineer,masters,1.0,40142.0,2,4.0,3,No,No,Single,8/11/2018,110,0
+EMP1060,Robert Anderson,26,Female,Operations,Operations Coordinator,Bachelors,4.0,36297.0,3,5.0,5,Yes,Yes,divorced,11/16/2018,46,1
+EMP0541,Kevin Thomas,30,MALE,hr,HR Specialist,High School,11.0,67193.0,1,4.0,4,yes,No,single,2020-09-24,105,no
+EMP0749,Ashley Hernandez,37,Non-binary,Marketing,Marketing Manager,Master's,6.0,103400.0,2,3.0,3,No,Yes,divorced,2020-07-06,52,yes
+EMP1179,Robert Clark,22,Male,HR,HR Specialist,Master's,2.0,57931.0,3,3.0,3,yes,No,single,12/12/2025,106,No
+EMP0485,Michael Torres,58,Male,SALES,Sales Executive,Bachelors,26.0,56066.0,3,4.0,4,no,No,Divorced,08-10-2022,39,yes
+EMP0096,Jane Lopez,41,female,Operations,Operations Analyst,masters,14.0,75364.0,3,2.0,3,Yes,Yes,divorced,2020-06-29,90,yes
+EMP1021,Robert Sanchez,53,Female,Operations,Operations Manager,PhD,35.0,142350.0,3,2.0,3,No,No,Divorced,2016-02-14,91,1
+EMP0564,Kenneth Nguyen,36,male,Finance,Financial Analyst,PhD,0.0,65040.0,3,3.0,4,no,No,single,2023-08-04,115,0
+EMP0743,Andrew King,37,female,Sales,Sales Executive,bachelors,6.0,42876.0,3,2.0,5,YES,Yes,married,2018/09/02,63,Yes
+EMP0864,Helen Moore,54,FEMALE,Operations,Operations Manager,Bachelor's,2.0,110494.0,3,3.0,4,yes,No,married,2021/06/14,65,No
+EMP0892,Matthew Hernandez,49,other,Sales,Sales Representative,Masters,8.0,48182.0,2,4.0,2,NO,No,Divorced,2026-01-02,95,1
+EMP1039,Andrew Walker,43,other,Sales,Sales Executive,High School,2.0,44747.0,4,3.0,2,NO,No,married,17-03-2025,37,0
+EMP0207,Amanda Rodriguez,60,male,Marketing,Marketing Manager,Bachelors,41.0,164928.0,3,4.0,3,no,No,single,24-06-2021,28,No
+EMP0393,Matthew Johnson,45,female,Finance,Finance Manager,PhD,15.0,118586.0,3,3.0,3,Yes,Yes,Married,2018/12/21,84,no
+EMP0795,Rebecca Wright,31,Female,Finance,Accountant,PhD,6.0,37049.0,3,4.0,5,no,No,Married,08-09-2018,78,1
+EMP0871,Kevin Smith,49,Female,Sales,Sales Manager,bachelors,12.0,108152.0,3,5.0,4,No,no,Single,2021-03-25,33,0
+EMP0398,Charles Garcia,51,MALE,Finance,Accountant,PhD,21.0,50550.0,3,4.0,4,No,No,single,25-04-2023,51,no
+EMP0767,Mark Hernandez,48,Male,Sales,Sales Manager,bachelors,1.0,104265.0,4,4.0,4,Yes,Yes,Divorced,24-04-2016,52,1
+EMP1169,William Garcia,22,other,  IT  ,QA Engineer,Bachelors,4.0,40177.0,3,3.0,2,No,No,Divorced,07-10-2025,37,no
+EMP1029,Daniel Clark,32,Male,Operations,Operations Analyst,bachelors,4.0,69339.0,5,1.0,1,yes,No,Married,2/7/2019,112,Yes
+EMP0643,Andrew Flores,26,FEMALE,Marketing,Marketing Coordinator,phd,1.0,37819.0,3,2.0,4,yes,No,single,11-04-2016,62,0
+EMP0613,Laura Flores,59,female,Operations,Operations Coordinator,Bachelors,23.0,48593.0,3,2.0,3,yes,No,single,10-12-2019,22,1
+EMP0961,Debra Clark,50,FEMALE,HR,HR Generalist,bachelors,23.0,53390.0,3,3.0,2,yes,No,divorced,2025/12/02,67,1
+EMP0726,Anthony Smith,47,Other,Sales,Sales Representative,Bachelor's,9.0,40683.0,4,3.0,2,yes,No,Divorced,2016-02-06,84,1
+EMP0684,William Young,25,Male,IT,Developer,phd,3.0,58512.0,1,3.0,3,YES,No,single,29-11-2017,104,0
+EMP0099,Michelle Davis,33,female,Operations,Operations Manager,Masters,10.0,114257.0,4,3.0,3,NO,No,married,2016-08-12,118,no
+EMP0805,Jessica Lopez,48,FEMALE,Marketing,Marketing Specialist,Master's,30.0,95604.0,4,3.0,3,No,No,Divorced,2017-05-15,107,0
+EMP0407,Karen Perez,27,MALE,Operations,Operations Coordinator,phd,6.0,42025.0,5,3.0,3,YES,No,divorced,12-09-2023,74,1
+EMP0503,Dorothy Davis,24,Other,IT,Systems Analyst,Master's,0.0,62713.0,4,4.0,4,yes,Yes,Married,2020/12/31,44,No
+EMP1072,Nancy Gonzalez,42,male,Operations,Operations Manager,masters,15.0,109476.0,2,2.0,2,no,No,single,2020/03/15,23,no
+EMP1057,Mark Wilson,21,Female,Sales,Sales Executive,masters,26.0,-45000.0,3,3.0,3,No,No,Divorced,4/16/2026,58,Yes
+EMP0930,Stephanie Johnson,53,Non-binary,IT,Systems Analyst,Bachelors,34.0,100249.0,3,1.0,5,Yes,No,Divorced,22-05-2025,79,yes
+EMP0780,Kenneth Williams,22,MALE,IT,QA Engineer,Bachelors,2.0,38335.0,4,4.0,5,No,Yes,divorced,2020/09/28,109,1
+EMP0201,James Hernandez,51,male,Finance,Financial Analyst,masters,14.0,88810.0,4,4.0,1,YES,No,single,23-01-2023,106,yes
+EMP0135,Michelle Allen,42,Male,IT,Systems Analyst,PhD,18.0,82590.0,3,2.0,1,yes,No,married,2026/01/13,39,No
+EMP1052,Helen Garcia,20,FEMALE,Finance,Finance Manager,Masters,1.0,97944.0,3,4.0,5,YES,No,Married,2019/03/03,84,yes
+EMP0041,Paul Smith,22,FEMALE,Sales,Sales Representative,phd,1.0,39091.0,4,4.0,4,YES,No,married,25-01-2026,52,0
+EMP1018,Joshua Flores,42,MALE,HR ,HR Generalist,bachelors,13.0,58213.0,3,1.0,4,no,No,single,2021/03/31,47,yes
+EMP0231,Matthew Thomas,23,MALE,Operations,Operations Analyst,Master's,1.0,52776.0,3,4.0,4,YES,No,Single,04-01-2018,114,Yes
+EMP0379,Michelle Lee,54,Male,HR,HR Generalist,phd,30.0,64182.0,2,4.0,3,No,yes,divorced,30-04-2021,57,0
+EMP0289,Helen Gonzalez,51,FEMALE,Operations,Operations Analyst,Bachelor's,30.0,107818.0,2,1.0,2,YES,No,single,16-09-2019,27,Yes
+EMP0419,William Perez,38,Non-binary,HR,HR Specialist,Bachelor's,18.0,79409.0,3,5.0,3,no,No,single,28-03-2019,50,No
+EMP0392,Steven Lewis,39,MALE,IT,Developer,Bachelor's,8.0,70089.0,4,5.0,2,YES,Yes,Single,15-05-2019,28,no
+EMP0593,Emily Gonzalez,28,female,IT,Developer,phd,7.0,62922.0,5,3.0,3,NO,No,married,2022/01/24,33,no
+EMP1163,James Smith,32,male,Operations,Operations Analyst,phd,2.0,68129.0,3,4.0,4,no,No,Single,7/31/2020,11,0
+EMP1087,David Lopez,37,FEMALE,IT,Systems Analyst,High School,19.0,81946.0,4,4.0,1,Yes,no,Single,2024/04/04,91,No
+EMP0648,Dorothy Garcia,41,FEMALE,HR,HR Generalist,phd,19.0,55225.0,4,2.0,5,No,No,Single,14-03-2020,41,yes
+EMP1153,Sandra Moore,23,female,Finance,Finance Manager,masters,0.0,85475.0,3,1.0,5,No,No,Divorced,2018/02/24,89,1
+EMP0521,Andrew Walker,37,FEMALE,Operations,Operations Manager,Master's,18.0,117514.0,1,3.0,2,No,No,single,27-05-2018,113,1
+EMP0065,Joshua Robinson,31,MALE,IT,Systems Analyst,Bachelors,8.0,62396.0,5,4.0,2,NO,no,Divorced,27-02-2022,62,1
+EMP0015,Andrew Thomas,46,female,Operations,Operations Analyst,PhD,8.0,66525.0,3,2.0,5,NO,No,single,9/22/2018,61,1
+EMP1181,Karen Scott,43,female,IT,Developer,Masters,21.0,80730.0,3,2.0,4,yes,Yes,married,2021/02/28,106,0
+EMP1065,Karen Jackson,42,other,IT,Systems Analyst,High School,6.0,65096.0,5,3.0,1,yes,No,single,11-10-2016,106,1
+EMP0493,Dorothy Thomas,38,other,IT,IT Manager,High School,16.0,128826.0,4,2.0,4,NO,No,Divorced,8/24/2021,32,1
+EMP0380,Sarah Thomas,31,Non-binary,Marketing,Marketing Specialist,masters,5.0,72631.0,3,4.0,2,NO,Yes,Married,2023-11-12,78,yes
+EMP0188,Sandra Martinez,37,MALE,Operations,Operations Manager,phd,17.0,115367.0,5,4.0,3,yes,no,Divorced,2020/12/26,108,1
+EMP0764,Steven Smith,38,female,It,Systems Analyst,Bachelor's,17.0,-45000.0,3,2.0,5,YES,No,Single,6/11/2020,86,0
+EMP0217,William Moore,44,Female,Operations,Operations Analyst,masters,24.0,94035.0,1,4.0,3,NO,No,single,2023/01/06,45,no
+EMP0792,Karen White,48,other,Operations,Operations Manager,PhD,5.0,99788.0,3,1.0,3,YES,No,single,2/28/2018,20,Yes
+EMP1077,David White,49,FEMALE,Finance,Accountant,PhD,,57843.0,2,2.0,4,yes,Yes,Married,06-02-2026,81,yes
+EMP0879,Helen Brown,55,Other,Operations,Operations Manager,masters,20.0,123245.0,3,4.0,4,yes,Yes,Married,08-09-2019,111,0
+EMP0338,Kevin Nguyen,54,Female,HR,HR Generalist,Master's,27.0,72547.0,4,4.0,3,Yes,Yes,married,9/4/2023,92,yes
+EMP0720,Andrew Jackson,50,female,Marketing,Marketing Manager,High School,14.0,109532.0,3,5.0,3,yes,no,Divorced,2020/07/23,35,No
+EMP0296,Helen King,32,Female,Marketing,Marketing Manager,Bachelors,5.0,103866.0,3,4.0,3,yes,No,Married,2025-05-29,72,Yes
+EMP1017,Joshua White,53,other,HR,HR Manager,Masters,10.0,104465.0,3,4.0,1,No,No,Married,13-02-2023,71,yes
+EMP0456,Sarah Rodriguez,24,other,IT,QA Engineer,bachelors,4.0,45989.0,4,4.0,5,yes,no,Single,09-10-2022,118,yes
+EMP0816,Laura Harris,46,male,Marketing,Marketing Specialist,Masters,6.0,62259.0,3,2.0,2,YES,No,Divorced,12/12/2023,70,yes
+EMP0270,Joseph Gonzalez,42,Male,HR,HR Specialist,masters,18.0,83066.0,3,4.0,2,NO,No,single,8/30/2021,98,No
+EMP0996,Sandra Robinson,32,Other,Operations,Operations Coordinator,Master's,4.0,42651.0,3,1.0,4,No,No,married,10/4/2024,22,Yes
+EMP0202,Michelle Sanchez,21,Male,Operations,Operations Manager,Bachelors,0.0,94886.0,2,3.0,1,YES,no,Married,2018/04/22,35,No
+EMP0162,Kevin Garcia,34,other,Marketing,Marketing Manager,Master's,6.0,105038.0,3,5.0,5,YES,Yes,married,08-04-2018,96,yes
+EMP0730,Joseph Walker,27,female,IT,IT Manager,Bachelors,1.0,96783.0,3,4.0,5,NO,No,single,8/17/2021,72,yes
+EMP0402,Dorothy Wilson,28,other,HR,HR Specialist,bachelors,0.0,52802.0,4,4.0,2,YES,No,Married,2023-10-18,18,1
+EMP0703,Laura Hernandez,58,Non-binary,Marketing,Marketing Manager,PhD,25.0,132726.0,3,3.0,3,No,No,divorced,2023-04-21,95,0
+EMP1130,Donald Davis,25,other,Finance,Financial Analyst,Bachelor's,5.0,73840.0,3,2.0,3,yes,No,Married,17-04-2024,85,0
+EMP0566,Sandra Hill,34,Male,Sales,Sales Executive,Bachelors,14.0,43740.0,3,4.0,5,yes,No,married,13-06-2017,18,Yes
+EMP1022,Helen Miller,38,Other,HR,HR Manager,Master's,14.0,116230.0,2,3.0,5,YES,No,Single,2025/11/14,57,1
+EMP1026,Stephanie Ramirez,43,female,IT,IT Manager,phd,15.0,120834.0,4,1.0,2,YES,No,single,2016-06-21,102,No
+EMP1105,John Lee,38,FEMALE,Finance,Accountant,bachelors,14.0,45470.0,3,4.0,3,yes,No,married,30-03-2018,11,No
+EMP0206,Amanda Wright,26,Non-binary,Finance,Financial Analyst,PhD,3.0,65389.0,3,4.0,4,No,No,Single,2025/09/15,12,Yes
+EMP0035,Daniel Allen,36,FEMALE,IT,Systems Analyst,High School,0.0,63171.0,3,3.0,3,No,yes,single,2022-11-08,111,0
+EMP0776,Steven White,39,other,Finance,Accountant,phd,4.0,49468.0,3,2.0,5,YES,No,divorced,2016-06-23,38,no
+EMP0509,Daniel Scott,41,Other,IT,QA Engineer,bachelors,8.0,46768.0,2,4.0,2,no,No,Single,2024-11-14,32,yes
+EMP0655,Andrew Robinson,22,female,HR,HR Specialist,Bachelors,4.0,60394.0,3,4.0,3,Yes,No,Married,2021/11/23,104,0
+EMP0092,Steven Anderson,35,MALE,Sales,Sales Representative,Master's,10.0,45554.0,2,4.0,2,yes,No,Divorced,9/17/2017,65,No
+EMP0898,Emily Rodriguez,23,Other,Marketing,Marketing Manager,High School,3.0,100851.0,3,5.0,4,Yes,No,single,2016/09/06,10,1
+EMP0565,Jane Jackson,53,Female,Marketing,Marketing Coordinator,Master's,8.0,41700.0,3,5.0,4,yes,yes,divorced,5/25/2023,115,0
+EMP0777,Debra Smith,50,Non-binary,IT,QA Engineer,phd,3.0,45150.0,1,3.0,3,Yes,Yes,divorced,2017/01/17,110,0
+EMP0242,Emily Hernandez,29,MALE,Operations,Operations Analyst,phd,6.0,66868.0,3,4.0,2,NO,No,Married,2019/01/31,51,0
+EMP0014,Jane Nguyen,33,other,HR,HR Manager,Master's,2.0,106632.0,4,4.0,4,NO,No,Single,2025/08/22,112,No
+EMP0316,Matthew Harris,26,Female,Marketing,Marketing Coordinator,bachelors,2.0,40207.0,3,4.0,5,Yes,No,Divorced,10/7/2021,25,0
+EMP0601,Helen Martinez,24,Female,Sales,Sales Representative,bachelors,1.0,33148.0,2,5.0,2,yes,No,Married,10/15/2024,82,Yes
+EMP0388,Emily Flores,53,female,Finance,Financial Analyst,bachelors,10.0,78301.0,3,4.0,4,Yes,No,Single,18-02-2017,91,1
+EMP0167,Thomas Smith,32,Male,Sales,Sales Representative,Masters,1.0,36213.0,3,4.0,5,no,No,Married,2021/03/01,120,yes
+EMP0841,Jessica Jones,39,Male,HR,HR Manager,Masters,19.0,132617.0,3,3.0,3,Yes,No,Single,5/3/2025,82,1
+EMP0021,Lisa Jones,43,Female,Operations,Operations Coordinator,High School,14.0,46784.0,3,3.0,1,YES,No,single,2023/05/16,67,1
+EMP0647,Andrew Martinez,29,MALE,HR,HR Specialist,High School,11.0,72394.0,3,4.0,3,no,No,married,6/30/2024,89,0
+EMP1155,Laura Nguyen,44,other,HR,HR Specialist,bachelors,14.0,80287.0,2,4.0,2,NO,No,divorced,2025/04/24,114,yes
+EMP0832,Nancy Jackson,23,Female,IT,IT Manager,phd,2.0,94394.0,5,3.0,5,yes,no,Divorced,2017/07/18,51,1
+EMP0563,Debra Young,24,Other,Marketing,Marketing Specialist,PhD,5.0,62472.0,3,1.0,2,Yes,Yes,Divorced,09-01-2018,96,1
+EMP1243,Ashley Ramirez,56,Non-binary,Operations,Operations Coordinator,PhD,26.0,57472.0,3,4.0,4,no,No,Single,23-12-2021,18,1
+EMP0687,Stephanie Thomas,21,Other,Marketing,Marketing Manager,Bachelor's,26.0,98397.0,3,4.0,5,Yes,No,divorced,2022-07-13,117,No
+EMP0958,Kenneth Garcia,36,Other,Finance,Accountant,Masters,8.0,53567.0,3,3.0,4,yes,No,single,7/25/2023,18,Yes
+EMP0190,Mark Smith,48,female,Marketing,Marketing Coordinator,Masters,3.0,38115.0,3,3.0,2,No,No,single,25-11-2017,38,1
+EMP0976,Anthony Young,53,Other,Finance,Finance Manager,Masters,14.0,114779.0,3,2.0,2,No,No,Single,2020-06-20,53,0
+EMP0700,Nancy Young,53,female,Operations,Operations Analyst,masters,2.0,58757.0,5,3.0,5,No,No,divorced,24-06-2026,112,Yes
+EMP0511,Stephanie Walker,41,MALE,Sales,Sales Manager,Master's,21.0,122952.0,2,2.0,3,yes,No,Divorced,2017-10-29,37,yes
+EMP1083,Emily Thomas,28,female,Sales,Sales Representative,masters,2.0,47690.0,3,3.0,3,Yes,Yes,divorced,2021-02-19,75,0
+EMP0475,Amanda Hill,35,male,IT,Systems Analyst,phd,10.0,66414.0,4,4.0,4,yes,Yes,married,2017/07/16,16,no
+EMP0857,Emily Thomas,22,Other,IT,Developer,Master's,1.0,53607.0,3,5.0,2,no,No,Single,12/14/2025,97,yes
+EMP0748,Sarah Young,41,Non-binary,Marketing,Marketing Specialist,PhD,21.0,98440.0,4,4.0,4,No,No,Married,2023/04/06,106,Yes
+EMP0253,Dorothy Lewis,23,Male,Sales,Sales Executive,Master's,4.0,37404.0,4,2.0,3,yes,Yes,Single,7/16/2016,111,0
+EMP0022,Nancy Lee,31,male, Sales ,Sales Representative,bachelors,13.0,45550.0,3,4.0,2,no,No,Single,2/8/2016,65,No
+EMP0460,John Jackson,42,Other,Marketing,Marketing Manager,Masters,12.0,119066.0,1,2.0,4,NO,no,married,2023/02/23,66,1
+EMP1185,John Jones,42,Non-binary,IT,QA Engineer,Master's,17.0,48766.0,3,4.0,1,No,No,divorced,2021-07-14,99,No
+EMP0277,Mark Williams,37,male,Sales,Sales Manager,Masters,4.0,100923.0,2,3.0,3,NO,No,divorced,2020/01/08,61,yes
+EMP0956,Thomas Johnson,30,FEMALE,HR,HR Specialist,Bachelors,10.0,79273.0,4,2.0,3,YES,No,married,5/12/2020,89,Yes
+EMP1216,Rebecca Williams,38,FEMALE,HR,HR Generalist,phd,8.0,47203.0,1,3.0,2,yes,Yes,Divorced,16-06-2023,63,1
+EMP0386,James Young,22,male,IT,Developer,phd,1.0,55298.0,4,4.0,2,NO,No,married,2018-11-14,94,0
+EMP0806,John Perez,39,male,Marketing,Marketing Manager,High School,2.0,95104.0,4,3.0,4,YES,Yes,Married,29-11-2021,97,No
+EMP0344,Charles Martin,28,FEMALE,Operations,Operations Analyst,Master's,3.0,65086.0,3,4.0,3,NO,No,Married,14-02-2017,72,1
+EMP0770,Andrew Gonzalez,31,FEMALE,Marketing,Marketing Manager,PhD,7.0,110122.0,3,3.0,4,NO,No,divorced,2021-08-24,37,yes
+EMP0131,Amanda Gonzalez,53,Female,HR,HR Specialist,Bachelors,26.0,83686.0,3,2.0,2,Yes,No,Divorced,2023/06/28,80,No
+EMP0872,Paul Scott,46,male,Marketing,Marketing Specialist,Master's,25.0,89596.0,3,2.0,3,yes,No,Single,09-12-2020,56,1
+EMP1124,David Sanchez,37,MALE,IT,Developer,Bachelors,6.0,72050.0,5,4.0,3,no,no,Single,2023-05-13,32,1
+EMP0088,Jane Lopez,57,female,IT,Systems Analyst,Masters,33.0,105664.0,3,4.0,2,Yes,No,Divorced,2021-10-03,107,0
+EMP0331,David Taylor,38,FEMALE,HR,HR Specialist,Masters,4.0,55646.0,4,4.0,4,yes,No,Single,2016/06/12,64,No
+EMP1239,Dorothy Thomas,25,Female,IT,QA Engineer,Masters,3.0,34081.0,1,4.0,1,NO,No,Single,2021/05/03,50,yes
+EMP0467,Charles Miller,44,Male,IT,Developer,bachelors,26.0,89280.0,3,3.0,3,no,Yes,divorced,2023-03-07,114,Yes
+EMP0122,Charles Johnson,55,FEMALE,IT,QA Engineer,Master's,23.0,65604.0,3,3.0,3,YES,No,Single,2019/12/14,38,yes
+EMP1045,Mark Walker,31,Non-binary,SALES,Sales Executive,PhD,9.0,43153.0,4,3.0,5,NO,No,Single,2018/01/25,50,1
+EMP1096,Matthew Sanchez,36,Other,Marketing,Marketing Coordinator,phd,12.0,39323.0,4,5.0,4,no,No,Divorced,11-04-2020,90,1
+EMP1131,Amanda Davis,38,FEMALE,Operations,Operations Analyst,phd,20.0,82045.0,3,5.0,4,YES,No,married,12/9/2019,117,No
+EMP0861,Stephanie Smith,33,male,Marketing,Marketing Manager,Masters,12.0,119973.0,3,1.0,4,YES,Yes,divorced,2018-10-20,86,No
+EMP1127,Anthony Clark,34,Non-binary,Finance,Accountant,masters,39.0,9999999.0,3,4.0,2,yes,Yes,single,7/30/2023,94,0
